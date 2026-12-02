@@ -119,6 +119,7 @@ export function Publications() {
       pageTitle: 'Публикации и книги | Др. Эркинбек Джаманбаев',
       heroTitle: 'Публикации',
       heroSubtitle: 'Книги и руководства по управлению хронической болью и восстановлению здоровья',
+      metaDescription: 'Книги и практические руководства Др. Эркина по управлению хронической болью, восстановлению здоровья и интегративной медицине. Доступны в магазине Ko-fi.',
       recommended: 'Рекомендуем',
       buyButton: 'Купить на Ko-fi',
       viewAll: 'Все публикации в магазине',
@@ -131,6 +132,7 @@ export function Publications() {
       pageTitle: 'Publikácie a knihy | Dr. Erkinbek Džamanbajev',
       heroTitle: 'Publikácie',
       heroSubtitle: 'Knihy a príručky o zvládaní chronickej bolesti a obnove zdravia',
+      metaDescription: 'Knihy a praktické príručky Dr. Erkina o zvládaní chronickej bolesti, obnove zdravia a integratívnej medicíne. Dostupné v obchode Ko-fi.',
       recommended: 'Odporúčame',
       buyButton: 'Kúpiť na Ko-fi',
       viewAll: 'Všetky publikácie v obchode',
@@ -143,6 +145,7 @@ export function Publications() {
       pageTitle: 'Publications and books | Dr. Erkinbek Dzhamanbaev',
       heroTitle: 'Publications',
       heroSubtitle: 'Books and guides on chronic pain management and health recovery',
+      metaDescription: 'Books and practical guides by Dr. Erkin on chronic pain management, health recovery and integrative medicine. Available in the Ko-fi store.',
       recommended: 'Recommended',
       buyButton: 'Buy on Ko-fi',
       viewAll: 'All publications in store',
@@ -160,8 +163,20 @@ export function Publications() {
       <Helmet>
         <html lang={lang} />
         <title>{t.pageTitle}</title>
-        <meta name="description" content={t.heroSubtitle} />
+        <meta name="description" content={t.metaDescription} />
         <link rel="canonical" href="https://www.drerkin.eu/publications" />
+        <meta property="og:type" content="website" />
+        <meta property="og:site_name" content="Medicine of Coherence — Dr. Erkin" />
+        <meta property="og:url" content="https://www.drerkin.eu/publications" />
+        <meta property="og:title" content={t.pageTitle} />
+        <meta property="og:description" content={t.metaDescription} />
+        <meta property="og:image" content={`https://www.drerkin.eu/og-${lang}.jpg`} />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content={t.pageTitle} />
+        <meta name="twitter:description" content={t.metaDescription} />
+        <meta name="twitter:image" content={`https://www.drerkin.eu/og-${lang}.jpg`} />
       </Helmet>
 
       {/* Header */}

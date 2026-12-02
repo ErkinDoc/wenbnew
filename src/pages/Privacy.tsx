@@ -61,6 +61,12 @@ const CONTENT: Record<Lang, { title: string; back: string; updated: string; sect
   },
 };
 
+const META_DESC: Record<Lang, string> = {
+  sk: 'Zásady ochrany osobných údajov: aké údaje spracúvam, na aký účel, ako dlho ich uchovávam a aké máte práva podľa GDPR. Kontakt: Dr. Erkin.',
+  ru: 'Политика конфиденциальности: какие данные я обрабатываю, зачем, как долго храню и какие у вас права по GDPR. Контакт: Др. Эркин.',
+  en: 'Privacy policy: what data I process, why, how long I keep it and what rights you have under GDPR. Contact: Dr. Erkin.',
+};
+
 export function Privacy() {
   const { i18n } = useTranslation();
   const code = (i18n.language || 'sk').split('-')[0];
@@ -72,8 +78,16 @@ export function Privacy() {
       <Helmet>
         <html lang={lang} />
         <title>{c.title} | Dr. Erkinbek Džamanbajev</title>
-        <meta name="description" content={c.sections[2].p[0].slice(0, 155)} />
+        <meta name="description" content={META_DESC[lang]} />
         <link rel="canonical" href="https://www.drerkin.eu/privacy" />
+        <meta property="og:type" content="website" />
+        <meta property="og:site_name" content="Medicine of Coherence — Dr. Erkin" />
+        <meta property="og:url" content="https://www.drerkin.eu/privacy" />
+        <meta property="og:title" content={c.title} />
+        <meta property="og:image" content={`https://www.drerkin.eu/og-${lang}.jpg`} />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content={c.title} />
+        <meta name="twitter:image" content={`https://www.drerkin.eu/og-${lang}.jpg`} />
       </Helmet>
       <main className="max-w-3xl mx-auto px-4 sm:px-6 py-16">
         <Link to="/" className="inline-flex items-center gap-2 text-[14px] text-[#3F7354] hover:underline mb-8">

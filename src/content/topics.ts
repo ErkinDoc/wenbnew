@@ -993,7 +993,7 @@ export const TOPICS: Record<TopicId, Partial<Record<TopicLang, TopicContent>>> =
   chiropractic: {
     sk: {
       short: 'Chiropraktik a manuálna terapia',
-      title: 'Chiropraktik Piešťany | Dr. Erkin – vyšetrenie a manuálna terapia',
+      title: 'Chiropraktik Piešťany | Dr. Erkin – manuálna terapia',
       description:
         'Bolesť chrbtice, krku alebo kĺbov? Funkčné vyšetrenie lekárom a manuálna terapia v Piešťanoch, po dohode. Najprv vyšetrenie, potom rozhodnutie o liečbe.',
       h1: 'Chiropraktik a manuálna terapia v Piešťanoch',
