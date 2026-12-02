@@ -74,6 +74,14 @@ export function Privacy() {
         <title>{c.title} | Dr. Erkinbek Džamanbajev</title>
         <meta name="description" content={c.sections[2].p[0].slice(0, 155)} />
         <link rel="canonical" href="https://www.drerkin.eu/privacy" />
+        <meta property="og:type" content="website" />
+        <meta property="og:site_name" content="Medicine of Coherence — Dr. Erkin" />
+        <meta property="og:url" content="https://www.drerkin.eu/privacy" />
+        <meta property="og:title" content={c.title} />
+        <meta property="og:image" content={`https://www.drerkin.eu/og-${lang}.jpg`} />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content={c.title} />
+        <meta name="twitter:image" content={`https://www.drerkin.eu/og-${lang}.jpg`} />
       </Helmet>
       <main className="max-w-3xl mx-auto px-4 sm:px-6 py-16">
         <Link to="/" className="inline-flex items-center gap-2 text-[14px] text-[#3F7354] hover:underline mb-8">

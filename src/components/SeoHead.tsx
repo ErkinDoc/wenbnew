@@ -37,7 +37,7 @@ export function SeoHead({ lang }: { lang: Lang }) {
         '@id': `${SITE_URL}/#physician`,
         name: `${NAME[lang]}, PhD, MBA`,
         alternateName: Object.values(NAME).filter((n) => n !== NAME[lang]).concat('Dr. Erkin'),
-        brand: 'Medicine of Coherence',
+        brand: { '@type': 'Brand', name: 'Medicine of Coherence' },
         url,
         image: `${SITE_URL}/dr-erkin.jpg`,
         description,
@@ -46,7 +46,7 @@ export function SeoHead({ lang }: { lang: Lang }) {
         address: { '@type': 'PostalAddress', addressLocality: 'Piešťany', postalCode: '921 01', addressCountry: 'SK' },
         areaServed: [{ '@type': 'Country', name: 'Slovakia' }, { '@type': 'Place', name: 'European Union' }],
         availableLanguage: ['sk', 'ru', 'en'],
-        medicalSpecialty: ['Integrative Medicine', 'Pain Management', 'Physical Medicine and Rehabilitation'],
+        medicalSpecialty: ['https://schema.org/Musculoskeletal', 'https://schema.org/Physiotherapy'],
         alumniOf: ['Kyrgyz State Medical Academy', 'S. M. Kirov Military Medical Academy'],
         sameAs: [
           'https://www.facebook.com/profile.php?id=100091640542114',
