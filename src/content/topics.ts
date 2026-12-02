@@ -1156,6 +1156,7 @@ export const TOPICS: Record<TopicId, Partial<Record<TopicLang, TopicContent>>> =
           list: [
             'Manuálna terapia: mobilizácia, myofasciálne uvoľňovanie, spúšťové body, chiropraktické techniky',
             'Ihlové techniky a bankovanie: akupunktúra, suchá ihla',
+            'Blokády periférnych nervov: lokálne podanie liečiv do oblasti periférnych nervov pri vybraných bolestivých syndrómoch, až po lekárskom posúdení indikácií a kontraindikácií',
             'Rehabilitácia a cvičenie: individuálny program, kinezioterapia, domáce cvičenia s inštrukciami a videami',
             'Dýchanie a sebaregulácia: pri dlhodobej bolesti zohráva rolu aj napätie a stres',
             'Pochopenie bolesti: vysvetlenie, prečo bolesť vzniká a prečo pretrváva',
@@ -1195,7 +1196,7 @@ export const TOPICS: Record<TopicId, Partial<Record<TopicLang, TopicContent>>> =
         },
         {
           q: 'Dá sa to riešiť online?',
-          a: 'Konzultáciu, rozbor dokumentácie a plán áno. Manuálne a ihlové techniky len osobne v Piešťanoch po dohode.',
+          a: 'Konzultáciu, rozbor dokumentácie a plán áno. Manuálne a ihlové techniky a blokády len osobne v Piešťanoch po dohode.',
         },
         {
           q: 'Nahrádza to lekárske vyšetrenie?',
