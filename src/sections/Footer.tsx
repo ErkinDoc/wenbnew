@@ -155,6 +155,8 @@ export function Footer() {
                   <MapPin className="w-4 h-4 text-[#68A07C] mt-0.5 flex-shrink-0" />
                   <span className="text-[13px] text-white/70 font-sans">
                     {t('footer.locationValue')}
+                    <br />
+                    {t('footer.hours')}
                   </span>
                 </li>
               </ul>
