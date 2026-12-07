@@ -43,7 +43,7 @@ export function Footer() {
                   Medicine of Coherence
                 </h3>
                 <p className="text-[12px] text-[#68A07C] font-sans tracking-wider uppercase">
-                  Dr. Erkinbek Dzhamanbaev, PhD, MBA
+                  Dr. Erkin Dzhamanbaev, PhD, MBA
                 </p>
               </div>
               <p className="text-[13px] text-white/60 font-sans leading-relaxed">
@@ -203,6 +203,9 @@ export function Footer() {
 
           {/* Provider identification */}
           <p className="mt-8 text-[12px] leading-relaxed text-white/60 font-sans text-center">
+            {t('footer.reception')}
+          </p>
+          <p className="mt-2 text-[12px] leading-relaxed text-white/60 font-sans text-center">
             {t('footer.business')}
           </p>
 

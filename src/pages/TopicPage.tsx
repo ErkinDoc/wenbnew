@@ -12,6 +12,7 @@ import { SITE_URL, homePath, type Lang } from '@/i18n';
 import { TOPICS, TOPIC_UI, TOPIC_SOURCES, LAST_REVIEWED } from '@/content/topics';
 import { topicPath, topicLangs, hasTopic, type TopicId } from '@/content/slugs';
 import { WHATSAPP_NUMBER, whatsappUrl } from '@/lib/contact';
+import { ENTITY_NAME, ENTITY_ALTERNATE_NAMES, ENTITY_SAME_AS, RECEPTION_ADDRESS } from '@/lib/entity';
 
 const OG_LOCALE: Record<Lang, string> = { sk: 'sk_SK', ru: 'ru_RU', en: 'en_GB' };
 const abs = (p: string) => `${SITE_URL}${p === '/' ? '/' : p}`;
@@ -33,12 +34,15 @@ export function TopicPage({ id, lang }: { id: TopicId; lang: Lang }) {
   };
 
   const physician = {
-    '@type': 'Physician',
+    '@type': ['Physician', 'MedicalBusiness'],
     '@id': `${SITE_URL}/#physician`,
-    name: ui.authorName,
+    name: ENTITY_NAME,
+    alternateName: ENTITY_ALTERNATE_NAMES,
     url: abs(homePath(lang)),
     image: `${SITE_URL}/dr-erkin.jpg`,
     telephone: `+${WHATSAPP_NUMBER}`,
+    address: RECEPTION_ADDRESS,
+    sameAs: ENTITY_SAME_AS,
   };
 
   const jsonLd = {

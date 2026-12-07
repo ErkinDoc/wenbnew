@@ -2,14 +2,9 @@ import { Helmet } from 'react-helmet-async';
 import { useTranslation } from 'react-i18next';
 import { SITE_URL, homePath, type Lang } from '@/i18n';
 import { WHATSAPP_NUMBER } from '@/lib/contact';
+import { ENTITY_NAME, ENTITY_ALTERNATE_NAMES, ENTITY_SAME_AS, RECEPTION_ADDRESS } from '@/lib/entity';
 
 const OG_LOCALE: Record<Lang, string> = { sk: 'sk_SK', ru: 'ru_RU', en: 'en_GB' };
-
-const NAME: Record<Lang, string> = {
-  sk: 'Dr. Erkinbek Džamanbajev',
-  ru: 'Др. Эркинбек Джаманбаев',
-  en: 'Dr. Erkinbek Dzhamanbaev',
-};
 
 const absUrl = (lang: Lang) => `${SITE_URL}${homePath(lang)}`;
 
@@ -35,25 +30,20 @@ export function SeoHead({ lang }: { lang: Lang }) {
       {
         '@type': ['Physician', 'MedicalBusiness'],
         '@id': `${SITE_URL}/#physician`,
-        name: `${NAME[lang]}, PhD, MBA`,
-        alternateName: Object.values(NAME).filter((n) => n !== NAME[lang]).concat('Dr. Erkin'),
+        name: ENTITY_NAME,
+        alternateName: ENTITY_ALTERNATE_NAMES,
         brand: { '@type': 'Brand', name: 'Medicine of Coherence' },
         url,
         image: `${SITE_URL}/dr-erkin.jpg`,
         description,
         telephone: `+${WHATSAPP_NUMBER}`,
         email: 'erkinslovakia@gmail.com',
-        address: { '@type': 'PostalAddress', addressLocality: 'Piešťany', postalCode: '921 01', addressCountry: 'SK' },
+        address: RECEPTION_ADDRESS,
         areaServed: [{ '@type': 'Country', name: 'Slovakia' }, { '@type': 'Place', name: 'European Union' }],
         availableLanguage: ['sk', 'ru', 'en'],
         medicalSpecialty: ['https://schema.org/Musculoskeletal', 'https://schema.org/Physiotherapy'],
         alumniOf: ['Kyrgyz State Medical Academy', 'S. M. Kirov Military Medical Academy'],
-        sameAs: [
-          'https://www.facebook.com/profile.php?id=100091640542114',
-          'https://www.facebook.com/drerkin.medicine/',
-          'https://www.instagram.com/pain.therapy/',
-          'https://www.youtube.com/@DoctorErkin',
-        ],
+        sameAs: ENTITY_SAME_AS,
         slogan: 'Comprehensive clinical assessment and an independent second medical opinion',
         knowsAbout: conditions.map((c) => c.title),
         priceRange: '0–50 €',
