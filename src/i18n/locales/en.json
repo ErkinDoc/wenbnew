@@ -91,7 +91,7 @@
       },
       {
         "country": "Slovakia",
-        "details": "Piešťany — practice and online consultations for patients across the EU."
+        "details": "Banka near Piešťany — practice and online consultations for patients across the EU."
       }
     ],
     "membershipsTitle": "Approach",
@@ -142,7 +142,7 @@
       },
       {
         "title": "6D clinical assessment — €50",
-        "description": "A comprehensive clinical assessment of your condition, 60 minutes online (Zoom) or in person in Piešťany by arrangement.",
+        "description": "A comprehensive clinical assessment of your condition, 60 minutes online (Zoom) or in person in Banka near Piešťany (Bananská 40) by arrangement.",
         "features": [
           "Personal health map",
           "Concrete action plan"
@@ -237,7 +237,7 @@
       },
       {
         "question": "Do you offer in-person consultations?",
-        "answer": "Yes, in Piešťany by prior appointment."
+        "answer": "Yes, at the practice in Banka near Piešťany (Bananská 40, 921 01 Banka), by prior appointment."
       },
       {
         "question": "Does this replace my doctor?",
@@ -262,7 +262,7 @@
     "description": "Integrative medicine and 6D Navigation for complex chronic conditions.",
     "email": "erkinslovakia@gmail.com",
     "phone": "+421 940 270 511",
-    "locationValue": "Piešťany, Slovakia",
+    "locationValue": "Bananská 40, 921 01 Banka (near Piešťany), Slovakia",
     "copyright": "© 2026 Dr. Erkinbek Dzhamanbaev. All rights reserved.",
     "reception": "Reception: Bananská 40, 921 01 Banka (near Piešťany), by appointment · phone/WhatsApp +421 940 270 511",
     "business": "Dr. Erkinbek Dzhamanbaev, sole trader (živnostník) · Business ID (IČO): 52216217 · Tax ID (DIČ): 3120550367 · Business address: Bašovce 111, 922 01, Slovakia",
@@ -296,9 +296,9 @@
     "ariaLabel": "Message Dr. Erkin on WhatsApp"
   },
   "seo": {
-    "title": "Back & Joint Pain Diagnostics | Dr. Dzhamanbaev",
+    "title": "Back & Joint Pain Doctor, Piešťany & Online | Dr. Erkin",
     "ogTitle": "Dr. Erkinbek Dzhamanbaev — when every diagnosis is right and you still don’t feel well",
-    "description": "Integrative medicine: chronic back and joint pain, fatigue, several diagnoses without the whole picture, a second medical opinion. Online across the EU."
+    "description": "Back and joint pain, fatigue or several diagnoses without the whole picture? Medical assessment, second opinion. Near Piešťany and online. Free questionnaire."
   },
   "conditions": {
     "title": "What I help with",
@@ -329,6 +329,6 @@
         "text": "Different doctors, different recommendations? I look at the whole picture independently and explain what follows from it."
       }
     ],
-    "note": "Consultations in English, Slovak and Russian — in person in Piešťany by arrangement or online anywhere in the EU."
+    "note": "Consultations in English, Slovak and Russian — in person in Banka near Piešťany by arrangement or online anywhere in the EU."
   }
 }
