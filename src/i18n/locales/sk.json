@@ -91,7 +91,7 @@
       },
       {
         "country": "Slovensko",
-        "details": "Piešťany — prax a online konzultácie pre pacientov z celej EÚ."
+        "details": "Banka pri Piešťanoch — prax a online konzultácie pre pacientov z celej EÚ."
       }
     ],
     "membershipsTitle": "Prístup",
@@ -154,7 +154,7 @@
       },
       {
         "title": "6D klinické zhodnotenie — 50 €",
-        "description": "Komplexné klinické zhodnotenie vášho stavu, 60 minút online (Zoom) alebo osobne v Piešťanoch po dohode.",
+        "description": "Komplexné klinické zhodnotenie vášho stavu, 60 minút online (Zoom) alebo osobne v Banke pri Piešťanoch (Bananská 40) po dohode.",
         "features": [
           "Osobná mapa zdravia",
           "Konkrétny akčný plán"
@@ -237,7 +237,7 @@
       },
       {
         "question": "Pracujete aj osobne?",
-        "answer": "Áno, osobné konzultácie sú možné v Piešťanoch po dohode."
+        "answer": "Áno, osobné konzultácie sú možné v ambulancii v Banke pri Piešťanoch (Bananská 40, 921 01 Banka) po dohode."
       },
       {
         "question": "Nahrádza to môjho lekára?",
@@ -264,7 +264,7 @@
     "contact": "Kontakt",
     "email": "erkinslovakia@gmail.com",
     "phone": "+421 940 270 511",
-    "locationValue": "Piešťany, Slovensko",
+    "locationValue": "Bananská 40, 921 01 Banka (pri Piešťanoch)",
     "legal": "Právne",
     "privacy": "Ochrana osobných údajov (GDPR)",
     "terms": "Podmienky",
@@ -297,9 +297,9 @@
     "ariaLabel": "Napísať Dr. Erkinovi cez WhatsApp"
   },
   "seo": {
-    "title": "Bolesť chrbta a kĺbov, diagnostika | Dr. Džamanbajev",
+    "title": "Lekár na bolesť chrbta a kĺbov Piešťany | Dr. Erkin",
     "ogTitle": "Dr. Erkinbek Džamanbajev — keď každá diagnóza sedí, ale vám stále nie je dobre",
-    "description": "Integratívna medicína: chronická bolesť chrbta a kĺbov, únava, viacero diagnóz bez celkového obrazu, druhý názor lekára. Piešťany a online v EÚ."
+    "description": "Bolesť chrbta a kĺbov, únava alebo viacero diagnóz bez celkového obrazu? Lekárske vyšetrenie a druhý názor. Banka pri Piešťanoch a online. Dotazník zdarma."
   },
   "conditions": {
     "title": "S čím vám pomôžem",
@@ -330,6 +330,6 @@
         "text": "Máte rôzne odporúčania od rôznych lekárov? Pozriem sa na celý obraz nezávisle a vysvetlím, čo z toho vyplýva."
       }
     ],
-    "note": "Konzultácie v slovenčine, ruštine a angličtine — osobne v Piešťanoch po dohode alebo online kdekoľvek v EÚ."
+    "note": "Konzultácie v slovenčine, ruštine a angličtine — osobne v Banke pri Piešťanoch po dohode alebo online kdekoľvek v EÚ."
   }
 }
