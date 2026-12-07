@@ -1134,9 +1134,9 @@ export const TOPICS: Record<TopicId, Partial<Record<TopicLang, TopicContent>>> =
   'pain-treatment': {
     sk: {
       short: 'Liečba bolesti',
-      title: 'Liečba bolesti Piešťany | Dr. Erkin – vyšetrenie a plán',
+      title: 'Liečba bolesti Piešťany – lekárske vyšetrenie | Dr. Erkin',
       description:
-        'Chronická bolesť chrbta, kĺbov alebo svalov? Funkčné vyšetrenie, manuálna terapia, rehabilitácia a plán obnovy v Piešťanoch a online.',
+        'Bolesť chrbta, kĺbov či svalov, ktorá neustupuje? Lekárske vyšetrenie, manuálna terapia a plán obnovy. Banka pri Piešťanoch aj online. Začnite dotazníkom.',
       h1: 'Liečba bolesti v Piešťanoch: najprv vyšetrenie, potom plán',
       lead:
         'Bolesť, ktorá trvá mesiace, málokedy má jednu príčinu. Začínam funkčným vyšetrením a z neho vzniká individuálny plán, nie univerzálny balík.',
