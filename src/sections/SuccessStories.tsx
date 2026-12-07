@@ -76,6 +76,19 @@ export function SuccessStories() {
               {t('successStories.disclaimer')}
             </p>
           </motion.div>
+
+          {/* Patient ratings: link to the platform, no copied review text */}
+          <p className="mt-6 text-center text-[14px] text-[#4A5568] font-sans">
+            {t('successStories.reviewsNote')}{' '}
+            <a
+              href="https://www.facebook.com/drerkin.medicine/reviews"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-medium text-[#1A365D] underline underline-offset-4 hover:text-[#68A07C]"
+            >
+              {t('successStories.reviewsLink')}
+            </a>
+          </p>
         </div>
       </div>
     </section>
