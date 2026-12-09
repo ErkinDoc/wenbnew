@@ -1,8 +1,8 @@
 import { Helmet } from 'react-helmet-async';
 import { useTranslation } from 'react-i18next';
 import { SITE_URL, homePath, type Lang } from '@/i18n';
-import { WHATSAPP_NUMBER } from '@/lib/contact';
-import { ENTITY_NAME, ENTITY_ALTERNATE_NAMES, ENTITY_SAME_AS, RECEPTION_ADDRESS } from '@/lib/entity';
+import { personNode, businessNode, ref, BUSINESS_ID, WEBSITE_ID } from '@/lib/schema';
+import PAGE_DATES from '@/content/page-dates.json';
 
 const OG_LOCALE: Record<Lang, string> = { sk: 'sk_SK', ru: 'ru_RU', en: 'en_GB' };
 
@@ -13,6 +13,7 @@ export function SeoHead({ lang }: { lang: Lang }) {
   const title = t('seo.title');
   const description = t('seo.description');
   const url = absUrl(lang);
+  const modified = (PAGE_DATES as Record<string, { modified: string }>)[homePath(lang)].modified;
   const image = `${SITE_URL}/og-${lang}.jpg`;
   const faq = (t('faq.items', { returnObjects: true }) as { question: string; answer: string }[]) || [];
   const conditions = (t('conditions.items', { returnObjects: true }) as { title: string }[]) || [];
@@ -22,28 +23,17 @@ export function SeoHead({ lang }: { lang: Lang }) {
     '@graph': [
       {
         '@type': 'WebSite',
-        '@id': `${SITE_URL}/#website`,
+        '@id': WEBSITE_ID,
         url: `${SITE_URL}/`,
         name: 'Medicine of Coherence — Dr. Erkin',
         inLanguage: ['sk', 'ru', 'en'],
+        publisher: ref(BUSINESS_ID),
       },
-      {
-        '@type': ['Physician', 'MedicalBusiness'],
-        '@id': `${SITE_URL}/#physician`,
-        name: ENTITY_NAME,
-        alternateName: ENTITY_ALTERNATE_NAMES,
+      personNode({ knowsAbout: conditions.map((c) => c.title) }),
+      businessNode({
         brand: { '@type': 'Brand', name: 'Medicine of Coherence' },
-        url,
-        image: `${SITE_URL}/dr-erkin.jpg`,
         description,
-        telephone: `+${WHATSAPP_NUMBER}`,
-        email: 'erkinslovakia@gmail.com',
-        address: RECEPTION_ADDRESS,
         areaServed: [{ '@type': 'Country', name: 'Slovakia' }, { '@type': 'Place', name: 'European Union' }],
-        availableLanguage: ['sk', 'ru', 'en'],
-        medicalSpecialty: ['https://schema.org/Musculoskeletal', 'https://schema.org/Physiotherapy'],
-        alumniOf: ['Kyrgyz State Medical Academy', 'S. M. Kirov Military Medical Academy'],
-        sameAs: ENTITY_SAME_AS,
         slogan: 'Comprehensive clinical assessment and an independent second medical opinion',
         knowsAbout: conditions.map((c) => c.title),
         priceRange: '0–50 €',
@@ -61,7 +51,7 @@ export function SeoHead({ lang }: { lang: Lang }) {
             priceCurrency: 'EUR',
           },
         ],
-      },
+      }),
       {
         '@type': 'WebPage',
         '@id': `${url}#webpage`,
@@ -69,8 +59,9 @@ export function SeoHead({ lang }: { lang: Lang }) {
         name: title,
         description,
         inLanguage: lang,
-        isPartOf: { '@id': `${SITE_URL}/#website` },
-        about: { '@id': `${SITE_URL}/#physician` },
+        dateModified: modified,
+        isPartOf: ref(WEBSITE_ID),
+        about: ref(BUSINESS_ID),
       },
       {
         '@type': 'FAQPage',

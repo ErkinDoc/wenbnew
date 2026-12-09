@@ -8,6 +8,7 @@ const dist = path.resolve('dist');
 const ssrDir = path.resolve('dist-ssr');
 const template = fs.readFileSync(path.join(dist, 'index.html'), 'utf8');
 const { render, topicRoutes } = await import(pathToFileURL(path.join(ssrDir, 'entry-server.js')).href);
+const { checkPageDates, readDates } = await import('./page-dates.mjs');
 
 const routes = [
   { url: '/', lang: 'sk', file: 'index.html' },
@@ -36,6 +37,24 @@ for (const r of routes) {
     : out;
   fs.writeFileSync(target, finalOut);
   console.log(`prerendered ${r.url} -> dist/${r.file} (${(out.length / 1024).toFixed(0)} kB)`);
+}
+
+// sitemap <lastmod> always comes from src/content/page-dates.json (single source of truth).
+const dates = readDates();
+const sitemapFile = path.join(dist, 'sitemap.xml');
+const sitemap = fs.readFileSync(sitemapFile, 'utf8').replace(
+  /(<loc>https:\/\/www\.drerkin\.eu([^<]*)<\/loc>\s*<lastmod>)[^<]*(<\/lastmod>)/g,
+  (m, head, p, tail) => {
+    const d = dates[p || '/'];
+    if (!d) throw new Error(`sitemap URL without an entry in page-dates.json: ${p || '/'}`);
+    return `${head}${d.modified}${tail}`;
+  }
+);
+fs.writeFileSync(sitemapFile, sitemap);
+
+const stale = await checkPageDates();
+if (stale.length) {
+  console.warn(`\n⚠ page-dates.json is out of date for: ${stale.join(', ')}\n  Run "npm run dates" and commit, so dateModified and sitemap <lastmod> stay accurate.\n`);
 }
 
 fs.rmSync(ssrDir, { recursive: true, force: true });

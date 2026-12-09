@@ -1,0 +1,127 @@
+{
+  "/bolest-chrbta": {
+    "published": "2026-11-08",
+    "modified": "2026-12-09",
+    "hash": "4a539a52c7ebe588"
+  },
+  "/ru/bol-v-spine": {
+    "published": "2026-11-08",
+    "modified": "2026-12-09",
+    "hash": "93a5d50c81f71e33"
+  },
+  "/en/chronic-back-pain": {
+    "published": "2026-11-08",
+    "modified": "2026-12-09",
+    "hash": "2930d8171d9deeab"
+  },
+  "/chronicka-unava": {
+    "published": "2026-11-08",
+    "modified": "2026-12-09",
+    "hash": "c205efdb3da31b17"
+  },
+  "/ru/hronicheskaya-ustalost": {
+    "published": "2026-11-08",
+    "modified": "2026-12-09",
+    "hash": "c83fe0dac94bf49c"
+  },
+  "/en/chronic-fatigue": {
+    "published": "2026-11-08",
+    "modified": "2026-12-09",
+    "hash": "446f1cf65d76faf6"
+  },
+  "/druhy-nazor-lekara": {
+    "published": "2026-11-08",
+    "modified": "2026-12-09",
+    "hash": "c8b743d4546e9512"
+  },
+  "/ru/vtoroe-mnenie-vracha": {
+    "published": "2026-11-08",
+    "modified": "2026-12-09",
+    "hash": "d8fc122320b12bab"
+  },
+  "/en/second-medical-opinion": {
+    "published": "2026-11-08",
+    "modified": "2026-12-09",
+    "hash": "559530a44d0cc388"
+  },
+  "/treti-nazor-lekara": {
+    "published": "2026-12-09",
+    "modified": "2026-12-09",
+    "hash": "77992a0eb4651217"
+  },
+  "/ru/trete-mnenie-vracha": {
+    "published": "2026-12-09",
+    "modified": "2026-12-09",
+    "hash": "458188ea860a518c"
+  },
+  "/en/third-medical-opinion": {
+    "published": "2026-12-09",
+    "modified": "2026-12-09",
+    "hash": "3533203a58e6496c"
+  },
+  "/diagnostika": {
+    "published": "2026-11-08",
+    "modified": "2026-12-09",
+    "hash": "7289131ae320307c"
+  },
+  "/ru/diagnostika": {
+    "published": "2026-11-08",
+    "modified": "2026-12-09",
+    "hash": "f8be8d3389d5fec1"
+  },
+  "/en/diagnostics": {
+    "published": "2026-11-08",
+    "modified": "2026-12-09",
+    "hash": "fb77cbe6a7ee7143"
+  },
+  "/chiropraktik-piestany": {
+    "published": "2026-11-21",
+    "modified": "2026-12-09",
+    "hash": "fe2b36f090feee80"
+  },
+  "/akupunktura-piestany": {
+    "published": "2026-11-21",
+    "modified": "2026-12-09",
+    "hash": "dc40ffdcbe1fde7a"
+  },
+  "/liecba-bolesti": {
+    "published": "2026-11-21",
+    "modified": "2026-12-09",
+    "hash": "54e6787e1551a14e"
+  },
+  "/": {
+    "published": "2026-03-06",
+    "modified": "2026-12-09",
+    "hash": "64e9c5711d3decbf"
+  },
+  "/ru": {
+    "published": "2026-03-06",
+    "modified": "2026-12-09",
+    "hash": "714d332411f475ad"
+  },
+  "/en": {
+    "published": "2026-03-06",
+    "modified": "2026-12-09",
+    "hash": "412dc79b6bf7114a"
+  },
+  "/publications": {
+    "published": "2026-03-06",
+    "modified": "2026-12-09",
+    "hash": "49979e3c3b1d670a"
+  },
+  "/kniha": {
+    "published": "2026-10-21",
+    "modified": "2026-12-09",
+    "hash": "d728093260e6e256"
+  },
+  "/kniha/pan-doktor-vy-nie-ste-odtialto": {
+    "published": "2026-12-09",
+    "modified": "2026-12-09",
+    "hash": "4211e601131de435"
+  },
+  "/kam-mizne-energia": {
+    "published": "2026-12-09",
+    "modified": "2026-12-09",
+    "hash": "7996926c34c64c96"
+  }
+}
