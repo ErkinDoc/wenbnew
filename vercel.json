@@ -126,12 +126,26 @@
       "source": "/igsk",
       "destination": "/?utm_source=ig",
       "permanent": false
+    },
+    {
+      "source": "/energia",
+      "destination": "/kam-mizne-energia?utm_source=short",
+      "permanent": false
+    },
+    {
+      "source": "/kam-mizne-energia/",
+      "destination": "/kam-mizne-energia",
+      "permanent": true
     }
   ],
   "rewrites": [
     {
       "source": "/kniha",
       "destination": "/kniha/index.html"
+    },
+    {
+      "source": "/kam-mizne-energia",
+      "destination": "/kam-mizne-energia/index.html"
     },
     {
       "source": "/ru",
