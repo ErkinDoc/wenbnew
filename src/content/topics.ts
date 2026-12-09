@@ -89,9 +89,9 @@ export const TOPIC_UI: Record<
     author: 'Autor a odborná revízia',
     authorName: 'Dr. Erkinbek Džamanbajev, PhD, MBA',
     authorBio:
-      'Lekár s 30+ rokmi klinickej praxe (Kirgizsko, Moskva, Petrohrad, Španielsko, Soul, Quito, Slovensko). Lekársku špecializáciu získal v Španielsku. Autor metódy 6D navigácie (Medicine of Coherence) a viac ako 20 kníh. Konzultuje po slovensky, rusky a anglicky.',
+      'Lekár s 30+ rokmi klinickej praxe (Kirgizsko, Moskva, Petrohrad, Španielsko, Soul, Quito, Slovensko). Špecializácia z vnútorného lekárstva v Španielsku (rezidentúra v Barcelone, 2003–2008), PhD (1992) a DrSc. (1995) v Petrohrade, MBA na University of Groningen (2014), diplom nostrifikovaný v SR (2021). Autor metódy 6D navigácie (Medicine of Coherence) a viac ako 20 kníh. Konzultuje po slovensky, rusky a anglicky.',
     reviewed: 'Posledná revízia',
-    reviewedDate: '8. 11. 2026',
+    reviewedDate: '9. 12. 2026',
     ctaTitle: 'Prvý krok: bezplatný 6D dotazník',
     ctaText:
       'Vyplníte ho online. Do 48 hodín ho osobne preštudujem a odpíšem, či má zmysel pokračovať 6D klinickým zhodnotením (60 min, 50 € vopred kartou cez Stripe alebo prevodom).',
@@ -110,9 +110,9 @@ export const TOPIC_UI: Record<
     author: 'Автор и медицинская редакция',
     authorName: 'Др. Эркинбек Джаманбаев, PhD, MBA',
     authorBio:
-      'Врач с 30+ годами клинической практики (Кыргызстан, Москва, Санкт-Петербург, Испания, Сеул, Кито, Словакия). Врачебную специализацию получил в Испании. Автор метода 6D-навигации (Medicine of Coherence) и более 20 книг. Консультирует на русском, словацком и английском.',
+      'Врач с 30+ годами клинической практики (Кыргызстан, Москва, Санкт-Петербург, Испания, Сеул, Кито, Словакия). Специализация по внутренней медицине в Испании (резидентура в Барселоне, 2003–2008), кандидат (1992) и доктор (1995) медицинских наук, Санкт-Петербург, MBA University of Groningen (2014), диплом нострифицирован в Словакии (2021). Автор метода 6D-навигации (Medicine of Coherence) и более 20 книг. Консультирует на русском, словацком и английском.',
     reviewed: 'Последняя редакция',
-    reviewedDate: '08.11.2026',
+    reviewedDate: '09.12.2026',
     ctaTitle: 'Первый шаг: бесплатная 6D-анкета',
     ctaText:
       'Заполняется онлайн. В течение 48 часов я лично изучу её и отвечу, есть ли смысл переходить к 6D-оценке (60 мин, 50 € заранее картой через Stripe или переводом).',
@@ -131,9 +131,9 @@ export const TOPIC_UI: Record<
     author: 'Author and medical review',
     authorName: 'Dr. Erkinbek Dzhamanbaev, PhD, MBA',
     authorBio:
-      'Physician with 30+ years of clinical practice (Kyrgyzstan, Moscow, St. Petersburg, Spain, Seoul, Quito, Slovakia). Obtained his medical specialization in Spain. Author of the 6D Navigation method (Medicine of Coherence) and more than 20 books. Consults in English, Russian and Slovak.',
+      'Physician with 30+ years of clinical practice (Kyrgyzstan, Moscow, St. Petersburg, Spain, Seoul, Quito, Slovakia). Specialist training in internal medicine in Spain (residency in Barcelona, 2003–2008), PhD (1992) and Doctor of Medical Sciences (1995) in St. Petersburg, MBA from the University of Groningen (2014), diploma recognised in Slovakia (2021). Author of the 6D Navigation method (Medicine of Coherence) and more than 20 books. Consults in English, Russian and Slovak.',
     reviewed: 'Last reviewed',
-    reviewedDate: '8 Nov 2026',
+    reviewedDate: '9 Dec 2026',
     ctaTitle: 'First step: the free 6D questionnaire',
     ctaText:
       'You fill it in online. Within 48 hours I review it personally and reply whether it makes sense to continue with the 6D clinical assessment (60 min, €50 paid in advance by card via Stripe or by bank transfer).',
@@ -154,7 +154,7 @@ export const TOPICS: Record<TopicId, Partial<Record<TopicLang, TopicContent>>> =
   'back-pain': {
     sk: {
       short: 'Bolesť chrbta a krku',
-      title: 'Chronická bolesť chrbta a krku | Dr. Džamanbajev',
+      title: 'Chronická bolesť chrbta a krku | Lekár Piešťany a online',
       description:
         'Bolesť chrbta, ktorá trvá mesiace? Čo ju udržiava, kedy nečakať a ako prebieha komplexné lekárske zhodnotenie. Piešťany a online v EÚ.',
       h1: 'Chronická bolesť chrbta a krku',
@@ -218,7 +218,7 @@ export const TOPICS: Record<TopicId, Partial<Record<TopicLang, TopicContent>>> =
     },
     ru: {
       short: 'Боль в спине и шее',
-      title: 'Хроническая боль в спине и шее | Др. Джаманбаев',
+      title: 'Хроническая боль в спине и шее — врач в Словакии и онлайн',
       description:
         'Боль в спине месяцами? Что её поддерживает, когда не ждать и как проходит комплексная врачебная оценка. Онлайн на русском по всему ЕС.',
       h1: 'Хроническая боль в спине и шее',
@@ -282,7 +282,7 @@ export const TOPICS: Record<TopicId, Partial<Record<TopicLang, TopicContent>>> =
     },
     en: {
       short: 'Back and neck pain',
-      title: 'Chronic Back and Neck Pain | Dr. Dzhamanbaev',
+      title: 'Chronic Back and Neck Pain | Doctor in Slovakia and Online',
       description:
         'Back pain that has lasted for months? What keeps it going, when not to wait, and how a comprehensive medical assessment works. Online across the EU.',
       h1: 'Chronic back and neck pain',
@@ -350,7 +350,7 @@ export const TOPICS: Record<TopicId, Partial<Record<TopicLang, TopicContent>>> =
   fatigue: {
     sk: {
       short: 'Chronická únava a vyhorenie',
-      title: 'Chronická únava: príčiny a vyšetrenie | Dr. Džamanbajev',
+      title: 'Chronická únava: príčiny a vyšetrenie lekárom | Slovensko',
       description:
         'Únava, ktorá neprejde ani po spánku? Možné príčiny, čo skontrolovať, kedy nečakať a ako prebieha komplexné lekárske zhodnotenie. Online v EÚ.',
       h1: 'Chronická únava: príčiny a lekárske zhodnotenie',
@@ -422,7 +422,7 @@ export const TOPICS: Record<TopicId, Partial<Record<TopicLang, TopicContent>>> =
     },
     ru: {
       short: 'Хроническая усталость и выгорание',
-      title: 'Хроническая усталость: причины | Др. Джаманбаев',
+      title: 'Хроническая усталость: причины и обследование у врача',
       description:
         'Усталость, которая не проходит даже после сна? Возможные причины, что проверить, когда не ждать и как проходит врачебная оценка. Онлайн по ЕС.',
       h1: 'Хроническая усталость: причины и обследование',
