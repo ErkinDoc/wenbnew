@@ -33,7 +33,7 @@ export function Navigation({ onAssessmentClick }: NavigationProps) {
     { label: t('nav.global'), href: '#global', type: 'anchor' },
     { label: t('nav.publications'), href: '/publications', type: 'route' },
     // Kniha je len po slovensky – odkaz sa zobrazuje iba v slovenskej verzii
-    ...(i18n.language?.startsWith('sk') ? [{ label: 'Kniha', href: '/kniha', type: 'page' }] : []),
+    ...(i18n.language?.startsWith('sk') ? [{ label: 'Knihy', href: '/kniha', type: 'page' }] : []),
     { label: t('nav.faq'), href: '#faq', type: 'anchor' },
     { label: t('nav.contact'), href: '#footer', type: 'anchor' },
   ];

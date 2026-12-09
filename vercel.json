@@ -136,12 +136,21 @@
       "source": "/kam-mizne-energia/",
       "destination": "/kam-mizne-energia",
       "permanent": true
+    },
+    {
+      "source": "/knihy",
+      "destination": "/kniha",
+      "permanent": true
     }
   ],
   "rewrites": [
     {
       "source": "/kniha",
       "destination": "/kniha/index.html"
+    },
+    {
+      "source": "/kniha/pan-doktor-vy-nie-ste-odtialto",
+      "destination": "/kniha/pan-doktor-vy-nie-ste-odtialto/index.html"
     },
     {
       "source": "/kam-mizne-energia",

@@ -163,11 +163,16 @@
   </url>
   <url>
     <loc>https://www.drerkin.eu/kniha</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.drerkin.eu/kam-mizne-energia</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.drerkin.eu/kniha/pan-doktor-vy-nie-ste-odtialto</loc>
     <lastmod>2026-12-09</lastmod>
     <priority>0.5</priority>
   </url>

@@ -20,6 +20,10 @@ interface Book {
   url: string;
   language: string;
   priority: 'high' | 'medium';
+  /** Obálka (cesta v /public). Ak chýba, zobrazí sa ikona. */
+  cover?: string;
+  /** Kniha je zadarmo na stiahnutie na tomto webe (vlastná stránka knihy). */
+  free?: boolean;
 }
 
 export function Publications() {
@@ -27,6 +31,44 @@ export function Publications() {
   const lang = (i18n.language?.split('-')[0] || 'en') as 'ru' | 'sk' | 'en';
 
   const books: Book[] = [
+    {
+      id: 'sk-energia',
+      title: 'Kam mizne energia?',
+      description: {
+        ru: 'Новая книга (рабочая версия) о хронической усталости: как отличить сонливость от истощения и слабости, когда усталость требует врача и какие небольшие безопасные шаги можно попробовать самому. Бесплатный фрагмент: предисловие, «Аудит витальности» и первые три главы.',
+        sk: 'Nová kniha (pracovná verzia) o únave: ako rozlíšiť ospalosť od vyčerpania a slabosti, kedy únava patrí k lekárovi a aké malé, bezpečné kroky môžete skúsiť sami. Ukážka zadarmo: predslov, Audit vitality a prvé tri kapitoly.',
+        en: 'New book (work in progress, in Slovak) on fatigue: how to tell sleepiness from exhaustion and weakness, when tiredness needs a doctor and which small, safe steps you can try yourself. Free sample: preface, Vitality Audit and the first three chapters.'
+      },
+      audience: {
+        ru: 'Для всех, кто постоянно устаёт · на словацком',
+        sk: 'Pre každého, kto je stále unavený',
+        en: 'For anyone who is always tired · in Slovak'
+      },
+      url: '/kam-mizne-energia',
+      language: 'SK',
+      priority: 'high',
+      cover: '/kam-mizne-energia/obalka.webp',
+      free: true
+    },
+    {
+      id: 'sk-pan-doktor',
+      title: 'Pán doktor, vy nie ste odtiaľto',
+      description: {
+        ru: 'Юмористические истории из словацкой амбулатории: врач из Кыргызстана после тридцати лет практики учится говорить «желтуха» по-словацки. PDF и EPUB бесплатно.',
+        sk: 'Príbehy z ambulancie s prízvukom. Lekár z Kirgizska po tridsiatich rokoch praxe v slovenskej ambulancii vie liečiť, ale nevie povedať „žltačka“. PDF aj EPUB zadarmo.',
+        en: 'Funny stories from a Slovak outpatient clinic: a doctor from Kyrgyzstan with thirty years of practice learns to say "jaundice" in Slovak. Free PDF and EPUB, in Slovak.'
+      },
+      audience: {
+        ru: 'Лёгкое чтение · на словацком',
+        sk: 'Ľahké čítanie s humorom',
+        en: 'Light reading · in Slovak'
+      },
+      url: '/kniha/pan-doktor-vy-nie-ste-odtialto',
+      language: 'SK',
+      priority: 'medium',
+      cover: '/kniha/obalka.webp',
+      free: true
+    },
     {
       id: '1',
       title: 'Fibromyalgia & Myofascial Pain',
@@ -118,10 +160,12 @@ export function Publications() {
     ru: {
       pageTitle: 'Публикации и книги | Др. Эркинбек Джаманбаев',
       heroTitle: 'Публикации',
-      heroSubtitle: 'Книги и руководства по управлению хронической болью и восстановлению здоровья',
-      metaDescription: 'Книги и практические руководства Др. Эркина по управлению хронической болью, восстановлению здоровья и интегративной медицине. Доступны в магазине Ko-fi.',
+      heroSubtitle: 'Книги и руководства об усталости, хронической боли и восстановлении здоровья',
+      metaDescription: 'Книги и практические руководства Др. Эркина по управлению хронической болью, восстановлению здоровья и интегративной медицине. Часть книг бесплатно, остальные в магазине Ko-fi.',
       recommended: 'Рекомендуем',
       buyButton: 'Купить на Ko-fi',
+      freeButton: 'Скачать бесплатно',
+      freeBadge: 'Бесплатно',
       viewAll: 'Все публикации в магазине',
       ctaTitle: 'Хотите персональную консультацию?',
       ctaSubtitle: 'Запишитесь на 6D-диагностику для индивидуального плана восстановления',
@@ -131,10 +175,12 @@ export function Publications() {
     sk: {
       pageTitle: 'Publikácie a knihy | Dr. Erkinbek Džamanbajev',
       heroTitle: 'Publikácie',
-      heroSubtitle: 'Knihy a príručky o zvládaní chronickej bolesti a obnove zdravia',
-      metaDescription: 'Knihy a praktické príručky Dr. Erkina o zvládaní chronickej bolesti, obnove zdravia a integratívnej medicíne. Dostupné v obchode Ko-fi.',
+      heroSubtitle: 'Knihy a príručky o únave, chronickej bolesti a obnove zdravia',
+      metaDescription: 'Knihy a praktické príručky Dr. Erkina o zvládaní chronickej bolesti, obnove zdravia a integratívnej medicíne. Časť kníh zadarmo, ďalšie v obchode Ko-fi.',
       recommended: 'Odporúčame',
       buyButton: 'Kúpiť na Ko-fi',
+      freeButton: 'Stiahnuť zadarmo',
+      freeBadge: 'Zadarmo',
       viewAll: 'Všetky publikácie v obchode',
       ctaTitle: 'Chcete osobnú konzultáciu?',
       ctaSubtitle: 'Objednajte sa na 6D diagnostiku pre individuálny plán obnovy',
@@ -144,10 +190,12 @@ export function Publications() {
     en: {
       pageTitle: 'Publications and books | Dr. Erkinbek Dzhamanbaev',
       heroTitle: 'Publications',
-      heroSubtitle: 'Books and guides on chronic pain management and health recovery',
-      metaDescription: 'Books and practical guides by Dr. Erkin on chronic pain management, health recovery and integrative medicine. Available in the Ko-fi store.',
+      heroSubtitle: 'Books and guides on fatigue, chronic pain and health recovery',
+      metaDescription: 'Books and practical guides by Dr. Erkin on chronic pain management, health recovery and integrative medicine. Some free, others in the Ko-fi store.',
       recommended: 'Recommended',
       buyButton: 'Buy on Ko-fi',
+      freeButton: 'Download free',
+      freeBadge: 'Free',
       viewAll: 'All publications in store',
       ctaTitle: 'Want a personal consultation?',
       ctaSubtitle: 'Book a 6D diagnostic session for an individual recovery plan',
@@ -236,8 +284,22 @@ export function Publications() {
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.5, delay: index * 0.1 }}
               >
-                <div className="relative h-48 bg-gradient-to-br from-[#1A365D] via-[#2D4A6F] to-[#1A365D] flex items-center justify-center">
-                  <BookOpen className="w-16 h-16 text-white/30" />
+                <div className={`relative ${book.cover ? 'h-72 py-5' : 'h-48'} bg-gradient-to-br from-[#1A365D] via-[#2D4A6F] to-[#1A365D] flex items-center justify-center`}>
+                  {book.cover ? (
+                    <img
+                      src={book.cover}
+                      alt={book.title}
+                      loading="lazy"
+                      className="h-full w-auto rounded-sm shadow-2xl"
+                    />
+                  ) : (
+                    <BookOpen className="w-16 h-16 text-white/30" />
+                  )}
+                  {book.free && (
+                    <div className="absolute top-4 left-4 bg-[#68A07C] text-white px-3 py-1 rounded-full">
+                      <span className="text-[11px] font-bold uppercase">{t.freeBadge}</span>
+                    </div>
+                  )}
                   {book.priority === 'high' && (
                     <div className="absolute top-4 right-4 flex items-center gap-1 bg-[#C9A227] text-white px-3 py-1 rounded-full">
                       <Star className="w-3 h-3 fill-white" />
@@ -261,13 +323,23 @@ export function Publications() {
                   <p className="text-[12px] text-[#68A07C] font-medium mb-6">
                     {book.audience[lang] || book.audience.en}
                   </p>
-                  <button
-                    onClick={() => window.open(book.url, '_blank')}
-                    className="flex items-center justify-center gap-2 w-full py-3 bg-[#1A365D] hover:bg-[#2C5282] text-white text-[14px] font-medium rounded-xl transition-colors"
-                  >
-                    {t.buyButton}
-                    <ExternalLink className="w-4 h-4" />
-                  </button>
+                  {book.free ? (
+                    <a
+                      href={book.url}
+                      className="flex items-center justify-center gap-2 w-full py-3 bg-[#4A7F5E] hover:bg-[#5A8F6E] text-white text-[14px] font-medium rounded-xl transition-colors"
+                    >
+                      {t.freeButton}
+                      <BookOpen className="w-4 h-4" />
+                    </a>
+                  ) : (
+                    <button
+                      onClick={() => window.open(book.url, '_blank')}
+                      className="flex items-center justify-center gap-2 w-full py-3 bg-[#1A365D] hover:bg-[#2C5282] text-white text-[14px] font-medium rounded-xl transition-colors"
+                    >
+                      {t.buyButton}
+                      <ExternalLink className="w-4 h-4" />
+                    </button>
+                  )}
                 </div>
               </motion.div>
             ))}
