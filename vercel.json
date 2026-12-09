@@ -133,6 +133,21 @@
       "permanent": false
     },
     {
+      "source": "/platba",
+      "destination": "https://buy.stripe.com/14AaEXcsTaJu3h7fhU7EQ00",
+      "permanent": false
+    },
+    {
+      "source": "/oplata",
+      "destination": "https://buy.stripe.com/14AaEXcsTaJu3h7fhU7EQ00",
+      "permanent": false
+    },
+    {
+      "source": "/pay",
+      "destination": "https://buy.stripe.com/14AaEXcsTaJu3h7fhU7EQ00",
+      "permanent": false
+    },
+    {
       "source": "/gbp",
       "destination": "/?utm_source=gbp",
       "permanent": false
