@@ -12,7 +12,7 @@ export interface TopicSection {
 export interface TopicContent {
   short: string; // label for links
   title: string; // <title>, max ~60 chars
-  description: string; // meta description, max ~160 chars
+  description: string; // meta description, max 155 chars
   h1: string;
   lead: string;
   condition?: string; // schema.org MedicalCondition name
@@ -70,7 +70,7 @@ export const TOPIC_UI: Record<
     authorName: string;
     authorBio: string;
     reviewed: string;
-    reviewedDate: string;
+    updated: string;
     ctaTitle: string;
     ctaText: string;
     ctaForm: string;
@@ -91,7 +91,7 @@ export const TOPIC_UI: Record<
     authorBio:
       'Lekár s 30+ rokmi klinickej praxe (Kirgizsko, Moskva, Petrohrad, Španielsko, Soul, Quito, Slovensko). Lekársku špecializáciu získal v Španielsku. Autor metódy 6D navigácie (Medicine of Coherence) a viac ako 20 kníh. Konzultuje po slovensky, rusky a anglicky.',
     reviewed: 'Posledná revízia',
-    reviewedDate: '8. 11. 2026',
+    updated: 'Aktualizované',
     ctaTitle: 'Prvý krok: bezplatný 6D dotazník',
     ctaText:
       'Vyplníte ho online. Do 48 hodín ho osobne preštudujem a odpíšem, či má zmysel pokračovať 6D klinickým zhodnotením (60 min, 50 € vopred kartou cez Stripe alebo prevodom).',
@@ -112,7 +112,7 @@ export const TOPIC_UI: Record<
     authorBio:
       'Врач с 30+ годами клинической практики (Кыргызстан, Москва, Санкт-Петербург, Испания, Сеул, Кито, Словакия). Врачебную специализацию получил в Испании. Автор метода 6D-навигации (Medicine of Coherence) и более 20 книг. Консультирует на русском, словацком и английском.',
     reviewed: 'Последняя редакция',
-    reviewedDate: '08.11.2026',
+    updated: 'Обновлено',
     ctaTitle: 'Первый шаг: бесплатная 6D-анкета',
     ctaText:
       'Заполняется онлайн. В течение 48 часов я лично изучу её и отвечу, есть ли смысл переходить к 6D-оценке (60 мин, 50 € заранее картой через Stripe или переводом).',
@@ -133,7 +133,7 @@ export const TOPIC_UI: Record<
     authorBio:
       'Physician with 30+ years of clinical practice (Kyrgyzstan, Moscow, St. Petersburg, Spain, Seoul, Quito, Slovakia). Obtained his medical specialization in Spain. Author of the 6D Navigation method (Medicine of Coherence) and more than 20 books. Consults in English, Russian and Slovak.',
     reviewed: 'Last reviewed',
-    reviewedDate: '8 Nov 2026',
+    updated: 'Updated',
     ctaTitle: 'First step: the free 6D questionnaire',
     ctaText:
       'You fill it in online. Within 48 hours I review it personally and reply whether it makes sense to continue with the 6D clinical assessment (60 min, €50 paid in advance by card via Stripe or by bank transfer).',
@@ -798,7 +798,7 @@ export const TOPICS: Record<TopicId, Partial<Record<TopicLang, TopicContent>>> =
       short: 'Tretí názor lekára',
       title: 'Tretí názor lekára, keď liečba nepomáha | Dr. Džamanbajev',
       description:
-        'Boli ste u dvoch a viacerých lekárov a liečba nepomáha? Tretí názor lekára: rozbor dokumentácie, konzultácia 60 min a písomná mapa prípadu. 50 €, online aj v Piešťanoch.',
+        'Liečba nepomáha ani po dvoch lekároch? Tretí názor: rozbor dokumentácie, konzultácia 60 min a písomná mapa prípadu. 50 €, online aj v Piešťanoch.',
       h1: 'Tretí názor lekára: keď liečba nepomáha',
       lead:
         'Tretí názor lekára je nezávislý rozbor vášho prípadu, keď ste už boli aspoň u dvoch lekárov a zlepšenie neprišlo alebo si odporúčania odporujú. Preštudujem celú dokumentáciu, vedieme 60-minútovú konzultáciu a dostanete písomnú mapu prípadu. Po slovensky, rusky alebo anglicky, 50 €.',
@@ -887,7 +887,7 @@ export const TOPICS: Record<TopicId, Partial<Record<TopicLang, TopicContent>>> =
       short: 'Третье мнение врача',
       title: 'Третье мнение врача, когда лечение не помогает | Др. Джаманбаев',
       description:
-        'Были у двух и более врачей, а лечение не помогает? Третье мнение врача на русском: разбор документов, консультация 60 мин и письменная карта случая. 50 €, онлайн.',
+        'Лечение не помогает после двух врачей? Третье мнение на русском: разбор документов, консультация 60 мин и письменная карта случая. 50 €, онлайн.',
       h1: 'Третье мнение врача: когда лечение не помогает',
       lead:
         'Третье мнение врача — это независимый разбор вашего случая, когда вы уже были минимум у двух врачей, а улучшения нет или рекомендации противоречат друг другу. Я изучаю все документы, провожу консультацию 60 минут и даю письменную карту случая. На русском, словацком или английском, 50 €.',
@@ -976,7 +976,7 @@ export const TOPICS: Record<TopicId, Partial<Record<TopicLang, TopicContent>>> =
       short: 'Third medical opinion',
       title: 'Third Medical Opinion: Treatment Not Working? | Dr. Dzhamanbaev',
       description:
-        'Seen two or more doctors and treatment still is not working? A third medical opinion: record review, 60-min consultation and a written case map. €50, online.',
+        'Seen two or more doctors and treatment still not working? A third medical opinion: record review, 60-min consultation and a written case map. €50, online.',
       h1: 'Third medical opinion: when treatment is not working',
       lead:
         'A third medical opinion is an independent review of your case when you have already seen at least two doctors and there is no improvement, or their recommendations conflict. I review all your records, hold a 60-minute consultation and give you a written case map. In English, Russian or Slovak, €50.',

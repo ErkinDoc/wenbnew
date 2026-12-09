@@ -11,18 +11,33 @@ import { WhatsAppButton } from '../components/WhatsAppButton';
 import { SITE_URL, homePath, type Lang } from '@/i18n';
 import { TOPICS, TOPIC_UI, TOPIC_SOURCES, LAST_REVIEWED } from '@/content/topics';
 import { topicPath, topicLangs, hasTopic, type TopicId } from '@/content/slugs';
-import { WHATSAPP_NUMBER, whatsappUrl } from '@/lib/contact';
-import { ENTITY_NAME, ENTITY_ALTERNATE_NAMES, ENTITY_SAME_AS, RECEPTION_ADDRESS } from '@/lib/entity';
+import { whatsappUrl } from '@/lib/contact';
+import { personNode, businessNode, ref, PERSON_ID, BUSINESS_ID, WEBSITE_ID } from '@/lib/schema';
+import PAGE_DATES from '@/content/page-dates.json';
 
 const OG_LOCALE: Record<Lang, string> = { sk: 'sk_SK', ru: 'ru_RU', en: 'en_GB' };
 const abs = (p: string) => `${SITE_URL}${p === '/' ? '/' : p}`;
+const DATE_LOCALE: Record<Lang, string> = { sk: 'sk', ru: 'ru', en: 'en-GB' };
+const DATE_STYLE: Record<Lang, Intl.DateTimeFormatOptions> = {
+  sk: { day: 'numeric', month: 'numeric', year: 'numeric' },
+  ru: { day: '2-digit', month: '2-digit', year: 'numeric' },
+  en: { day: 'numeric', month: 'short', year: 'numeric' },
+};
+const fmtDate = (iso: string, lang: Lang) =>
+  new Intl.DateTimeFormat(DATE_LOCALE[lang], { ...DATE_STYLE[lang], timeZone: 'UTC' }).format(new Date(`${iso}T00:00:00Z`));
+const maxDate = (a: string, b: string) => (a > b ? a : b);
 
 export function TopicPage({ id, lang }: { id: TopicId; lang: Lang }) {
   const { i18n, t } = useTranslation();
   const [, force] = useState(0);
   const c = TOPICS[id][lang]!;
   const ui = TOPIC_UI[lang];
-  const url = abs(topicPath(id, lang));
+  const path = topicPath(id, lang);
+  const url = abs(path);
+  const dates = (PAGE_DATES as Record<string, { published: string; modified: string }>)[path];
+  // A page published after the global review date was reviewed when it was written.
+  const reviewed = maxDate(LAST_REVIEWED, dates.published);
+  const image = `${SITE_URL}/og-${lang}.jpg`;
   const formUrl = t('contact.form.url');
 
   useEffect(() => {
@@ -33,37 +48,39 @@ export function TopicPage({ id, lang }: { id: TopicId; lang: Lang }) {
     if (formUrl) window.open(formUrl, '_blank', 'noopener,noreferrer');
   };
 
-  const physician = {
-    '@type': ['Physician', 'MedicalBusiness'],
-    '@id': `${SITE_URL}/#physician`,
-    name: ENTITY_NAME,
-    alternateName: ENTITY_ALTERNATE_NAMES,
-    url: abs(homePath(lang)),
-    image: `${SITE_URL}/dr-erkin.jpg`,
-    telephone: `+${WHATSAPP_NUMBER}`,
-    address: RECEPTION_ADDRESS,
-    sameAs: ENTITY_SAME_AS,
-  };
-
   const jsonLd = {
     '@context': 'https://schema.org',
     '@graph': [
-      physician,
+      personNode(),
+      businessNode(),
       {
         '@type': 'MedicalWebPage',
         '@id': `${url}#webpage`,
         url,
         name: c.title,
-        headline: c.h1,
         description: c.description,
         inLanguage: lang,
-        lastReviewed: LAST_REVIEWED,
-        dateModified: LAST_REVIEWED,
-        citation: TOPIC_SOURCES[id].map((src) => ({ '@type': 'CreativeWork', name: src.title, url: src.url })),
-        author: { '@id': `${SITE_URL}/#physician` },
-        reviewedBy: { '@id': `${SITE_URL}/#physician` },
-        isPartOf: { '@id': `${SITE_URL}/#website` },
+        datePublished: dates.published,
+        dateModified: dates.modified,
+        lastReviewed: reviewed,
+        reviewedBy: ref(PERSON_ID),
+        isPartOf: ref(WEBSITE_ID),
+        mainEntity: ref(`${url}#article`),
         ...(c.condition ? { about: { '@type': 'MedicalCondition', name: c.condition } } : {}),
+      },
+      {
+        '@type': 'Article',
+        '@id': `${url}#article`,
+        headline: c.h1,
+        description: c.description,
+        image,
+        inLanguage: lang,
+        datePublished: dates.published,
+        dateModified: dates.modified,
+        author: ref(PERSON_ID),
+        publisher: ref(BUSINESS_ID),
+        mainEntityOfPage: ref(`${url}#webpage`),
+        citation: TOPIC_SOURCES[id].map((src) => ({ '@type': 'CreativeWork', name: src.title, url: src.url })),
       },
       {
         '@type': 'BreadcrumbList',
@@ -127,9 +144,11 @@ export function TopicPage({ id, lang }: { id: TopicId; lang: Lang }) {
         <meta property="og:url" content={url} />
         <meta property="og:title" content={c.h1} />
         <meta property="og:description" content={c.description} />
-        <meta property="og:image" content={`${SITE_URL}/og-${lang}.jpg`} />
+        <meta property="og:image" content={image} />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="630" />
+        <meta property="article:published_time" content={dates.published} />
+        <meta property="article:modified_time" content={dates.modified} />
         <meta name="twitter:card" content="summary_large_image" />
         <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>
       </Helmet>
@@ -151,7 +170,10 @@ export function TopicPage({ id, lang }: { id: TopicId; lang: Lang }) {
           <h1 className="text-[32px] sm:text-[42px] leading-tight font-serif font-bold text-[#1A365D] mb-5">{c.h1}</h1>
           <p className="text-[18px] sm:text-[20px] leading-relaxed text-[#2D3748] font-sans mb-4">{c.lead}</p>
           <p className="text-[13px] text-[#5A6577] font-sans mb-10">
-            {ui.authorName} · {ui.reviewed}: <time dateTime={LAST_REVIEWED}>{ui.reviewedDate}</time>
+            {ui.authorName} · {ui.reviewed}: <time dateTime={reviewed}>{fmtDate(reviewed, lang)}</time>
+            {dates.modified !== reviewed && (
+              <> · {ui.updated}: <time dateTime={dates.modified}>{fmtDate(dates.modified, lang)}</time></>
+            )}
           </p>
 
           {c.sections.map((s, i) => (
@@ -247,7 +269,7 @@ export function TopicPage({ id, lang }: { id: TopicId; lang: Lang }) {
               ))}
             </ul>
             <p className="mt-3 text-[13px] text-[#5A6577] font-sans">
-              {ui.reviewed}: {ui.reviewedDate} · {ui.nextReview}
+              {ui.reviewed}: {fmtDate(reviewed, lang)} · {ui.nextReview}
             </p>
           </section>
 

@@ -7,6 +7,11 @@ export const ENTITY_ALTERNATE_NAMES = [
   'Др. Эркинбек Джаманбаев',
   'Dr. Erkin',
 ];
+export const ENTITY_GIVEN_NAME = 'Erkinbek';
+export const ENTITY_FAMILY_NAME = 'Dzhamanbaev';
+export const ENTITY_EMAIL = 'erkinslovakia@gmail.com';
+export const ENTITY_EDUCATION = ['Kyrgyz State Medical Academy', 'S. M. Kirov Military Medical Academy'];
+export const ENTITY_LANGUAGES = ['sk', 'ru', 'en'];
 export const RECEPTION_ADDRESS = {
   '@type': 'PostalAddress',
   streetAddress: 'Bananská 40',
@@ -15,10 +20,14 @@ export const RECEPTION_ADDRESS = {
   addressRegion: 'Trnavský kraj',
   addressCountry: 'SK',
 } as const;
-export const ENTITY_SAME_AS = [
+// Personal profiles of the doctor (schema.org Person).
+export const PERSON_SAME_AS = [
   'https://www.facebook.com/profile.php?id=100091640542114',
+  'https://www.linkedin.com/in/doctorerkin',
+  'https://www.youtube.com/@DoctorErkin',
+];
+// Profiles of the practice (schema.org MedicalBusiness).
+export const BUSINESS_SAME_AS = [
   'https://www.facebook.com/drerkin.medicine/',
   'https://www.instagram.com/pain.therapy/',
-  'https://www.youtube.com/@DoctorErkin',
-  'https://www.linkedin.com/in/doctorerkin',
 ];
