@@ -39,6 +39,11 @@ export const TOPIC_SOURCES: Record<TopicId, { title: string; url: string }[]> = 
   'second-opinion': [
     { title: 'Directive 2011/24/EU on patients’ rights in cross-border healthcare', url: 'https://eur-lex.europa.eu/eli/dir/2011/24/oj' },
   ],
+  'third-opinion': [
+    { title: 'NICE NG56: Multimorbidity — clinical assessment and management', url: 'https://www.nice.org.uk/guidance/ng56' },
+    { title: 'NICE NG193: Chronic pain in over 16s — assessment and management', url: 'https://www.nice.org.uk/guidance/ng193' },
+    { title: 'Directive 2011/24/EU on patients’ rights in cross-border healthcare', url: 'https://eur-lex.europa.eu/eli/dir/2011/24/oj' },
+  ],
   chiropractic: [
     { title: 'WHO (2023): Guidelines on chronic low back pain — news release', url: 'https://www.who.int/news/item/07-12-2023-who-releases-guidelines-on-chronic-low-back-pain' },
     { title: 'NICE NG59: Low back pain and sciatica in over 16s', url: 'https://www.nice.org.uk/guidance/ng59' },
@@ -89,7 +94,7 @@ export const TOPIC_UI: Record<
     reviewedDate: '8. 11. 2026',
     ctaTitle: 'Prvý krok: bezplatný 6D dotazník',
     ctaText:
-      'Vyplníte ho online. Do 48 hodín ho osobne preštudujem a odpíšem, či má zmysel pokračovať 6D klinickým zhodnotením (60 min, 50 € vopred prevodom).',
+      'Vyplníte ho online. Do 48 hodín ho osobne preštudujem a odpíšem, či má zmysel pokračovať 6D klinickým zhodnotením (60 min, 50 € vopred kartou cez Stripe alebo prevodom).',
     ctaForm: 'Vyplniť 6D dotazník',
     ctaWa: 'Opýtať sa pred objednaním',
     faq: 'Časté otázky',
@@ -110,7 +115,7 @@ export const TOPIC_UI: Record<
     reviewedDate: '08.11.2026',
     ctaTitle: 'Первый шаг: бесплатная 6D-анкета',
     ctaText:
-      'Заполняется онлайн. В течение 48 часов я лично изучу её и отвечу, есть ли смысл переходить к 6D-оценке (60 мин, 50 € заранее переводом).',
+      'Заполняется онлайн. В течение 48 часов я лично изучу её и отвечу, есть ли смысл переходить к 6D-оценке (60 мин, 50 € заранее картой через Stripe или переводом).',
     ctaForm: 'Заполнить 6D-анкету',
     ctaWa: 'Задать вопрос до записи',
     faq: 'Частые вопросы',
@@ -131,7 +136,7 @@ export const TOPIC_UI: Record<
     reviewedDate: '8 Nov 2026',
     ctaTitle: 'First step: the free 6D questionnaire',
     ctaText:
-      'You fill it in online. Within 48 hours I review it personally and reply whether it makes sense to continue with the 6D clinical assessment (60 min, €50 paid in advance by bank transfer).',
+      'You fill it in online. Within 48 hours I review it personally and reply whether it makes sense to continue with the 6D clinical assessment (60 min, €50 paid in advance by card via Stripe or by bank transfer).',
     ctaForm: 'Fill in the 6D questionnaire',
     ctaWa: 'Ask a question first',
     faq: 'Frequently asked questions',
@@ -625,14 +630,14 @@ export const TOPICS: Record<TopicId, Partial<Record<TopicLang, TopicContent>>> =
         },
         {
           q: 'Ako zaplatím?',
-          a: '50 € vopred prevodom na účet. Údaje pošlem po potvrdení termínu.',
+          a: '50 € vopred — platobnou kartou cez Stripe alebo prevodom na účet. Odkaz na platbu alebo údaje pošlem po potvrdení termínu.',
         },
         {
           q: 'Môžem poslať správy v inom jazyku?',
           a: 'Áno — v slovenčine, češtine, ruštine aj angličtine.',
         },
       ],
-      related: ['back-pain', 'fatigue'],
+      related: ['third-opinion', 'back-pain', 'fatigue'],
     },
     ru: {
       short: 'Второе мнение врача',
@@ -705,14 +710,14 @@ export const TOPICS: Record<TopicId, Partial<Record<TopicLang, TopicContent>>> =
         },
         {
           q: 'Как оплатить?',
-          a: '50 € заранее переводом на счёт. Реквизиты пришлю после подтверждения времени.',
+          a: '50 € заранее — банковской картой через Stripe или переводом на счёт. Ссылку на оплату или реквизиты пришлю после подтверждения времени.',
         },
         {
           q: 'Документы на словацком, чешском или английском — это проблема?',
           a: 'Нет. Я читаю документы на русском, словацком, чешском и английском и объясню их по-русски.',
         },
       ],
-      related: ['back-pain', 'fatigue'],
+      related: ['third-opinion', 'back-pain', 'fatigue'],
     },
     en: {
       short: 'Second medical opinion',
@@ -776,14 +781,285 @@ export const TOPICS: Record<TopicId, Partial<Record<TopicLang, TopicContent>>> =
         },
         {
           q: 'How do I pay?',
-          a: '€50 in advance by bank transfer. I send the details once the time is confirmed.',
+          a: '€50 in advance — by card via Stripe or by bank transfer. I send the payment link or bank details once the time is confirmed.',
         },
         {
           q: 'Can I send reports in another language?',
           a: 'Yes — English, Slovak, Czech or Russian.',
         },
       ],
-      related: ['back-pain', 'fatigue'],
+      related: ['third-opinion', 'back-pain', 'fatigue'],
+    },
+  },
+
+  // ───────────────────────────── THIRD OPINION ─────────────────────────────
+  'third-opinion': {
+    sk: {
+      short: 'Tretí názor lekára',
+      title: 'Tretí názor lekára, keď liečba nepomáha | Dr. Džamanbajev',
+      description:
+        'Boli ste u dvoch a viacerých lekárov a liečba nepomáha? Tretí názor lekára: rozbor dokumentácie, konzultácia 60 min a písomná mapa prípadu. 50 €, online aj v Piešťanoch.',
+      h1: 'Tretí názor lekára: keď liečba nepomáha',
+      lead:
+        'Tretí názor lekára je nezávislý rozbor vášho prípadu, keď ste už boli aspoň u dvoch lekárov a zlepšenie neprišlo alebo si odporúčania odporujú. Preštudujem celú dokumentáciu, vedieme 60-minútovú konzultáciu a dostanete písomnú mapu prípadu. Po slovensky, rusky alebo anglicky, 50 €.',
+      sections: [
+        {
+          h: 'Kedy má tretí názor zmysel',
+          list: [
+            'Ťažkosti trvajú viac ako šesť mesiacov a boli ste už aspoň u dvoch lekárov',
+            'Absolvovali ste niekoľko liečob a výsledok je slabý alebo krátkodobý',
+            'Rôzni lekári vám povedali rôzne veci a neviete, komu veriť',
+            'Máte viacero diagnóz a nikto nevysvetlil, ako spolu súvisia',
+            'Stojíte pred rozhodnutím o operácii alebo dlhodobej liečbe',
+          ],
+        },
+        {
+          h: 'Prečo liečba nemusí zaberať',
+          p: [
+            'Chronické ťažkosti zriedka udržiava jedna príčina. Zvyčajne ide o súhru viacerých faktorov: pohybový vzorec a ochranné napätie svalov, spánok, dlhodobý stres, lieky a ich vedľajšie účinky, sprievodné ochorenia. Každý špecialista vidí svoju časť a lieči ju správne. Celok však nemusí poskladať nikto.',
+            'Diagnóza býva správna, ale neúplná. Liečba potom pôsobí na jeden faktor, kým ostatné udržiavajú problém ďalej. Tretí názor hľadá práve tieto chýbajúce súvislosti.',
+          ],
+        },
+        {
+          h: 'Čo dostanete',
+          list: [
+            'Rozbor všetkých lekárskych správ, výsledkov a popisov snímok vrátane časovej osi ťažkostí a liečby',
+            'Konzultáciu 60 minút online (Zoom) alebo osobne v Piešťanoch po dohode',
+            'Do 72 hodín písomnú mapu prípadu: čo je potvrdené, čo si navzájom odporuje, čo ešte nebolo overené',
+            'Otázky, s ktorými ísť k ošetrujúcemu lekárovi, a možné ďalšie kroky',
+          ],
+        },
+        {
+          h: 'Ako sa tretí názor líši od druhého',
+          p: [
+            'Druhý názor overuje jednu diagnózu alebo jedno rozhodnutie. Tretí názor prichádza neskôr, keď už prebehlo viacero vyšetrení a liečob, a skladá ich do jedného obrazu: čo sa skúsilo, prečo to nezabralo a čo zatiaľ nikto neposúdil.',
+          ],
+        },
+        {
+          h: 'S čím prichádzajú ľudia najčastejšie',
+          list: [
+            'Dlhodobá bolesť chrbta, krku a kĺbov',
+            'Pretrvávajúca únava a vyčerpanie',
+            'Viacero diagnóz a liekov bez spoločného plánu',
+            'Rozhodnutie o operácii alebo dlhodobej liečbe',
+          ],
+        },
+        {
+          h: 'Ako to prebieha',
+          list: [
+            'Vyplníte bezplatný 6D dotazník a pripravíte správy, výsledky a zoznam liekov (fotky alebo PDF)',
+            'Do 48 hodín odpíšem, či má konzultácia zmysel',
+            'Dohodneme termín, 50 € uhradíte vopred platobnou kartou cez Stripe alebo prevodom',
+            'Konzultácia a do 72 hodín písomná mapa prípadu',
+          ],
+        },
+      ],
+      redFlagsTitle: 'Kedy nie je čas na tretí názor',
+      redFlags: [
+        'Bolesť na hrudi, dýchavičnosť, príznaky mozgovej príhody, silné krvácanie, vysoká horúčka — volajte 155 alebo 112',
+        'Náhle zhoršenie v posledných dňoch patrí k ošetrujúcemu lekárovi alebo na pohotovosť',
+      ],
+      faq: [
+        {
+          q: 'Čo robiť, keď liečba niekoľko mesiacov nepomáha?',
+          a: 'Zhromaždite všetky správy a výsledky a nechajte ich posúdiť lekára, ktorý sa na prípad pozrie ako na celok. Pri tretom názore preštudujem celú dokumentáciu, vedieme 60-minútovú konzultáciu a dostanete písomnú mapu: čo je potvrdené, čo si odporuje a čo ešte nebolo overené.',
+        },
+        {
+          q: 'Koľko stojí tretí názor lekára?',
+          a: '50 € za rozbor dokumentácie, 60-minútovú konzultáciu a písomnú mapu prípadu. Zdravotná poisťovňa ho nehradí, odporúčanie nepotrebujete.',
+        },
+        {
+          q: 'Ako zaplatím?',
+          a: 'Vopred platobnou kartou cez Stripe alebo prevodom na účet. Odkaz na platbu alebo údaje pošlem po potvrdení termínu.',
+        },
+        {
+          q: 'Nahrádza tretí názor ošetrujúceho lekára?',
+          a: 'Nie. Liečbu nemeňte bez dohody s ošetrujúcim lekárom. Písomnú mapu prípadu mu môžete ukázať.',
+        },
+        {
+          q: 'V akom jazyku môžem poslať správy?',
+          a: 'V slovenčine, češtine, ruštine alebo angličtine. Konzultácia prebieha po slovensky, rusky alebo anglicky.',
+        },
+      ],
+      related: ['second-opinion', 'back-pain', 'fatigue', 'diagnostics'],
+    },
+    ru: {
+      short: 'Третье мнение врача',
+      title: 'Третье мнение врача, когда лечение не помогает | Др. Джаманбаев',
+      description:
+        'Были у двух и более врачей, а лечение не помогает? Третье мнение врача на русском: разбор документов, консультация 60 мин и письменная карта случая. 50 €, онлайн.',
+      h1: 'Третье мнение врача: когда лечение не помогает',
+      lead:
+        'Третье мнение врача — это независимый разбор вашего случая, когда вы уже были минимум у двух врачей, а улучшения нет или рекомендации противоречат друг другу. Я изучаю все документы, провожу консультацию 60 минут и даю письменную карту случая. На русском, словацком или английском, 50 €.',
+      sections: [
+        {
+          h: 'Когда нужно третье мнение',
+          list: [
+            'Проблема длится больше шести месяцев, и вы были минимум у двух врачей',
+            'Вы прошли несколько курсов лечения, а результат слабый или кратковременный',
+            'Разные врачи сказали разное, и вы не знаете, кому верить',
+            'У вас несколько диагнозов, и никто не объяснил, как они связаны',
+            'Предстоит решение об операции или длительной терапии',
+          ],
+        },
+        {
+          h: 'Почему лечение может не помогать',
+          p: [
+            'Хроническую проблему редко держит одна причина. Обычно это сочетание факторов: двигательный стереотип и защитное напряжение мышц, сон, длительный стресс, лекарства и их побочные эффекты, сопутствующие болезни. Каждый специалист видит свою часть и лечит её правильно. Целое при этом может не собрать никто.',
+            'Диагноз бывает верным, но неполным. Тогда лечение действует на один фактор, а остальные продолжают поддерживать проблему. Третье мнение ищет именно эти недостающие связи.',
+          ],
+        },
+        {
+          h: 'Что вы получаете',
+          list: [
+            'Разбор всех выписок, анализов и описаний снимков с хронологией жалоб и лечения',
+            'Консультацию 60 минут онлайн (Zoom) или очно в Пьештяни по договорённости',
+            'В течение 72 часов письменную карту случая: что установлено, что противоречит друг другу, что ещё не проверено',
+            'Вопросы, с которыми идти к лечащему врачу, и возможные следующие шаги',
+          ],
+        },
+        {
+          h: 'Чем третье мнение отличается от второго',
+          p: [
+            'Второе мнение проверяет один диагноз или одно решение. Третье мнение нужно позже, когда позади уже несколько обследований и курсов лечения. Оно собирает их в одну картину: что пробовали, почему не сработало и что пока никто не оценил.',
+          ],
+        },
+        {
+          h: 'С чем приходят чаще всего',
+          list: [
+            'Длительная боль в спине, шее и суставах',
+            'Стойкая усталость и истощение',
+            'Несколько диагнозов и препаратов без общего плана',
+            'Решение об операции или длительной терапии',
+          ],
+        },
+        {
+          h: 'Как это проходит',
+          list: [
+            'Вы заполняете бесплатную 6D-анкету и готовите выписки, анализы и список препаратов (фото или PDF)',
+            'В течение 48 часов я отвечаю, есть ли смысл в консультации',
+            'Согласуем время, 50 € оплачиваются заранее банковской картой через Stripe или переводом',
+            'Консультация и в течение 72 часов письменная карта случая',
+          ],
+        },
+      ],
+      redFlagsTitle: 'Когда не время для третьего мнения',
+      redFlags: [
+        'Боль в груди, одышка, признаки инсульта, сильное кровотечение, высокая температура — звоните 112',
+        'Резкое ухудшение за последние дни — к лечащему врачу или в неотложную помощь',
+      ],
+      faq: [
+        {
+          q: 'Что делать, если лечение не помогает уже несколько месяцев?',
+          a: 'Соберите все выписки и результаты и покажите их врачу, который посмотрит на случай целиком. При третьем мнении я изучаю всю документацию, провожу консультацию 60 минут и даю письменную карту: что установлено, что противоречит друг другу и что ещё не проверено.',
+        },
+        {
+          q: 'Сколько стоит третье мнение врача?',
+          a: '50 € за разбор документов, консультацию 60 минут и письменную карту случая. Страховка его не покрывает, направление не нужно.',
+        },
+        {
+          q: 'Как оплатить?',
+          a: 'Заранее банковской картой через Stripe или переводом на счёт. Ссылку на оплату или реквизиты пришлю после подтверждения времени.',
+        },
+        {
+          q: 'Есть ли русскоязычный врач для третьего мнения в Словакии и ЕС?',
+          a: 'Да. Я провожу консультации на русском языке онлайн и очно в Пьештяни. Выписки на словацком, чешском или английском объясню по-русски.',
+        },
+        {
+          q: 'Заменяет ли третье мнение лечащего врача?',
+          a: 'Нет. Лечение не меняйте без согласования с лечащим врачом. Письменную карту случая можно показать ему.',
+        },
+      ],
+      related: ['second-opinion', 'back-pain', 'fatigue', 'diagnostics'],
+    },
+    en: {
+      short: 'Third medical opinion',
+      title: 'Third Medical Opinion: Treatment Not Working? | Dr. Dzhamanbaev',
+      description:
+        'Seen two or more doctors and treatment still is not working? A third medical opinion: record review, 60-min consultation and a written case map. €50, online.',
+      h1: 'Third medical opinion: when treatment is not working',
+      lead:
+        'A third medical opinion is an independent review of your case when you have already seen at least two doctors and there is no improvement, or their recommendations conflict. I review all your records, hold a 60-minute consultation and give you a written case map. In English, Russian or Slovak, €50.',
+      sections: [
+        {
+          h: 'When a third opinion makes sense',
+          list: [
+            'The problem has lasted more than six months and you have seen at least two doctors',
+            'You have been through several treatments with weak or short-lived results',
+            'Different doctors have told you different things and you do not know whom to trust',
+            'You have several diagnoses and nobody has explained how they connect',
+            'You face a decision about surgery or long-term treatment',
+          ],
+        },
+        {
+          h: 'Why treatment may not be working',
+          p: [
+            'A chronic problem is rarely kept going by a single cause. It is usually a combination: movement pattern and protective muscle tension, sleep, long-term stress, medication and its side effects, other conditions. Each specialist sees their part and treats it correctly. Nobody may be putting the whole picture together.',
+            'A diagnosis can be correct but incomplete. Treatment then acts on one factor while the others keep the problem going. A third opinion looks for exactly these missing links.',
+          ],
+        },
+        {
+          h: 'What you get',
+          list: [
+            'A review of all your reports, test results and imaging reports, with a timeline of symptoms and treatment',
+            'A 60-minute consultation online (Zoom) or in person in Piešťany by arrangement',
+            'Within 72 hours, a written case map: what is established, what conflicts, what has not yet been checked',
+            'Questions to take to your treating doctor and possible next steps',
+          ],
+        },
+        {
+          h: 'How a third opinion differs from a second opinion',
+          p: [
+            'A second opinion checks one diagnosis or one decision. A third opinion comes later, after several examinations and treatments, and puts them into one picture: what was tried, why it did not work, and what nobody has assessed yet.',
+          ],
+        },
+        {
+          h: 'What people most often come with',
+          list: [
+            'Long-term back, neck and joint pain',
+            'Persistent fatigue and exhaustion',
+            'Several diagnoses and medications without a shared plan',
+            'A decision about surgery or long-term treatment',
+          ],
+        },
+        {
+          h: 'How it works',
+          list: [
+            'You fill in the free 6D questionnaire and prepare your reports, results and medication list (photos or PDF)',
+            'Within 48 hours I reply whether a consultation makes sense',
+            'We agree a time; the €50 is paid in advance by card via Stripe or by bank transfer',
+            'Consultation, then a written case map within 72 hours',
+          ],
+        },
+      ],
+      redFlagsTitle: 'When it is not the time for a third opinion',
+      redFlags: [
+        'Chest pain, breathlessness, signs of stroke, heavy bleeding, high fever — call 112',
+        'Sudden worsening in the last few days belongs with your treating doctor or emergency care',
+      ],
+      faq: [
+        {
+          q: 'What should I do if treatment has not helped for months?',
+          a: 'Gather all your reports and results and have them reviewed by a doctor who looks at the case as a whole. For a third opinion I review all your records, hold a 60-minute consultation and give you a written map: what is established, what conflicts and what has not been checked yet.',
+        },
+        {
+          q: 'How much does a third medical opinion cost?',
+          a: '€50 for the record review, a 60-minute consultation and a written case map. It is not covered by health insurance and no referral is needed.',
+        },
+        {
+          q: 'How do I pay?',
+          a: 'In advance by card via Stripe or by bank transfer. I send the payment link or bank details once the time is confirmed.',
+        },
+        {
+          q: 'Does a third opinion replace my treating doctor?',
+          a: 'No. Do not change treatment without agreeing it with your treating doctor. You can show them the written case map.',
+        },
+        {
+          q: 'In which languages can I send my records?',
+          a: 'English, Slovak, Czech or Russian. The consultation is held in English, Russian or Slovak.',
+        },
+      ],
+      related: ['second-opinion', 'back-pain', 'fatigue', 'diagnostics'],
     },
   },
 

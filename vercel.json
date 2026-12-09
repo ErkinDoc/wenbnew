@@ -113,6 +113,26 @@
       "permanent": false
     },
     {
+      "source": "/trete",
+      "destination": "/ru/trete-mnenie-vracha?utm_source=fb",
+      "permanent": false
+    },
+    {
+      "source": "/treti",
+      "destination": "/treti-nazor-lekara?utm_source=fbsk",
+      "permanent": false
+    },
+    {
+      "source": "/gbp3",
+      "destination": "/treti-nazor-lekara?utm_source=gbp",
+      "permanent": false
+    },
+    {
+      "source": "/third",
+      "destination": "/en/third-medical-opinion?utm_source=short",
+      "permanent": false
+    },
+    {
       "source": "/gbp",
       "destination": "/?utm_source=gbp",
       "permanent": false
@@ -207,6 +227,18 @@
     {
       "source": "/en/second-medical-opinion",
       "destination": "/en/second-medical-opinion/index.html"
+    },
+    {
+      "source": "/treti-nazor-lekara",
+      "destination": "/treti-nazor-lekara/index.html"
+    },
+    {
+      "source": "/ru/trete-mnenie-vracha",
+      "destination": "/ru/trete-mnenie-vracha/index.html"
+    },
+    {
+      "source": "/en/third-medical-opinion",
+      "destination": "/en/third-medical-opinion/index.html"
     },
     {
       "source": "/diagnostika",

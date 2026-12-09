@@ -109,6 +109,33 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.drerkin.eu/druhy-nazor-lekara"/>
   </url>
   <url>
+    <loc>https://www.drerkin.eu/treti-nazor-lekara</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://www.drerkin.eu/treti-nazor-lekara"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.drerkin.eu/ru/trete-mnenie-vracha"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.drerkin.eu/en/third-medical-opinion"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.drerkin.eu/treti-nazor-lekara"/>
+  </url>
+  <url>
+    <loc>https://www.drerkin.eu/ru/trete-mnenie-vracha</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://www.drerkin.eu/treti-nazor-lekara"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.drerkin.eu/ru/trete-mnenie-vracha"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.drerkin.eu/en/third-medical-opinion"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.drerkin.eu/treti-nazor-lekara"/>
+  </url>
+  <url>
+    <loc>https://www.drerkin.eu/en/third-medical-opinion</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://www.drerkin.eu/treti-nazor-lekara"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.drerkin.eu/ru/trete-mnenie-vracha"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.drerkin.eu/en/third-medical-opinion"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.drerkin.eu/treti-nazor-lekara"/>
+  </url>
+  <url>
     <loc>https://www.drerkin.eu/diagnostika</loc>
     <lastmod>2026-11-21</lastmod>
     <priority>0.8</priority>

@@ -217,7 +217,7 @@
       },
       {
         "question": "Ako sa objednám a ako zaplatím?",
-        "answer": "Vyplníte bezplatný dotazník. Do 48 hodín vám odpíšem, či má konzultácia zmysel, a navrhnem termín. 50 € uhradíte vopred prevodom na účet — údaje pošlem po potvrdení termínu."
+        "answer": "Vyplníte bezplatný dotazník. Do 48 hodín vám odpíšem, či má konzultácia zmysel, a navrhnem termín. 50 € uhradíte vopred platobnou kartou cez Stripe alebo prevodom na účet — odkaz na platbu alebo údaje pošlem po potvrdení termínu."
       },
       {
         "question": "Ako rýchlo odpoviete na dotazník?",
@@ -285,7 +285,7 @@
     "benefits": [
       "1. Bezplatný 6D dotazník online",
       "2. Do 48 hodín osobne odpíšem, či má konzultácia zmysel",
-      "3. Dohodneme termín, 50 € uhradíte vopred prevodom na účet",
+      "3. Dohodneme termín, 50 € uhradíte vopred kartou cez Stripe alebo prevodom",
       "4. 6D klinické zhodnotenie 60 min — online alebo osobne po dohode"
     ],
     "ctaAssessment": "Vyplniť bezplatný dotazník",
