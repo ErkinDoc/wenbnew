@@ -148,6 +148,21 @@
       "permanent": false
     },
     {
+      "source": "/recenzia",
+      "destination": "https://g.page/r/CZ8KX8HpI4ivEBM/review",
+      "permanent": false
+    },
+    {
+      "source": "/otzyv",
+      "destination": "https://g.page/r/CZ8KX8HpI4ivEBM/review",
+      "permanent": false
+    },
+    {
+      "source": "/review",
+      "destination": "https://g.page/r/CZ8KX8HpI4ivEBM/review",
+      "permanent": false
+    },
+    {
       "source": "/gbp",
       "destination": "/?utm_source=gbp",
       "permanent": false
