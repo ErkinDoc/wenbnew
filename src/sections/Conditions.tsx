@@ -7,7 +7,7 @@ import { topicPath, type TopicId } from '@/content/slugs';
 import { TOPIC_UI } from '@/content/topics';
 
 // Which topic page each condition card links to (same order as conditions.items)
-const CARD_TOPIC: (TopicId | null)[] = ['back-pain', null, 'fatigue', 'fatigue', 'second-opinion', 'second-opinion'];
+const CARD_TOPIC: (TopicId | null)[] = ['back-pain', null, 'fatigue', 'fatigue', 'third-opinion', 'second-opinion'];
 
 const ICONS = [Activity, Bone, BatteryLow, Flame, FileSearch, Eye];
 

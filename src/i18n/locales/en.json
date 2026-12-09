@@ -217,7 +217,7 @@
       },
       {
         "question": "How do I book and pay?",
-        "answer": "Fill in the free questionnaire. Within 48 hours I reply whether a consultation makes sense and suggest a time. The €50 is paid in advance by bank transfer — I send the details once the time is confirmed."
+        "answer": "Fill in the free questionnaire. Within 48 hours I reply whether a consultation makes sense and suggest a time. The €50 is paid in advance by card via Stripe or by bank transfer — I send the payment link or bank details once the time is confirmed."
       },
       {
         "question": "How quickly do you reply to the questionnaire?",
@@ -284,7 +284,7 @@
     "benefits": [
       "1. Free online 6D questionnaire",
       "2. Within 48 hours I reply personally whether a consultation makes sense",
-      "3. We agree a time; the €50 is paid in advance by bank transfer",
+      "3. We agree a time; the €50 is paid in advance by card via Stripe or by bank transfer",
       "4. 6D clinical assessment, 60 min — online or in person by arrangement"
     ],
     "ctaAssessment": "Take the free questionnaire",

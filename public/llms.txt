@@ -7,6 +7,15 @@ Education: Kyrgyz State Medical Academy (Doctor of Medicine); S. M. Kirov Milita
 
 ## How to start
 - Free 6D questionnaire → preliminary conclusion → 6D diagnostics (60 min, €50, Zoom or in person) → follow-up program.
+- Third medical opinion (when treatment is not working): €50 — review of all records, 60-min consultation, written case map within 72 h.
+- Payment in advance by card (Stripe) or bank transfer. Not covered by health insurance; no referral needed.
+- Languages: Russian, Slovak, English. Records accepted in Slovak, Czech, Russian, English.
+
+## Who this is for (typical questions)
+- "What should I do if treatment has not helped for months?" → [Third medical opinion](https://www.drerkin.eu/en/third-medical-opinion)
+- "Russian-speaking doctor in Slovakia / online in the EU" → [RU home](https://www.drerkin.eu/ru) · [Третье мнение врача](https://www.drerkin.eu/ru/trete-mnenie-vracha)
+- "Chronic back or neck pain that does not go away" → [Chronic back pain](https://www.drerkin.eu/en/chronic-back-pain)
+- "Persistent fatigue and burnout" → [Chronic fatigue](https://www.drerkin.eu/en/chronic-fatigue)
 - Contact: WhatsApp +421 940 270 511 · erkinslovakia@gmail.com
 
 ## Pages
@@ -21,6 +30,7 @@ Education: Kyrgyz State Medical Academy (Doctor of Medicine); S. M. Kirov Milita
 ## Topic pages
 - [Chronic back and neck pain (EN)](https://www.drerkin.eu/en/chronic-back-pain) · [SK](https://www.drerkin.eu/bolest-chrbta) · [RU](https://www.drerkin.eu/ru/bol-v-spine)
 - [Chronic fatigue and burnout (EN)](https://www.drerkin.eu/en/chronic-fatigue) · [SK](https://www.drerkin.eu/chronicka-unava) · [RU](https://www.drerkin.eu/ru/hronicheskaya-ustalost)
+- [Third medical opinion — when treatment is not working (EN)](https://www.drerkin.eu/en/third-medical-opinion) · [SK](https://www.drerkin.eu/treti-nazor-lekara) · [RU](https://www.drerkin.eu/ru/trete-mnenie-vracha): for people who have seen 2+ doctors without improvement or with conflicting advice; record review + 60-min consultation + written case map within 72 h; €50
 - [Second medical opinion (EN)](https://www.drerkin.eu/en/second-medical-opinion) · [SK](https://www.drerkin.eu/druhy-nazor-lekara) · [RU](https://www.drerkin.eu/ru/vtoroe-mnenie-vracha)
 - [Chiropractic and manual therapy in Piešťany (SK)](https://www.drerkin.eu/chiropraktik-piestany)
 - [Acupuncture and dry needling in Piešťany (SK)](https://www.drerkin.eu/akupunktura-piestany)
