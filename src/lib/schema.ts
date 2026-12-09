@@ -43,11 +43,15 @@ export function personNode(extra: Record<string, unknown> = {}) {
   };
 }
 
-/** The practice. Only properties valid for schema.org MedicalBusiness. */
+/**
+ * The practice. Only properties valid for schema.org MedicalBusiness.
+ * 'Organization' is listed explicitly (it is already a supertype of MedicalBusiness):
+ * some crawlers, e.g. Ahrefs AI Discoverability, only recognise the literal Organization type.
+ */
 export function businessNode(extra: Record<string, unknown> = {}) {
   const telephone = `+${WHATSAPP_NUMBER}`;
   return {
-    '@type': 'MedicalBusiness',
+    '@type': ['MedicalBusiness', 'Organization'],
     '@id': BUSINESS_ID,
     name: ENTITY_NAME,
     alternateName: ENTITY_ALTERNATE_NAMES,

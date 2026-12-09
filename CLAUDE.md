@@ -12,7 +12,7 @@ Vite + React SPA, prerendered to static HTML at build (`scripts/prerender.mjs`),
 
 ## Structured data (JSON-LD)
 - Entities live in `src/lib/schema.ts`: `Person` (`/#person`, the doctor) and `MedicalBusiness`
-  (`/#business`, the practice). Do not add the `Physician` type.
+  + `Organization` (`/#business`, the practice). Do not add the `Physician` type.
 - Person-only properties (education `alumniOf`, `knowsLanguage`) stay on Person; languages for
   contact go to `contactPoint.availableLanguage`. `medicalSpecialty` is not valid on MedicalBusiness.
 - Name, address and profiles come from `src/lib/entity.ts` and must match the Google Business Profile.
