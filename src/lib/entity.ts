@@ -25,4 +25,5 @@ export const ENTITY_SAME_AS = [
   'https://www.instagram.com/pain.therapy/',
   'https://www.youtube.com/@DoctorErkin',
   'https://www.linkedin.com/in/doctorerkin',
+  'https://www.linkedin.com/company/dr-erkin',
 ];
