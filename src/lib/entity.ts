@@ -5,6 +5,10 @@ export const ENTITY_ALTERNATE_NAMES = [
   'Dr. Erkinbek Dzhamanbaev',
   'Dr. Erkinbek Džamanbajev',
   'Др. Эркинбек Джаманбаев',
+  'Dr. Erkin Džamanbajev',
+  'Dr. Erkinbek Dzhamanbayev',
+  'Dr. Erkin Djamanbaev',
+  'Эркин Джаманбаев',
   'Dr. Erkin',
 ];
 export const RECEPTION_ADDRESS = {
@@ -21,4 +25,5 @@ export const ENTITY_SAME_AS = [
   'https://www.instagram.com/pain.therapy/',
   'https://www.youtube.com/@DoctorErkin',
   'https://www.linkedin.com/in/doctorerkin',
+  'https://www.linkedin.com/company/dr-erkin',
 ];

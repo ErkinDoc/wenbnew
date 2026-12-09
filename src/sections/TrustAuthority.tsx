@@ -12,23 +12,23 @@ export function TrustAuthority() {
   const stats = [
     { 
       icon: Clock, 
-      number: t('trust.stats.0.number'), // 5000+
-      label: t('trust.stats.0.label')    // pacientov
+      number: t('trust.stats.0.number'),
+      label: t('trust.stats.0.label')
     },
     { 
       icon: BookOpen, 
-      number: t('trust.stats.1.number'), // 30+
-      label: t('trust.stats.1.label')    // rokov praxe
+      number: t('trust.stats.1.number'),
+      label: t('trust.stats.1.label')
     },
     { 
       icon: MessageCircle, 
-      number: t('trust.stats.2.number'), // 70-85%
-      label: t('trust.stats.2.label')    // zlepšenie
+      number: t('trust.stats.2.number'),
+      label: t('trust.stats.2.label')
     },
     { 
       icon: Gift, 
-      number: t('trust.stats.3.number'), // 15
-      label: t('trust.stats.3.label')    // krajín Európy
+      number: t('trust.stats.3.number'),
+      label: t('trust.stats.3.label')
     },
   ];
 
