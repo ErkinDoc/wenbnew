@@ -35,6 +35,7 @@ export const TOPIC_SOURCES: Record<TopicId, { title: string; url: string }[]> = 
   fatigue: [
     { title: 'NICE NG206: ME/CFS — diagnosis and management', url: 'https://www.nice.org.uk/guidance/ng206' },
     { title: 'NICE NG188: Managing the long-term effects of COVID-19', url: 'https://www.nice.org.uk/guidance/ng188' },
+    { title: 'NHS: Tiredness and fatigue', url: 'https://www.nhs.uk/symptoms/tiredness-and-fatigue/' },
   ],
   'second-opinion': [
     { title: 'Directive 2011/24/EU on patients’ rights in cross-border healthcare', url: 'https://eur-lex.europa.eu/eli/dir/2011/24/oj' },

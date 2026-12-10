@@ -5,12 +5,15 @@ import { useNavigate, useLocation } from 'react-router-dom';
 import { Menu, X } from 'lucide-react';
 import { LanguageSwitcher } from '@/components/LanguageSwitcher';
 import { homePath, isLang } from '@/i18n';
+import { topicPath } from '@/content/slugs';
 
 interface NavigationProps {
   onAssessmentClick: () => void;
+  /** Overrides the CTA button text (e.g. the fatigue page opens its own questionnaire). */
+  ctaLabel?: string;
 }
 
-export function Navigation({ onAssessmentClick }: NavigationProps) {
+export function Navigation({ onAssessmentClick, ctaLabel }: NavigationProps) {
   const { t, i18n } = useTranslation();
   const navigate = useNavigate();
   const location = useLocation();
@@ -27,11 +30,13 @@ export function Navigation({ onAssessmentClick }: NavigationProps) {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
-  const navLinks = [
+  const navLang = isLang(lang) ? lang : 'sk';
+  const navLinks: { label: string; href: string; type: string; highlight?: boolean }[] = [
+    // Fatigue questionnaire page – highlighted, first in the menu (replaces "Publications")
+    { label: t('nav.fatigue'), href: topicPath('fatigue', navLang), type: 'route', highlight: true },
     { label: t('nav.method'), href: '#method', type: 'anchor' },
     { label: t('nav.services'), href: '#services', type: 'anchor' },
     { label: t('nav.global'), href: '#global', type: 'anchor' },
-    { label: t('nav.publications'), href: '/publications', type: 'route' },
     // Kniha je len po slovensky – odkaz sa zobrazuje iba v slovenskej verzii
     ...(i18n.language?.startsWith('sk') ? [{ label: 'Knihy', href: '/kniha', type: 'page' }] : []),
     { label: t('nav.faq'), href: '#faq', type: 'anchor' },
@@ -111,6 +116,18 @@ export function Navigation({ onAssessmentClick }: NavigationProps) {
             {/* Desktop Nav */}
             <nav className="hidden lg:flex items-center gap-6 xl:gap-8">
               {navLinks.map((link) => (
+                link.highlight ? (
+                  <a
+                    key={link.href}
+                    href={link.href}
+                    onClick={(e) => { e.preventDefault(); handleNavClick(link.href, link.type); }}
+                    aria-current={location.pathname === link.href ? 'page' : undefined}
+                    className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#E6F0EA] text-[14px] font-sans font-semibold text-[#2F6B47] hover:bg-[#4A7F5E] hover:text-white transition-colors"
+                  >
+                    <span className="w-2 h-2 rounded-full bg-[#4A7F5E]" aria-hidden />
+                    {link.label}
+                  </a>
+                ) : (
                 <button
                   key={link.href}
                   onClick={() => handleNavClick(link.href, link.type)}
@@ -118,6 +135,7 @@ export function Navigation({ onAssessmentClick }: NavigationProps) {
                 >
                   {link.label}
                 </button>
+                )
               ))}
             </nav>
 
@@ -132,7 +150,7 @@ export function Navigation({ onAssessmentClick }: NavigationProps) {
                            text-white text-[13px] font-sans font-medium rounded-lg 
                            transition-all transform hover:scale-105 active:scale-95 shadow-md"
               >
-                {t('hero.ctaAssessment')}
+                {ctaLabel ?? t('hero.ctaAssessment')}
               </button>
 
               <button
@@ -169,9 +187,11 @@ export function Navigation({ onAssessmentClick }: NavigationProps) {
                   <button
                     key={link.href}
                     onClick={() => handleNavClick(link.href, link.type)}
-                    className="block w-full text-left text-[16px] font-medium text-[#1A365D] 
-                               hover:text-[#68A07C] py-4 border-b border-[#E2E8F0] transition-colors"
+                    className={`flex items-center gap-2 w-full text-left text-[16px] py-4 border-b border-[#E2E8F0] transition-colors ${
+                      link.highlight ? 'font-semibold text-[#2F6B47]' : 'font-medium text-[#1A365D] hover:text-[#68A07C]'
+                    }`}
                   >
+                    {link.highlight && <span className="w-2 h-2 rounded-full bg-[#4A7F5E]" aria-hidden />}
                     {link.label}
                   </button>
                 ))}
@@ -186,7 +206,7 @@ export function Navigation({ onAssessmentClick }: NavigationProps) {
                   className="w-full py-4 bg-[#1A365D] hover:bg-[#2C5282] text-white 
                              font-semibold rounded-xl transition-all shadow-lg active:scale-95"
                 >
-                  {t('hero.ctaAssessment')}
+                  {ctaLabel ?? t('hero.ctaAssessment')}
                 </button>
               </div>
             </motion.div>

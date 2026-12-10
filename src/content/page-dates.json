@@ -16,18 +16,18 @@
   },
   "/chronicka-unava": {
     "published": "2026-11-08",
-    "modified": "2026-12-09",
-    "hash": "c205efdb3da31b17"
+    "modified": "2026-12-10",
+    "hash": "bb4748a46d9ab8ca"
   },
   "/ru/hronicheskaya-ustalost": {
     "published": "2026-11-08",
-    "modified": "2026-12-09",
-    "hash": "c83fe0dac94bf49c"
+    "modified": "2026-12-10",
+    "hash": "b584c286e19075c9"
   },
   "/en/chronic-fatigue": {
     "published": "2026-11-08",
-    "modified": "2026-12-09",
-    "hash": "446f1cf65d76faf6"
+    "modified": "2026-12-10",
+    "hash": "7ea4e64257c5186f"
   },
   "/druhy-nazor-lekara": {
     "published": "2026-11-08",
@@ -91,18 +91,18 @@
   },
   "/": {
     "published": "2026-03-06",
-    "modified": "2026-12-09",
-    "hash": "64e9c5711d3decbf"
+    "modified": "2026-12-10",
+    "hash": "931e46ac835dcb13"
   },
   "/ru": {
     "published": "2026-03-06",
-    "modified": "2026-12-09",
-    "hash": "714d332411f475ad"
+    "modified": "2026-12-10",
+    "hash": "3ad4a9aabf9a85f4"
   },
   "/en": {
     "published": "2026-03-06",
-    "modified": "2026-12-09",
-    "hash": "412dc79b6bf7114a"
+    "modified": "2026-12-10",
+    "hash": "e894a4ae2628bf0d"
   },
   "/publications": {
     "published": "2026-03-06",

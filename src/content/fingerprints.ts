@@ -2,6 +2,7 @@
 // to detect real content changes and keep dateModified / sitemap <lastmod> honest.
 import { TOPICS, TOPIC_SOURCES, TOPIC_UI } from './topics';
 import { TOPIC_IDS, topicLangs, topicPath } from './slugs';
+import { FATIGUE, FATIGUE_FORM_URL, FATIGUE_LANGS } from './fatigue';
 
 export function topicPageSources(): Record<string, unknown> {
   const out: Record<string, unknown> = {};
@@ -9,6 +10,15 @@ export function topicPageSources(): Record<string, unknown> {
     for (const lang of topicLangs(id)) {
       out[topicPath(id, lang)] = { content: TOPICS[id][lang], sources: TOPIC_SOURCES[id], ui: TOPIC_UI[lang] };
     }
+  }
+  // SK and RU fatigue pages are the questionnaire landing (src/pages/FatigueLanding.tsx).
+  for (const lang of FATIGUE_LANGS) {
+    out[topicPath('fatigue', lang)] = {
+      landing: FATIGUE[lang],
+      form: FATIGUE_FORM_URL[lang],
+      sources: TOPIC_SOURCES.fatigue,
+      ui: TOPIC_UI[lang],
+    };
   }
   return out;
 }

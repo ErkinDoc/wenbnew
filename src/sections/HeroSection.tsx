@@ -1,5 +1,9 @@
 import { motion } from 'framer-motion';
-import { Shield, Clock, Users, Globe, Award, MessageCircle } from 'lucide-react';
+import { Shield, Clock, Users, Globe, Award, MessageCircle, BatteryLow, ArrowRight } from 'lucide-react';
+import { Link } from 'react-router-dom';
+import { isLang } from '@/i18n';
+import { topicPath } from '@/content/slugs';
+import { FATIGUE_HERO } from '@/content/fatigue';
 import { whatsappUrl } from '@/lib/contact';
 import { useTranslation } from 'react-i18next';
 
@@ -9,7 +13,9 @@ interface HeroSectionProps {
 }
 
 export function HeroSection({ onAssessmentClick }: HeroSectionProps) {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
+  const code = (i18n.language || 'sk').split('-')[0];
+  const fatigue = code === 'sk' || code === 'ru' ? FATIGUE_HERO[code] : null;
   const waLink = whatsappUrl(t('whatsapp.defaultMessage'));
   
   const trustBadges = [
@@ -38,6 +44,18 @@ export function HeroSection({ onAssessmentClick }: HeroSectionProps) {
               transition={{ duration: 0.6, ease: 'easeOut' }}
             >
               <div>
+                {fatigue && isLang(code) && (
+                  <Link
+                    to={topicPath('fatigue', code)}
+                    className="group inline-flex items-center gap-2 mb-4 mr-2 pl-2 pr-4 py-1.5 rounded-full bg-[#4A7F5E] text-white text-[13px] font-sans font-semibold shadow-md hover:bg-[#3F7354] transition-colors"
+                  >
+                    <span className="inline-flex items-center justify-center w-6 h-6 rounded-full bg-white/20">
+                      <BatteryLow className="w-3.5 h-3.5" />
+                    </span>
+                    {fatigue}
+                    <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5" />
+                  </Link>
+                )}
                 <motion.div
                   className="inline-flex items-center gap-2 bg-[#1A365D]/5 text-[#1A365D]
                              px-4 py-2 rounded-full text-[12px] font-sans font-medium tracking-wider uppercase mb-4"

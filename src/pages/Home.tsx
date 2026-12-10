@@ -6,6 +6,7 @@ import { Toaster, toast } from 'sonner';
 import { Navigation } from '../sections/Navigation';
 import { HeroSection } from '../sections/HeroSection';
 import { Conditions } from '../sections/Conditions';
+import { FatigueTeaser } from '../sections/FatigueTeaser';
 import { Method6D } from '../sections/Method6D';
 import { GlobalExperience } from '../sections/GlobalExperience';
 import { Services } from '../sections/Services';
@@ -63,6 +64,7 @@ export function Home({ lang }: { lang: Lang }) {
 
       <main>
         <HeroSection onAssessmentClick={handleAssessmentClick} />
+        <FatigueTeaser />
         <Conditions />
         <Services onAssessmentClick={handleAssessmentClick} />
         <Method6D />
