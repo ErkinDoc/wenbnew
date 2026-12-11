@@ -14,7 +14,7 @@
     "specialty": "Lekár · komplexná diagnostika · chrbát, kĺby, chronická únava",
     "headline": "Keď každá diagnóza sedí, ale vám stále nie je dobre",
     "subheadline": "Bolesť chrbta a kĺbov, únava, viacero diagnóz od rôznych špecialistov. Pozriem sa, ako spolu súvisia, a dám vám nezávislý názor lekára. Prvý krok je bezplatný 6D dotazník online.",
-    "ctaAssessment": "Vyplniť bezplatný 6D dotazník",
+    "ctaAssessment": "Získať bezplatný rozbor",
     "ctaApply": "Opýtať sa pred objednaním",
     "badge1": "Online v celej EÚ",
     "badge2": "30+ rokov praxe",
@@ -151,7 +151,7 @@
           "Odporúčanie, či má zmysel pokračovať",
           "Nie je to diagnóza ani urgentná pomoc"
         ],
-        "cta": "Vyplniť dotazník"
+        "cta": "Začať bezplatný rozbor"
       },
       {
         "title": "6D klinické zhodnotenie — 50 €",
@@ -289,7 +289,7 @@
       "3. Dohodneme termín, 50 € uhradíte vopred kartou cez Stripe alebo prevodom",
       "4. 6D klinické zhodnotenie 60 min — online alebo osobne po dohode"
     ],
-    "ctaAssessment": "Vyplniť bezplatný dotazník",
+    "ctaAssessment": "Získať bezplatný rozbor",
     "ctaApply": "Opýtať sa pred objednaním",
     "guarantee": "Odpovedám osobne — bez call centra a sekretárky."
   },

@@ -96,7 +96,7 @@ export const TOPIC_UI: Record<
     ctaTitle: 'Prvý krok: bezplatný 6D dotazník',
     ctaText:
       'Vyplníte ho online. Do 48 hodín ho osobne preštudujem a odpíšem, či má zmysel pokračovať 6D klinickým zhodnotením (60 min, 50 € vopred kartou cez Stripe alebo prevodom).',
-    ctaForm: 'Vyplniť 6D dotazník',
+    ctaForm: 'Získať bezplatný rozbor',
     ctaWa: 'Opýtať sa pred objednaním',
     faq: 'Časté otázky',
     related: 'Súvisiace témy',
@@ -117,7 +117,7 @@ export const TOPIC_UI: Record<
     ctaTitle: 'Первый шаг: бесплатная 6D-анкета',
     ctaText:
       'Заполняется онлайн. В течение 48 часов я лично изучу её и отвечу, есть ли смысл переходить к 6D-оценке (60 мин, 50 € заранее картой через Stripe или переводом).',
-    ctaForm: 'Заполнить 6D-анкету',
+    ctaForm: 'Получить бесплатный разбор',
     ctaWa: 'Задать вопрос до записи',
     faq: 'Частые вопросы',
     related: 'Связанные темы',

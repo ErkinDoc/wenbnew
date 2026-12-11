@@ -65,7 +65,7 @@ export const FATIGUE: Record<FatigueLang, FatigueLanding> = {
     h1: 'Chronická únava: zistite, odkiaľ prichádza',
     lead:
       'Únava, ktorá neprejde ani po spánku či dovolenke, má vždy príčinu. Niekedy jednu, častejšie niekoľko naraz. Vyplňte podrobný lekársky dotazník a ja vám osobne napíšem, čo môže za vašou únavou stáť a aké vyšetrenia dávajú zmysel.',
-    cta: 'Vyplniť bezplatný dotazník',
+    cta: 'Zistiť, čo stojí za únavou — zadarmo',
     ctaSecondary: 'Ako to prebieha',
     facts: ['53 krátkych otázok', '10 – 15 minút', 'Bezplatne', 'Odpoveď cez WhatsApp'],
     recognizeTitle: 'Poznáte to?',
@@ -178,7 +178,7 @@ export const FATIGUE: Record<FatigueLang, FatigueLanding> = {
     h1: 'Хроническая усталость: найдём, откуда она',
     lead:
       'Усталость, которая не проходит ни после сна, ни после отпуска, всегда имеет причину. Иногда одну, чаще несколько сразу. Заполните подробную врачебную анкету, и я лично напишу вам, что может стоять за вашей усталостью и какие обследования имеют смысл.',
-    cta: 'Заполнить бесплатную анкету',
+    cta: 'Узнать, что стоит за усталостью — бесплатно',
     ctaSecondary: 'Как это работает',
     facts: ['53 коротких вопроса', '10–15 минут', 'Бесплатно', 'Ответ в WhatsApp'],
     recognizeTitle: 'Узнаёте себя?',
