@@ -22,9 +22,9 @@ import { SeoHead } from '../components/SeoHead';
 import { isLang, homePath, type Lang } from '@/i18n';
 
 const TOAST: Record<Lang, { title: string; desc: string }> = {
-  ru: { title: 'Открываем 6D-анкету', desc: 'Анкета откроется в новой вкладке (Google Forms).' },
+  ru: { title: 'Открываем 6D-анкету', desc: 'Анкета откроется в новой вкладке.' },
   en: { title: 'Opening the 6D questionnaire', desc: 'It opens in a new tab (Google Forms).' },
-  sk: { title: 'Otvárame 6D dotazník', desc: 'Dotazník sa otvorí v novej karte (Google Forms).' },
+  sk: { title: 'Otvárame 6D dotazník', desc: 'Dotazník sa otvorí v novej karte.' },
 };
 
 export function Home({ lang }: { lang: Lang }) {
