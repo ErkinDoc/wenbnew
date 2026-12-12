@@ -1,108 +1,108 @@
 {
   "/bolest-chrbta": {
     "published": "2026-11-08",
-    "modified": "2026-12-09",
-    "hash": "4a539a52c7ebe588"
+    "modified": "2026-12-12",
+    "hash": "311a7489ac9f4d4c"
   },
   "/ru/bol-v-spine": {
     "published": "2026-11-08",
-    "modified": "2026-12-09",
-    "hash": "93a5d50c81f71e33"
+    "modified": "2026-12-12",
+    "hash": "57d4c9fd1cacc6a4"
   },
   "/en/chronic-back-pain": {
     "published": "2026-11-08",
-    "modified": "2026-12-09",
-    "hash": "2930d8171d9deeab"
+    "modified": "2026-12-12",
+    "hash": "2d97463056d026e1"
   },
   "/chronicka-unava": {
     "published": "2026-11-08",
-    "modified": "2026-12-10",
-    "hash": "633cd81aa72ee16c"
+    "modified": "2026-12-12",
+    "hash": "d4a1218cbd1d8984"
   },
   "/ru/hronicheskaya-ustalost": {
     "published": "2026-11-08",
-    "modified": "2026-12-10",
-    "hash": "1f5735f7a1a46772"
+    "modified": "2026-12-12",
+    "hash": "02135cf087498c4c"
   },
   "/en/chronic-fatigue": {
     "published": "2026-11-08",
-    "modified": "2026-12-10",
-    "hash": "7ea4e64257c5186f"
+    "modified": "2026-12-12",
+    "hash": "ec541075f133f868"
   },
   "/druhy-nazor-lekara": {
     "published": "2026-11-08",
-    "modified": "2026-12-09",
-    "hash": "c8b743d4546e9512"
+    "modified": "2026-12-12",
+    "hash": "df8481484480917a"
   },
   "/ru/vtoroe-mnenie-vracha": {
     "published": "2026-11-08",
-    "modified": "2026-12-09",
-    "hash": "d8fc122320b12bab"
+    "modified": "2026-12-12",
+    "hash": "fccc313759ec4e89"
   },
   "/en/second-medical-opinion": {
     "published": "2026-11-08",
-    "modified": "2026-12-09",
-    "hash": "559530a44d0cc388"
+    "modified": "2026-12-12",
+    "hash": "6dc243d2db57c5b5"
   },
   "/treti-nazor-lekara": {
     "published": "2026-12-09",
-    "modified": "2026-12-09",
-    "hash": "77992a0eb4651217"
+    "modified": "2026-12-12",
+    "hash": "f3048dc8c9091aa7"
   },
   "/ru/trete-mnenie-vracha": {
     "published": "2026-12-09",
-    "modified": "2026-12-09",
-    "hash": "458188ea860a518c"
+    "modified": "2026-12-12",
+    "hash": "d96922f1019d4a58"
   },
   "/en/third-medical-opinion": {
     "published": "2026-12-09",
-    "modified": "2026-12-09",
-    "hash": "3533203a58e6496c"
+    "modified": "2026-12-12",
+    "hash": "298ef9e78126debd"
   },
   "/diagnostika": {
     "published": "2026-11-08",
-    "modified": "2026-12-09",
-    "hash": "7289131ae320307c"
+    "modified": "2026-12-12",
+    "hash": "e4d6c253005c126c"
   },
   "/ru/diagnostika": {
     "published": "2026-11-08",
-    "modified": "2026-12-09",
-    "hash": "f8be8d3389d5fec1"
+    "modified": "2026-12-12",
+    "hash": "c3a077c0bb36787f"
   },
   "/en/diagnostics": {
     "published": "2026-11-08",
-    "modified": "2026-12-09",
-    "hash": "fb77cbe6a7ee7143"
+    "modified": "2026-12-12",
+    "hash": "f241579a56f49d2e"
   },
   "/chiropraktik-piestany": {
     "published": "2026-11-21",
-    "modified": "2026-12-09",
-    "hash": "fe2b36f090feee80"
+    "modified": "2026-12-12",
+    "hash": "9a7da7aca0816c43"
   },
   "/akupunktura-piestany": {
     "published": "2026-11-21",
-    "modified": "2026-12-09",
-    "hash": "dc40ffdcbe1fde7a"
+    "modified": "2026-12-12",
+    "hash": "7870e125a502477d"
   },
   "/liecba-bolesti": {
     "published": "2026-11-21",
-    "modified": "2026-12-09",
-    "hash": "54e6787e1551a14e"
+    "modified": "2026-12-12",
+    "hash": "53fab7d942a89dbd"
   },
   "/": {
     "published": "2026-03-06",
-    "modified": "2026-12-11",
-    "hash": "40aae05d079d128b"
+    "modified": "2026-12-12",
+    "hash": "346e6e567fa9f9cc"
   },
   "/ru": {
     "published": "2026-03-06",
-    "modified": "2026-12-11",
-    "hash": "c21ccdbafeb5396d"
+    "modified": "2026-12-12",
+    "hash": "ffb2bb1f64902e4c"
   },
   "/en": {
     "published": "2026-03-06",
-    "modified": "2026-12-10",
-    "hash": "e894a4ae2628bf0d"
+    "modified": "2026-12-12",
+    "hash": "b5da9e175ffb93ba"
   },
   "/publications": {
     "published": "2026-03-06",

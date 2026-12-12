@@ -150,7 +150,7 @@ export function Navigation({ onAssessmentClick, ctaLabel }: NavigationProps) {
                            text-white text-[13px] font-sans font-medium rounded-lg 
                            transition-all transform hover:scale-105 active:scale-95 shadow-md"
               >
-                {ctaLabel ?? t('hero.ctaAssessment')}
+                {ctaLabel ?? t('hero.ctaAssessmentShort')}
               </button>
 
               <button
@@ -206,7 +206,7 @@ export function Navigation({ onAssessmentClick, ctaLabel }: NavigationProps) {
                   className="w-full py-4 bg-[#1A365D] hover:bg-[#2C5282] text-white 
                              font-semibold rounded-xl transition-all shadow-lg active:scale-95"
                 >
-                  {ctaLabel ?? t('hero.ctaAssessment')}
+                  {ctaLabel ?? t('hero.ctaAssessmentShort')}
                 </button>
               </div>
             </motion.div>
