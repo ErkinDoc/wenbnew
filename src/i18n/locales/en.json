@@ -14,13 +14,14 @@
     "specialty": "Physician · comprehensive diagnostics · back, joints, chronic fatigue",
     "headline": "When every diagnosis is right — and you still don’t feel well",
     "subheadline": "Back and joint pain, fatigue, several diagnoses from different specialists. I look at how they connect and give you an independent medical opinion. The first step is a free online 6D questionnaire.",
-    "ctaAssessment": "Take the free 6D questionnaire",
+    "ctaAssessment": "Get a holistic assessment of my health",
+    "ctaAssessmentShort": "Get my assessment",
     "ctaApply": "Ask a question first",
     "badge1": "Online across the EU",
     "badge2": "30+ years",
     "badge3": "EN · SK · RU",
     "badge4": "6 countries",
-    "ctaNote": "The questionnaire is free · 60-min consultation: €50 · in English, Russian and Slovak · reply within 48 hours",
+    "ctaNote": "The questionnaire is free, with no obligation · I reply personally within 48 hours · 60-min consultation: €50 · in English, Russian and Slovak",
     "yearsLabel": "years of practice"
   },
   "method6d": {
@@ -139,7 +140,7 @@
           "Advice on whether to continue",
           "Not a diagnosis and not urgent care"
         ],
-        "cta": "Take the questionnaire"
+        "cta": "Get a holistic assessment of my health"
       },
       {
         "title": "6D clinical assessment — €50",
@@ -288,7 +289,7 @@
       "3. We agree a time; the €50 is paid in advance by card via Stripe or by bank transfer",
       "4. 6D clinical assessment, 60 min — online or in person by arrangement"
     ],
-    "ctaAssessment": "Take the free questionnaire",
+    "ctaAssessment": "Get a holistic assessment of my health",
     "ctaApply": "Ask a question first",
     "guarantee": "I reply personally — no call centre, no assistants."
   },

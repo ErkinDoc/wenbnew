@@ -96,7 +96,7 @@ export const TOPIC_UI: Record<
     ctaTitle: 'Prvý krok: bezplatný 6D dotazník',
     ctaText:
       'Vyplníte ho online. Do 48 hodín ho osobne preštudujem a odpíšem, či má zmysel pokračovať 6D klinickým zhodnotením (60 min, 50 € vopred kartou cez Stripe alebo prevodom).',
-    ctaForm: 'Vyplniť 6D dotazník',
+    ctaForm: 'Získať celostné zhodnotenie môjho stavu',
     ctaWa: 'Opýtať sa pred objednaním',
     faq: 'Časté otázky',
     related: 'Súvisiace témy',
@@ -117,7 +117,7 @@ export const TOPIC_UI: Record<
     ctaTitle: 'Первый шаг: бесплатная 6D-анкета',
     ctaText:
       'Заполняется онлайн. В течение 48 часов я лично изучу её и отвечу, есть ли смысл переходить к 6D-оценке (60 мин, 50 € заранее картой через Stripe или переводом).',
-    ctaForm: 'Заполнить 6D-анкету',
+    ctaForm: 'Получить целостную оценку моего состояния',
     ctaWa: 'Задать вопрос до записи',
     faq: 'Частые вопросы',
     related: 'Связанные темы',
@@ -138,7 +138,7 @@ export const TOPIC_UI: Record<
     ctaTitle: 'First step: the free 6D questionnaire',
     ctaText:
       'You fill it in online. Within 48 hours I review it personally and reply whether it makes sense to continue with the 6D clinical assessment (60 min, €50 paid in advance by card via Stripe or by bank transfer).',
-    ctaForm: 'Fill in the 6D questionnaire',
+    ctaForm: 'Get a holistic assessment of my health',
     ctaWa: 'Ask a question first',
     faq: 'Frequently asked questions',
     related: 'Related topics',
