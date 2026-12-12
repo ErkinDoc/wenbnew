@@ -1107,7 +1107,7 @@ export const TOPICS: Record<TopicId, Partial<Record<TopicLang, TopicContent>>> =
           list: [
             'Lekárske správy a výsledky za posledné 1–2 roky',
             'Zoznam liekov a doplnkov',
-            'Po vyšetreniach ich výsledky (fotky alebo PDF)',
+            'Výsledky odporúčaných vyšetrení (fotky alebo PDF)',
           ],
         },
       ],
@@ -1173,7 +1173,7 @@ export const TOPICS: Record<TopicId, Partial<Record<TopicLang, TopicContent>>> =
           list: [
             'Выписки и результаты обследований за последние 1–2 года',
             'Список препаратов и БАДов',
-            'После обследований — их результаты (фото или PDF)',
+            'Результаты рекомендованных обследований (фото или PDF)',
           ],
         },
       ],
@@ -1239,7 +1239,7 @@ export const TOPICS: Record<TopicId, Partial<Record<TopicLang, TopicContent>>> =
           list: [
             'Medical reports and results from the last 1–2 years',
             'A list of medication and supplements',
-            'After the tests: their results (photos or PDF)',
+            'Results of the recommended tests (photos or PDF)',
           ],
         },
       ],
