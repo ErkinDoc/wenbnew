@@ -6,8 +6,8 @@ Names: Dr. Erkin Dzhamanbaev (canonical) · Dr. Erkinbek Dzhamanbaev · Dr. Erki
 Education: Kyrgyz State Medical Academy (Doctor of Medicine); S. M. Kirov Military Medical Academy (PhD); MBA. Medical specialization obtained in Spain.
 
 ## How to start
-- Free 6D questionnaire → preliminary conclusion → 6D diagnostics (60 min, €50, Zoom or in person) → follow-up program.
-- Third medical opinion (when treatment is not working): €50 — review of all records, 60-min consultation, written case map within 72 h.
+- Any free questionnaire (6D, fatigue) → free preliminary conclusion with recommendations for further tests → patient sends test results → written final conclusion (€50) → optional follow-up program.
+- Third medical opinion (when treatment is not working): review of all records and a free preliminary conclusion; after further tests, a written final conclusion (case map) within 72 h for €50.
 - Payment in advance by card (Stripe) or bank transfer. Not covered by health insurance; no referral needed.
 - Languages: Russian, Slovak, English. Records accepted in Slovak, Czech, Russian, English.
 
@@ -31,7 +31,7 @@ Education: Kyrgyz State Medical Academy (Doctor of Medicine); S. M. Kirov Milita
 ## Topic pages
 - [Chronic back and neck pain (EN)](https://www.drerkin.eu/en/chronic-back-pain) · [SK](https://www.drerkin.eu/bolest-chrbta) · [RU](https://www.drerkin.eu/ru/bol-v-spine)
 - [Chronic fatigue and burnout (EN)](https://www.drerkin.eu/en/chronic-fatigue) · [SK](https://www.drerkin.eu/chronicka-unava) · [RU](https://www.drerkin.eu/ru/hronicheskaya-ustalost)
-- [Third medical opinion — when treatment is not working (EN)](https://www.drerkin.eu/en/third-medical-opinion) · [SK](https://www.drerkin.eu/treti-nazor-lekara) · [RU](https://www.drerkin.eu/ru/trete-mnenie-vracha): for people who have seen 2+ doctors without improvement or with conflicting advice; record review + 60-min consultation + written case map within 72 h; €50
+- [Third medical opinion — when treatment is not working (EN)](https://www.drerkin.eu/en/third-medical-opinion) · [SK](https://www.drerkin.eu/treti-nazor-lekara) · [RU](https://www.drerkin.eu/ru/trete-mnenie-vracha): for people who have seen 2+ doctors without improvement or with conflicting advice; record review + free preliminary conclusion; after further tests a written final conclusion (case map) within 72 h for €50
 - [Second medical opinion (EN)](https://www.drerkin.eu/en/second-medical-opinion) · [SK](https://www.drerkin.eu/druhy-nazor-lekara) · [RU](https://www.drerkin.eu/ru/vtoroe-mnenie-vracha)
 - [Chiropractic and manual therapy in Piešťany (SK)](https://www.drerkin.eu/chiropraktik-piestany)
 - [Acupuncture and dry needling in Piešťany (SK)](https://www.drerkin.eu/akupunktura-piestany)
