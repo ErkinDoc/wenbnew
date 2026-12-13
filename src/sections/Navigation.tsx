@@ -4,6 +4,7 @@ import { useTranslation } from 'react-i18next';
 import { useNavigate, useLocation } from 'react-router-dom';
 import { Menu, X } from 'lucide-react';
 import { LanguageSwitcher } from '@/components/LanguageSwitcher';
+import { QuickActions } from '@/components/QuickActions';
 import { homePath, isLang } from '@/i18n';
 import { topicPath } from '@/content/slugs';
 
@@ -32,8 +33,9 @@ export function Navigation({ onAssessmentClick, ctaLabel }: NavigationProps) {
 
   const navLang = isLang(lang) ? lang : 'sk';
   const navLinks: { label: string; href: string; type: string; highlight?: boolean }[] = [
-    // Fatigue questionnaire page – highlighted, first in the menu (replaces "Publications")
-    { label: t('nav.fatigue'), href: topicPath('fatigue', navLang), type: 'route', highlight: true },
+    // Fatigue and weight questionnaires are in the always-visible QuickActions row under the header (SK/RU).
+    // English keeps the old highlighted fatigue link.
+    ...(navLang === 'en' ? [{ label: t('nav.fatigue'), href: topicPath('fatigue', navLang), type: 'route', highlight: true }] : []),
     { label: t('nav.method'), href: '#method', type: 'anchor' },
     { label: t('nav.services'), href: '#services', type: 'anchor' },
     { label: t('nav.global'), href: '#global', type: 'anchor' },
@@ -162,6 +164,7 @@ export function Navigation({ onAssessmentClick, ctaLabel }: NavigationProps) {
               </button>
             </div>
           </div>
+          <QuickActions />
         </div>
       </motion.header>
 

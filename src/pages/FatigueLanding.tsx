@@ -166,7 +166,7 @@ export function FatigueLanding({ lang }: { lang: FatigueLang }) {
 
       <main>
         {/* ── Hero ── */}
-        <section className="relative bg-gradient-to-br from-[#F7F9FC] via-white to-[#E6F0EA] pt-28 pb-14 lg:pt-36 lg:pb-20">
+        <section className="relative bg-gradient-to-br from-[#F7F9FC] via-white to-[#E6F0EA] pt-40 pb-14 sm:pt-36 lg:pt-44 lg:pb-20">
           <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
             <nav aria-label="breadcrumb" className="mb-6 text-[13px] font-sans text-[#5A6577]">
               <ol className="flex items-center gap-1 flex-wrap">

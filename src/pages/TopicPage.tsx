@@ -155,7 +155,7 @@ export function TopicPage({ id, lang }: { id: TopicId; lang: Lang }) {
 
       <Navigation onAssessmentClick={openForm} />
 
-      <main className="pt-28 pb-16">
+      <main className="pt-40 sm:pt-36 pb-16">
         <article className="max-w-3xl mx-auto px-4 sm:px-6">
           <nav aria-label="breadcrumb" className="mb-6 text-[13px] font-sans text-[#5A6577]">
             <ol className="flex items-center gap-1 flex-wrap">
