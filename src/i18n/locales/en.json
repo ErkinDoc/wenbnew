@@ -73,15 +73,11 @@
     "locations": [
       {
         "country": "Kyrgyzstan",
-        "details": "Where the professional journey began."
+        "details": "Where the professional journey began: Kyrgyz National Institute of Cardiology (1989–1992); KAMEK Medical Center, Bishkek: pain management (2018–2019)."
       },
       {
         "country": "Moscow · St. Petersburg",
         "details": "Clinical practice and professional growth."
-      },
-      {
-        "country": "Spain",
-        "details": "Medical specialization obtained."
       },
       {
         "country": "Seoul (Korea)",
@@ -89,11 +85,11 @@
       },
       {
         "country": "Quito (Ecuador)",
-        "details": "International professional experience."
+        "details": "Pablo Arturo Suárez Hospital: medical consultant (2018)."
       },
       {
         "country": "Slovakia",
-        "details": "Banka near Piešťany — practice and online consultations for patients across the EU."
+        "details": "ADELI Medical Center, Piešťany: Chief Medical Director (2020–2022); KLINIKA REFIT, Bratislava: rehabilitation physician (2022–2023). Banka near Piešťany — practice and online consultations for patients across the EU."
       }
     ],
     "membershipsTitle": "Approach",
@@ -104,9 +100,11 @@
     ],
     "certificationsTitle": "Education",
     "certifications": [
-      "PhD",
-      "MBA",
-      "Medical specialization — Spain"
+      "Kyrgyz State Medical University — physician (1987)",
+      "Specializations: internal medicine (1989), anesthesiology and intensive care (1990)",
+      "PhD (Doctor of Medical Sciences) — Military Medical Academy, St. Petersburg (1995–1996)",
+      "MBA, healthcare management (2010–2015)",
+      "Ayurveda and panchakarma — India (2018–2019)"
     ],
     "label": "Professional path"
   },
@@ -178,7 +176,7 @@
     "credentialsTitle": "Qualifications",
     "credentials": [
       "PhD, MBA",
-      "Medical specialization obtained in Spain",
+      "Medical specialization: internal medicine, anesthesiology and intensive care (1989–1990)",
       "Author of the 6D Navigation method (Medicine of Coherence)",
       "30+ years of clinical practice"
     ],

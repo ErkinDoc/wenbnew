@@ -90,7 +90,7 @@ export const TOPIC_UI: Record<
     author: 'Autor a odborná revízia',
     authorName: 'Dr. Erkinbek Džamanbajev, PhD, MBA',
     authorBio:
-      'Lekár s 30+ rokmi klinickej praxe (Kirgizsko, Moskva, Petrohrad, Španielsko, Soul, Quito, Slovensko). Lekársku špecializáciu získal v Španielsku. Autor metódy 6D navigácie (Medicine of Coherence) a viac ako 20 kníh. Konzultuje po slovensky, rusky a anglicky.',
+      'Lekár s 30+ rokmi klinickej praxe (Kirgizsko, Moskva, Petrohrad, Soul, Quito, Slovensko). Lekárske vzdelanie získal v Kirgizsku (1987), špecializácie v rokoch 1989–1990, PhD vo Vojenskej lekárskej akadémii v Petrohrade (1995–1996). Autor metódy 6D navigácie (Medicine of Coherence) a viac ako 20 kníh. Konzultuje po slovensky, rusky a anglicky.',
     reviewed: 'Posledná revízia',
     updated: 'Aktualizované',
     ctaTitle: 'Prvý krok: bezplatný 6D dotazník',
@@ -111,7 +111,7 @@ export const TOPIC_UI: Record<
     author: 'Автор и медицинская редакция',
     authorName: 'Др. Эркинбек Джаманбаев, PhD, MBA',
     authorBio:
-      'Врач с 30+ годами клинической практики (Кыргызстан, Москва, Санкт-Петербург, Испания, Сеул, Кито, Словакия). Врачебную специализацию получил в Испании. Автор метода 6D-навигации (Medicine of Coherence) и более 20 книг. Консультирует на русском, словацком и английском.',
+      'Врач с 30+ годами клинической практики (Кыргызстан, Москва, Санкт-Петербург, Сеул, Кито, Словакия). Медицинское образование получил в Кыргызстане (1987), специализации — в 1989–1990 годах, PhD — в Военно-медицинской академии в Санкт-Петербурге (1995–1996). Автор метода 6D-навигации (Medicine of Coherence) и более 20 книг. Консультирует на русском, словацком и английском.',
     reviewed: 'Последняя редакция',
     updated: 'Обновлено',
     ctaTitle: 'Первый шаг: бесплатная 6D-анкета',
@@ -132,7 +132,7 @@ export const TOPIC_UI: Record<
     author: 'Author and medical review',
     authorName: 'Dr. Erkinbek Dzhamanbaev, PhD, MBA',
     authorBio:
-      'Physician with 30+ years of clinical practice (Kyrgyzstan, Moscow, St. Petersburg, Spain, Seoul, Quito, Slovakia). Obtained his medical specialization in Spain. Author of the 6D Navigation method (Medicine of Coherence) and more than 20 books. Consults in English, Russian and Slovak.',
+      'Physician with 30+ years of clinical practice (Kyrgyzstan, Moscow, St. Petersburg, Seoul, Quito, Slovakia). Medical degree from Kyrgyzstan (1987), specializations in internal medicine and anesthesiology/intensive care (1989–1990), PhD from the Military Medical Academy in St. Petersburg (1995–1996). Author of the 6D Navigation method (Medicine of Coherence) and more than 20 books. Consults in English, Russian and Slovak.',
     reviewed: 'Last reviewed',
     updated: 'Updated',
     ctaTitle: 'First step: the free 6D questionnaire',

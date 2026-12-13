@@ -73,15 +73,11 @@
     "locations": [
       {
         "country": "Kirgizsko",
-        "details": "Začiatok profesijnej cesty."
+        "details": "Začiatok profesijnej cesty: Kirgizský národný inštitút kardiológie (1989–1992); KAMEK, Biškek: manažment bolesti (2018–2019)."
       },
       {
         "country": "Moskva · Petrohrad",
         "details": "Klinická prax a odborný rast."
-      },
-      {
-        "country": "Španielsko",
-        "details": "Získaná lekárska špecializácia."
       },
       {
         "country": "Soul (Kórea)",
@@ -89,11 +85,11 @@
       },
       {
         "country": "Quito (Ekvádor)",
-        "details": "Medzinárodná profesijná skúsenosť."
+        "details": "Nemocnica Pablo Arturo Suárez: lekársky konzultant (2018)."
       },
       {
         "country": "Slovensko",
-        "details": "Banka pri Piešťanoch — prax a online konzultácie pre pacientov z celej EÚ."
+        "details": "ADELI Medical Center, Piešťany: hlavný lekársky riaditeľ (2020–2022); KLINIKA REFIT, Bratislava: lekár rehabilitácie (2022–2023). Banka pri Piešťanoch — prax a online konzultácie pre pacientov z celej EÚ."
       }
     ],
     "membershipsTitle": "Prístup",
@@ -104,9 +100,11 @@
     ],
     "certificationsTitle": "Vzdelanie",
     "certifications": [
-      "PhD",
-      "MBA",
-      "Lekárska špecializácia — Španielsko"
+      "Kirgizská štátna lekárska univerzita — lekár (1987)",
+      "Špecializácie: interné lekárstvo (1989), anestéziológia a intenzívna medicína (1990)",
+      "PhD (doktor lekárskych vied) — Vojenská lekárska akadémia, Petrohrad (1995–1996)",
+      "MBA — zdravotnícky manažment (2010–2015)",
+      "Ajurvéda a pančakarma — India (2018–2019)"
     ],
     "label": "Profesijná cesta"
   },
@@ -178,7 +176,7 @@
     "credentialsTitle": "Kvalifikácia",
     "credentials": [
       "PhD, MBA",
-      "Lekárska špecializácia získaná v Španielsku",
+      "Lekárska špecializácia: interné lekárstvo, anestéziológia a intenzívna medicína (1989–1990)",
       "Autor metódy 6D navigácie (Medicine of Coherence)",
       "30+ rokov klinickej praxe"
     ],

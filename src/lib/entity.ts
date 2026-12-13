@@ -10,7 +10,7 @@ export const ENTITY_ALTERNATE_NAMES = [
 export const ENTITY_GIVEN_NAME = 'Erkinbek';
 export const ENTITY_FAMILY_NAME = 'Dzhamanbaev';
 export const ENTITY_EMAIL = 'erkinslovakia@gmail.com';
-export const ENTITY_EDUCATION = ['Kyrgyz State Medical Academy', 'S. M. Kirov Military Medical Academy'];
+export const ENTITY_EDUCATION = ['Kyrgyz State Medical University', 'Military Medical Academy, Saint Petersburg'];
 export const ENTITY_LANGUAGES = ['sk', 'ru', 'en'];
 export const RECEPTION_ADDRESS = {
   '@type': 'PostalAddress',
