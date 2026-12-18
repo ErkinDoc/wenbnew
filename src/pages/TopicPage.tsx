@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { PainTeaser } from '@/sections/PainTeaser';
 import { Helmet } from 'react-helmet-async';
 import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
@@ -39,6 +40,8 @@ export function TopicPage({ id, lang }: { id: TopicId; lang: Lang }) {
   const reviewed = maxDate(LAST_REVIEWED, dates.published);
   const image = `${SITE_URL}/og-${lang}.jpg`;
   const formUrl = t('contact.form.url');
+  // Pain pages (SK/RU) lead to the free pain questionnaire in the middle of the article.
+  const painTopic = (id === 'back-pain' || id === 'pain-treatment') && (lang === 'sk' || lang === 'ru');
 
   useEffect(() => {
     if (i18n.language !== lang) i18n.changeLanguage(lang).then(() => force((n) => n + 1));
@@ -192,7 +195,7 @@ export function TopicPage({ id, lang }: { id: TopicId; lang: Lang }) {
                   ))}
                 </ul>
               )}
-              {i === 1 && cta}
+              {i === 1 && (painTopic ? <PainTeaser inline /> : cta)}
             </section>
           ))}
 

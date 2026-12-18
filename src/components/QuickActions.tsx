@@ -1,14 +1,16 @@
 import { useTranslation } from 'react-i18next';
 import { useNavigate } from 'react-router-dom';
-import { Activity, BatteryLow, Scale } from 'lucide-react';
+import { Activity, BatteryLow, Scale, Zap } from 'lucide-react';
 import { topicPath } from '@/content/slugs';
 import { QUICK_LABELS, WEIGHT_FORM_URL } from '@/content/weight';
+import { PAIN_FORM_URL } from '@/content/pain';
 
 const PILL =
-  'inline-flex items-center justify-center gap-1.5 min-w-0 rounded-full px-2 sm:px-3 py-2 text-[12.5px] sm:text-[14px] font-sans font-semibold leading-none whitespace-nowrap shadow-sm transition-colors';
+  'flex-auto sm:flex-none inline-flex items-center justify-center gap-1.5 min-w-0 rounded-full px-2 sm:px-3 py-2 text-[12px] sm:text-[14px] font-sans font-semibold leading-none whitespace-nowrap shadow-sm transition-colors';
 
 /**
- * Three always-visible buttons (SK and RU only): 6D diagnostics, fatigue, weight.
+ * Four always-visible buttons (SK and RU only): 6D diagnostics, pain, fatigue, weight.
+ * On phones they share one row (widths follow the labels), so the header height does not change.
  * Sits in the fixed header, so it shows on every page, on phone and desktop.
  */
 export function QuickActions() {
@@ -21,7 +23,7 @@ export function QuickActions() {
   const fatiguePath = topicPath('fatigue', code);
 
   return (
-    <div className="mt-3 grid grid-cols-3 gap-2 sm:flex sm:justify-center sm:gap-3" role="navigation" aria-label="quick actions">
+    <div className="mt-3 flex gap-1.5 sm:justify-center sm:gap-3" role="navigation" aria-label="quick actions">
       <a
         href={sixDUrl}
         target="_blank"
@@ -30,6 +32,15 @@ export function QuickActions() {
       >
         <Activity className="hidden sm:block w-4 h-4 shrink-0" aria-hidden />
         {labels.sixD}
+      </a>
+      <a
+        href={PAIN_FORM_URL[code]}
+        target="_blank"
+        rel="noopener noreferrer"
+        className={`${PILL} bg-[#EBF4FF] text-[#1A365D] ring-1 ring-[#1A365D]/30 hover:bg-[#1A365D] hover:text-white`}
+      >
+        <Zap className="hidden sm:block w-4 h-4 shrink-0" aria-hidden />
+        {labels.pain}
       </a>
       <a
         href={fatiguePath}

@@ -8,8 +8,8 @@ export const WEIGHT_FORM_URL: Record<WeightLang, string> = {
   ru: 'https://form.jotform.com/263463852274059',
 };
 
-/** Labels of the three quick buttons (6D diagnostics, fatigue, weight). */
-export const QUICK_LABELS: Record<WeightLang, { sixD: string; fatigue: string; weight: string }> = {
-  sk: { sixD: '6D diagnostika', fatigue: 'Únava', weight: 'Hmotnosť' },
-  ru: { sixD: '6D-диагностика', fatigue: 'Усталость', weight: 'Вес' },
+/** Labels of the four quick buttons (6D diagnostics, pain, fatigue, weight). */
+export const QUICK_LABELS: Record<WeightLang, { sixD: string; pain: string; fatigue: string; weight: string }> = {
+  sk: { sixD: '6D diagnostika', pain: 'Bolesť', fatigue: 'Únava', weight: 'Hmotnosť' },
+  ru: { sixD: '6D-диагностика', pain: 'Боль', fatigue: 'Усталость', weight: 'Вес' },
 };
