@@ -1272,10 +1272,10 @@ export const TOPICS: Record<TopicId, Partial<Record<TopicLang, TopicContent>>> =
       short: 'Chiropraktik a manuálna terapia',
       title: 'Chiropraktik Piešťany | Dr. Erkin – manuálna terapia',
       description:
-        'Bolesť chrbtice, krku alebo kĺbov? Funkčné vyšetrenie lekárom a manuálna terapia v Piešťanoch, po dohode. Najprv vyšetrenie, potom rozhodnutie o liečbe.',
+        'Bolesť chrbtice, krku alebo kĺbov? Najprv vyšetrenie lekárom, potom manuálna terapia. Banka pri Piešťanoch, po dohode, 50 €.',
       h1: 'Chiropraktik a manuálna terapia v Piešťanoch',
       lead:
-        'Manuálna terapia u mňa nezačína manipuláciou. Začína vyšetrením. Až z neho vyplýva, či vám manipulácia, jemná mobilizácia, práca s mäkkými tkanivami alebo cvičenie pomôže, alebo či treba iný postup. Prijímam po dohode v Banke pri Piešťanoch (Bananská 40), odporúčanie nepotrebujete.',
+        'Manuálna terapia u mňa nezačína manipuláciou. Začína vyšetrením. Až z neho vyplýva, či vám manipulácia, jemná mobilizácia, práca s mäkkými tkanivami alebo cvičenie pomôže, alebo či treba iný postup. Prijímam po dohode v Banke pri Piešťanoch (Bananská 40), návšteva stojí 50 €.',
       condition: 'Back pain',
       sections: [
         {
@@ -1339,12 +1339,12 @@ export const TOPICS: Record<TopicId, Partial<Record<TopicLang, TopicContent>>> =
           a: 'Osobne v Banke pri Piešťanoch (Bananská 40) po dohode, konzultácie a rozbor dokumentácie aj online. Prvým krokom je bezplatný 6D dotazník alebo správa cez WhatsApp na +421 940 270 511.',
         },
         {
-          q: 'Potrebujem odporúčanie? Hradí to zdravotná poisťovňa?',
-          a: 'Odporúčanie nepotrebujete. Zdravotná poisťovňa ošetrenie nehradí, platíte ho sami.',
+          q: 'Koľko stojí návšteva a potrebujem odporúčanie?',
+          a: 'Návšteva stojí 50 €, platíte v hotovosti alebo bezhotovostne. Odporúčanie nepotrebujete, nepracujem so zdravotnými poisťovňami.',
         },
         {
-          q: 'Čím sa to líši od fyzioterapeuta alebo maséra?',
-          a: 'Som lekár s 30+ rokmi praxe vrátane internej medicíny. Bolesť posudzujem aj v súvislosti s inými ochoreniami a liekmi, ktoré užívate. Ak treba ďalšie vyšetrenie, poviem vám, aké a prečo.',
+          q: 'Prečo má manipuláciu robiť lekár?',
+          a: 'Pred manipuláciou treba vylúčiť stavy, pri ktorých môže uškodiť, a posúdiť bolesť spolu s ostatnými ochoreniami a liekmi. Ako lekár s 30+ rokmi praxe vrátane internej medicíny to robím pri každom pacientovi. Ak treba ďalšie vyšetrenie, poviem vám, aké a prečo.',
         },
         {
           q: 'Nahrádza to lekárske vyšetrenie alebo štandardnú liečbu?',
@@ -1359,10 +1359,10 @@ export const TOPICS: Record<TopicId, Partial<Record<TopicLang, TopicContent>>> =
       short: 'Akupunktúra a suchá ihla',
       title: 'Akupunktúra Piešťany | Dr. Erkin – suchá ihla, bankovanie',
       description:
-        'Akupunktúra, suchá ihlová technika a bankovanie pri bolesti svalov a chrbta. Najprv lekárske vyšetrenie, ošetrenie s vaším súhlasom. Piešťany, po dohode.',
+        'Akupunktúra, suchá ihla a bankovanie pri bolesti svalov a chrbta. Najprv lekárske vyšetrenie, ošetrenie s vaším súhlasom. Banka pri Piešťanoch, 50 €.',
       h1: 'Akupunktúra a suchá ihlová technika v Piešťanoch',
       lead:
-        'Ihly používam ako jeden z nástrojov, nie ako náhradu vyšetrenia. Pred ošetrením vás vyšetrím, vysvetlím postup, riziká a alternatívy. Ošetrenie robím až s vaším súhlasom. Prijímam po dohode v Banke pri Piešťanoch (Bananská 40), odporúčanie nepotrebujete.',
+        'Ihly používam ako jeden z nástrojov, nie ako náhradu vyšetrenia. Pred ošetrením vás vyšetrím, vysvetlím postup, riziká a alternatívy. Ošetrenie robím až s vaším súhlasom. Prijímam po dohode v Banke pri Piešťanoch (Bananská 40), návšteva stojí 50 €.',
       sections: [
         {
           h: 'Čo ponúkam',
@@ -1409,8 +1409,8 @@ export const TOPICS: Record<TopicId, Partial<Record<TopicLang, TopicContent>>> =
           a: 'Závisí od problému. Po vyšetrení dostanete plán a po kontrole ho upravíme. Výsledok sa nedá zaručiť.',
         },
         {
-          q: 'Potrebujem odporúčanie? Hradí to zdravotná poisťovňa?',
-          a: 'Odporúčanie nepotrebujete. Zdravotná poisťovňa ošetrenie nehradí, platíte ho sami. Prijímam po dohode v Banke pri Piešťanoch.',
+          q: 'Koľko stojí návšteva a potrebujem odporúčanie?',
+          a: 'Návšteva stojí 50 €, platíte v hotovosti alebo bezhotovostne. Odporúčanie nepotrebujete, nepracujem so zdravotnými poisťovňami.',
         },
         {
           q: 'Nahrádza akupunktúra štandardnú liečbu?',
@@ -1428,7 +1428,7 @@ export const TOPICS: Record<TopicId, Partial<Record<TopicLang, TopicContent>>> =
         'Bolesť chrbta, kĺbov či svalov, ktorá neustupuje? Lekárske vyšetrenie, manuálna terapia a plán obnovy. Banka pri Piešťanoch aj online. Začnite dotazníkom.',
       h1: 'Liečba bolesti v Piešťanoch: najprv vyšetrenie, potom plán',
       lead:
-        'Bolesť, ktorá trvá mesiace, málokedy má jednu príčinu. Začínam funkčným vyšetrením a z neho vzniká individuálny plán, nie univerzálny balík. Osobne v Banke pri Piešťanoch (Bananská 40), konzultácie a rozbor dokumentácie aj online.',
+        'Bolesť, ktorá trvá mesiace, málokedy má jednu príčinu. Začínam funkčným vyšetrením a z neho vzniká individuálny plán, nie univerzálny balík. Osobne v Banke pri Piešťanoch (Bananská 40) za 50 €, konzultácie a rozbor dokumentácie aj online.',
       condition: 'Chronic pain',
       sections: [
         {
@@ -1488,8 +1488,8 @@ export const TOPICS: Record<TopicId, Partial<Record<TopicLang, TopicContent>>> =
           a: 'Nie, s takými pacientmi pracujem najčastejšie. Prax v internej medicíne mi pomáha vidieť súvislosti medzi bolesťou, ostatnými ochoreniami a liekmi.',
         },
         {
-          q: 'Potrebujem odporúčanie? Hradí to zdravotná poisťovňa?',
-          a: 'Odporúčanie nepotrebujete. Zdravotná poisťovňa konzultáciu nehradí, platíte ju sami.',
+          q: 'Koľko stojí návšteva a potrebujem odporúčanie?',
+          a: 'Návšteva stojí 50 €, platíte v hotovosti alebo bezhotovostne. Odporúčanie nepotrebujete, nepracujem so zdravotnými poisťovňami.',
         },
         {
           q: 'Dá sa to riešiť online?',
