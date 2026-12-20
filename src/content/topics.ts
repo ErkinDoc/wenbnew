@@ -1272,10 +1272,10 @@ export const TOPICS: Record<TopicId, Partial<Record<TopicLang, TopicContent>>> =
       short: 'Chiropraktik a manuálna terapia',
       title: 'Chiropraktik Piešťany | Dr. Erkin – manuálna terapia',
       description:
-        'Bolesť chrbtice, krku alebo kĺbov? Funkčné vyšetrenie lekárom a manuálna terapia v Piešťanoch, po dohode. Najprv vyšetrenie, potom rozhodnutie o liečbe.',
+        'Bolesť chrbtice, krku alebo kĺbov? Najprv vyšetrenie lekárom, potom manuálna terapia. Banka pri Piešťanoch, po dohode, 50 €.',
       h1: 'Chiropraktik a manuálna terapia v Piešťanoch',
       lead:
-        'Manuálna terapia u mňa nezačína manipuláciou. Začína vyšetrením. Až z neho vyplýva, či vám manipulácia, jemná mobilizácia, práca s mäkkými tkanivami alebo cvičenie pomôže, alebo či treba iný postup.',
+        'Manuálna terapia u mňa nezačína manipuláciou. Začína vyšetrením. Až z neho vyplýva, či vám manipulácia, jemná mobilizácia, práca s mäkkými tkanivami alebo cvičenie pomôže, alebo či treba iný postup. Prijímam po dohode v Banke pri Piešťanoch (Bananská 40), návšteva stojí 50 €.',
       condition: 'Back pain',
       sections: [
         {
@@ -1336,7 +1336,15 @@ export const TOPICS: Record<TopicId, Partial<Record<TopicLang, TopicContent>>> =
         },
         {
           q: 'Kde prebieha konzultácia a ako sa objednať?',
-          a: 'Osobne v Piešťanoch po dohode, konzultácie a rozbor dokumentácie aj online. Prvým krokom je bezplatný 6D dotazník alebo správa cez WhatsApp.',
+          a: 'Osobne v Banke pri Piešťanoch (Bananská 40) po dohode, konzultácie a rozbor dokumentácie aj online. Prvým krokom je bezplatný 6D dotazník alebo správa cez WhatsApp na +421 940 270 511.',
+        },
+        {
+          q: 'Koľko stojí návšteva a potrebujem odporúčanie?',
+          a: 'Návšteva stojí 50 €, platíte v hotovosti alebo bezhotovostne. Odporúčanie nepotrebujete, nepracujem so zdravotnými poisťovňami.',
+        },
+        {
+          q: 'Prečo má manipuláciu robiť lekár?',
+          a: 'Pred manipuláciou treba vylúčiť stavy, pri ktorých môže uškodiť, a posúdiť bolesť spolu s ostatnými ochoreniami a liekmi. Ako lekár s 30+ rokmi praxe vrátane internej medicíny to robím pri každom pacientovi. Ak treba ďalšie vyšetrenie, poviem vám, aké a prečo.',
         },
         {
           q: 'Nahrádza to lekárske vyšetrenie alebo štandardnú liečbu?',
@@ -1351,16 +1359,16 @@ export const TOPICS: Record<TopicId, Partial<Record<TopicLang, TopicContent>>> =
       short: 'Akupunktúra a suchá ihla',
       title: 'Akupunktúra Piešťany | Dr. Erkin – suchá ihla, bankovanie',
       description:
-        'Akupunktúra, suchá ihlová technika a bankovanie pri bolesti svalov a chrbta. Najprv lekárske vyšetrenie, ošetrenie s vaším súhlasom. Piešťany, po dohode.',
+        'Akupunktúra, suchá ihla a bankovanie pri bolesti svalov a chrbta. Najprv lekárske vyšetrenie, ošetrenie s vaším súhlasom. Banka pri Piešťanoch, 50 €.',
       h1: 'Akupunktúra a suchá ihlová technika v Piešťanoch',
       lead:
-        'Ihly používam ako jeden z nástrojov, nie ako náhradu vyšetrenia. Pred ošetrením vás vyšetrím, vysvetlím postup, riziká a alternatívy. Ošetrenie robím až s vaším súhlasom.',
+        'Ihly používam ako jeden z nástrojov, nie ako náhradu vyšetrenia. Pred ošetrením vás vyšetrím, vysvetlím postup, riziká a alternatívy. Ošetrenie robím až s vaším súhlasom. Prijímam po dohode v Banke pri Piešťanoch (Bananská 40), návšteva stojí 50 €.',
       sections: [
         {
           h: 'Čo ponúkam',
           list: [
             'Klasická akupunktúra: zavedenie špeciálnych ihiel do vybraných akupunktúrnych bodov',
-            'Pohybová akupunktúra (Motor Acupuncture): akupunktúra kombinovaná s aktívnym pohybom pacienta',
+            'Pohybová akupunktúra (Motor Acupuncture): akupunktúra kombinovaná s aktívnym pohybom pacienta. Tento prístup som spoznal na stáži v kórejskej klinike Jaseng v Soule, ktorá sa venuje liečbe chrbtice',
             'Suchá ihlová technika (dry needling): tenké ihly na ošetrenie vybraných svalových spúšťových bodov',
             'Bankovanie (cupping, hidžáma): vákuová technika na mäkké tkanivo; suché prebieha bez porušenia kože, mokré zahŕňa aj povrchové narušenie kože',
           ],
@@ -1401,6 +1409,10 @@ export const TOPICS: Record<TopicId, Partial<Record<TopicLang, TopicContent>>> =
           a: 'Závisí od problému. Po vyšetrení dostanete plán a po kontrole ho upravíme. Výsledok sa nedá zaručiť.',
         },
         {
+          q: 'Koľko stojí návšteva a potrebujem odporúčanie?',
+          a: 'Návšteva stojí 50 €, platíte v hotovosti alebo bezhotovostne. Odporúčanie nepotrebujete, nepracujem so zdravotnými poisťovňami.',
+        },
+        {
           q: 'Nahrádza akupunktúra štandardnú liečbu?',
           a: 'Nie. Tradičné a doplnkové metódy dopĺňajú medicínsku diagnostiku a štandardnú liečbu, nenahrádzajú ich.',
         },
@@ -1416,7 +1428,7 @@ export const TOPICS: Record<TopicId, Partial<Record<TopicLang, TopicContent>>> =
         'Bolesť chrbta, kĺbov či svalov, ktorá neustupuje? Lekárske vyšetrenie, manuálna terapia a plán obnovy. Banka pri Piešťanoch aj online. Začnite dotazníkom.',
       h1: 'Liečba bolesti v Piešťanoch: najprv vyšetrenie, potom plán',
       lead:
-        'Bolesť, ktorá trvá mesiace, málokedy má jednu príčinu. Začínam funkčným vyšetrením a z neho vzniká individuálny plán, nie univerzálny balík.',
+        'Bolesť, ktorá trvá mesiace, málokedy má jednu príčinu. Začínam funkčným vyšetrením a z neho vzniká individuálny plán, nie univerzálny balík. Osobne v Banke pri Piešťanoch (Bananská 40) za 50 €, konzultácie a rozbor dokumentácie aj online.',
       condition: 'Chronic pain',
       sections: [
         {
@@ -1470,6 +1482,14 @@ export const TOPICS: Record<TopicId, Partial<Record<TopicLang, TopicContent>>> =
         {
           q: 'Ako poznám, že liečba funguje?',
           a: 'Ciele a kontrolné ukazovatele určíme na začiatku, napríklad rozsah pohybu, intenzitu bolesti alebo schopnosť robiť bežné činnosti.',
+        },
+        {
+          q: 'Mám viac ochorení a užívam viacero liekov. Je to problém?',
+          a: 'Nie, s takými pacientmi pracujem najčastejšie. Prax v internej medicíne mi pomáha vidieť súvislosti medzi bolesťou, ostatnými ochoreniami a liekmi.',
+        },
+        {
+          q: 'Koľko stojí návšteva a potrebujem odporúčanie?',
+          a: 'Návšteva stojí 50 €, platíte v hotovosti alebo bezhotovostne. Odporúčanie nepotrebujete, nepracujem so zdravotnými poisťovňami.',
         },
         {
           q: 'Dá sa to riešiť online?',
