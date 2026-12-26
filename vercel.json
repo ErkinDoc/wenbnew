@@ -199,6 +199,10 @@
       "destination": "/kniha/index.html"
     },
     {
+      "source": "/kniha/pan-doktor-vy-nie-ste-odtialto/citat",
+      "destination": "/kniha/pan-doktor-vy-nie-ste-odtialto/citat.html"
+    },
+    {
       "source": "/kniha/pan-doktor-vy-nie-ste-odtialto",
       "destination": "/kniha/pan-doktor-vy-nie-ste-odtialto/index.html"
     },
