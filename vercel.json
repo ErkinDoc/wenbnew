@@ -133,6 +133,11 @@
       "permanent": false
     },
     {
+      "source": "/audit",
+      "destination": "https://wa.me/421940270511?text=Dobr%C3%BD%20de%C5%88%2C%20p%C3%A1n%20doktor.%20P%C3%AD%C5%A1em%20z%20knihy%20Kam%20mizne%20energia%3F%20M%C3%B4j%20v%C3%BDsledok%20Auditu%20vitality%3A%20",
+      "permanent": false
+    },
+    {
       "source": "/platba",
       "destination": "https://buy.stripe.com/14AaEXcsTaJu3h7fhU7EQ00",
       "permanent": false
