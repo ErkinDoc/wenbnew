@@ -47,7 +47,7 @@ export function Publications() {
       url: '/kam-mizne-energia',
       language: 'SK',
       priority: 'high',
-      cover: '/kam-mizne-energia/obalka.webp',
+      cover: '/kam-mizne-energia/obalka.webp?v=2',
       free: true
     },
     {

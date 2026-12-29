@@ -138,6 +138,11 @@
       "permanent": false
     },
     {
+      "source": "/kupit",
+      "destination": "https://buy.stripe.com/14AfZh64vcRC6tj7Ps7EQ02",
+      "permanent": false
+    },
+    {
       "source": "/platba",
       "destination": "https://buy.stripe.com/14AaEXcsTaJu3h7fhU7EQ00",
       "permanent": false
