@@ -36,7 +36,7 @@ export function Publications() {
       title: 'Kam mizne energia?',
       description: {
         ru: 'Новая книга (рабочая версия) о хронической усталости: как отличить сонливость от истощения и слабости, когда усталость требует врача и какие небольшие безопасные шаги можно попробовать самому. Бесплатный фрагмент: предисловие, «Аудит витальности» и первые три главы.',
-        sk: 'Nová kniha (pracovná verzia) o únave: ako rozlíšiť ospalosť od vyčerpania a slabosti, kedy únava patrí k lekárovi a aké malé, bezpečné kroky môžete skúsiť sami. Ukážka zadarmo: predslov, Audit vitality a prvé tri kapitoly.',
+        sk: 'Nová kniha (pracovná verzia) o únave: ako rozlíšiť ospalosť od vyčerpania a slabosti, kedy únava patrí k lekárovi a aké malé, bezpečné kroky môžete skúsiť sami. Ukážka zadarmo: prvých 10 strán knihy.',
         en: 'New book (work in progress, in Slovak) on fatigue: how to tell sleepiness from exhaustion and weakness, when tiredness needs a doctor and which small, safe steps you can try yourself. Free sample: preface, Vitality Audit and the first three chapters.'
       },
       audience: {
