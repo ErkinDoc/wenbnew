@@ -139,7 +139,7 @@
     },
     {
       "source": "/kupit",
-      "destination": "https://buy.stripe.com/14AfZh64vcRC6tj7Ps7EQ02",
+      "destination": "/kam-mizne-energia#predpredaj",
       "permanent": false
     },
     {
