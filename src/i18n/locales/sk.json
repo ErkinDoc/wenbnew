@@ -259,6 +259,7 @@
     "cta": "Napíšte mi"
   },
   "footer": {
+    "whatsappOff": "WhatsApp: dočasne nedostupný, píšte na e-mail",
     "description": "Integratívna medicína a 6D navigácia pre zložité chronické stavy.",
     "quickLinks": "Rýchle odkazy",
     "contact": "Kontakt",
@@ -270,7 +271,7 @@
     "terms": "Podmienky",
     "language": "Jazyk",
     "copyright": "© 2026 Dr. Erkinbek Džamanbajev. Všetky práva vyhradené.",
-    "reception": "Ambulancia: Bananská 40, 921 01 Banka (pri Piešťanoch), po dohode · tel./WhatsApp +421 940 270 511",
+    "reception": "Ambulancia: Bananská 40, 921 01 Banka (pri Piešťanoch), po dohode · tel. +421 940 270 511",
     "business": "Dr. Erkinbek Džamanbajev, fyzická osoba – podnikateľ (živnostník) · IČO: 52216217 · DIČ: 3120550367 · Miesto podnikania: Bašovce 111, 922 01, Slovensko",
     "license": "Medicine of Coherence · 6D navigácia",
     "disclaimerTitle": "Upozornenie",
@@ -294,7 +295,7 @@
   },
   "whatsapp": {
     "defaultMessage": "Dobrý deň, pán doktor, mám záujem o konzultáciu.",
-    "ariaLabel": "Napísať Dr. Erkinovi cez WhatsApp"
+    "ariaLabel": "Napísať Dr. Erkinovi e-mail"
   },
   "seo": {
     "title": "Lekár na bolesť chrbta a kĺbov Piešťany | Dr. Erkin",

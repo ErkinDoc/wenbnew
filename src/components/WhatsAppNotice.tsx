@@ -4,19 +4,19 @@ import { useTranslation } from 'react-i18next';
 const TEXT: Record<string, { title: string; body: string; email: string; phone: string }> = {
   sk: {
     title: 'WhatsApp je dočasne nedostupný.',
-    body: 'Napíšte nám e-mailom alebo zavolajte. Odpovieme čo najskôr.',
+    body: 'Napíšte mi e-mail alebo zavolajte. Odpoviem vám osobne.',
     email: 'Napísať e-mail',
     phone: 'Zavolať',
   },
   ru: {
     title: 'WhatsApp временно недоступен.',
-    body: 'Пишите на e-mail или звоните. Ответим как можно быстрее.',
+    body: 'Напишите мне на e-mail или позвоните. Отвечу лично.',
     email: 'Написать на e-mail',
     phone: 'Позвонить',
   },
   en: {
     title: 'WhatsApp is temporarily unavailable.',
-    body: 'Please contact us by e-mail or phone. We will reply as soon as possible.',
+    body: 'Please e-mail or call me. I will reply personally.',
     email: 'Send e-mail',
     phone: 'Call',
   },

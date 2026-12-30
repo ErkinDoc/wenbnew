@@ -110,9 +110,8 @@ export function HeroSection({ onAssessmentClick }: HeroSectionProps) {
                 >
                   {t('hero.ctaAssessment')}
                 </motion.button>
-                
-                <div className="w-full"><WhatsAppNotice /></div>
               </div>
+              <WhatsAppNotice className="max-w-[560px] text-[#1A365D]" />
               <p className="text-[13px] text-[#718096] font-sans -mt-4">
                 {t('hero.ctaNote')}
               </p>

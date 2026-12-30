@@ -58,7 +58,7 @@ export const FATIGUE: Record<FatigueLang, FatigueLanding> = {
   sk: {
     title: 'Chronická únava: bezplatný dotazník | Dr. Džamanbajev',
     description:
-      'Cítite sa stále unavení? Vyplňte bezplatný lekársky dotazník o únave. Osobne ho preštudujem a cez WhatsApp pošlem možné príčiny a zoznam vyšetrení.',
+      'Cítite sa stále unavení? Vyplňte bezplatný lekársky dotazník o únave. Osobne ho preštudujem a e-mailom pošlem možné príčiny a zoznam vyšetrení.',
     ogTitle: 'Chronická únava: odkiaľ sa berie a čo vyšetriť',
     short: 'Únava',
     eyebrow: 'Bezplatné lekárske posúdenie únavy',
@@ -67,7 +67,7 @@ export const FATIGUE: Record<FatigueLang, FatigueLanding> = {
       'Únava, ktorá neprejde ani po spánku či dovolenke, má vždy príčinu. Niekedy jednu, častejšie niekoľko naraz. Vyplňte podrobný lekársky dotazník a ja vám osobne napíšem, čo môže za vašou únavou stáť a aké vyšetrenia dávajú zmysel.',
     cta: 'Vyplniť bezplatný dotazník',
     ctaSecondary: 'Ako to prebieha',
-    facts: ['53 krátkych otázok', '10 – 15 minút', 'Bezplatne', 'Odpoveď cez WhatsApp'],
+    facts: ['53 krátkych otázok', '10 – 15 minút', 'Bezplatne', 'Odpoveď e-mailom'],
     recognizeTitle: 'Poznáte to?',
     recognize: [
       'Ráno vstávate unavení, hoci ste spali dosť hodín',
@@ -94,7 +94,7 @@ export const FATIGUE: Record<FatigueLang, FatigueLanding> = {
     steps: [
       {
         t: 'Vyplníte dotazník',
-        d: 'Online, v slovenčine, 10 – 15 minút. Väčšinou stačí jedno kliknutie. Potom mi napíšete cez WhatsApp, že je hotový.',
+        d: 'Online, v slovenčine, 10 – 15 minút. Väčšinou stačí jedno kliknutie. Po odoslaní už nemusíte nič robiť.',
       },
       {
         t: 'Osobne ho preštudujem',
@@ -102,7 +102,7 @@ export const FATIGUE: Record<FatigueLang, FatigueLanding> = {
       },
       {
         t: 'Dostanete predbežný záver',
-        d: 'Cez WhatsApp vám pošlem možné príčiny vašej únavy a zoznam vyšetrení, ktoré je vhodné absolvovať.',
+        d: 'E-mailom vám pošlem možné príčiny vašej únavy a zoznam vyšetrení, ktoré je vhodné absolvovať.',
       },
     ],
     coversTitle: 'Čo dotazník zisťuje',
@@ -122,7 +122,7 @@ export const FATIGUE: Record<FatigueLang, FatigueLanding> = {
       'Možné príčiny vašej únavy zoradené podľa pravdepodobnosti',
       'Čo je dôležité vylúčiť ako prvé',
       'Konkrétny zoznam krvných a ďalších vyšetrení',
-      'Všetko písomne, cez WhatsApp, zrozumiteľným jazykom',
+      'Všetko písomne, e-mailom, zrozumiteľným jazykom',
     ],
     notTitle: 'Čo to nie je',
     not:
@@ -164,14 +164,14 @@ export const FATIGUE: Record<FatigueLang, FatigueLanding> = {
       },
     ],
     finalTitle: 'Začnite tým, že zistíte, čo vašu únavu spôsobuje',
-    finalText: '53 otázok, 10 – 15 minút. Predbežný záver dostanete osobne od lekára cez WhatsApp.',
+    finalText: '53 otázok, 10 – 15 minút. Predbežný záver dostanete osobne od lekára e-mailom.',
     privacyNote: 'Dotazník sa otvorí v novej karte (Jotform). Údaje spracúvam len s vaším súhlasom.',
     bookLink: { label: 'Prečítajte si ukážku z knihy „Kam mizne energia?“', href: '/kam-mizne-energia' },
   },
   ru: {
     title: 'Хроническая усталость: бесплатная анкета | Др. Джаманбаев',
     description:
-      'Постоянная усталость? Заполните бесплатную врачебную анкету. Я лично изучу ответы и пришлю в WhatsApp возможные причины и список обследований.',
+      'Постоянная усталость? Заполните бесплатную врачебную анкету. Я лично изучу ответы и пришлю по e-mail возможные причины и список обследований.',
     ogTitle: 'Хроническая усталость: откуда она и что обследовать',
     short: 'Усталость',
     eyebrow: 'Бесплатная врачебная оценка усталости',
@@ -180,7 +180,7 @@ export const FATIGUE: Record<FatigueLang, FatigueLanding> = {
       'Усталость, которая не проходит ни после сна, ни после отпуска, всегда имеет причину. Иногда одну, чаще несколько сразу. Заполните подробную врачебную анкету, и я лично напишу вам, что может стоять за вашей усталостью и какие обследования имеют смысл.',
     cta: 'Заполнить бесплатную анкету',
     ctaSecondary: 'Как это работает',
-    facts: ['53 коротких вопроса', '10–15 минут', 'Бесплатно', 'Ответ в WhatsApp'],
+    facts: ['53 коротких вопроса', '10–15 минут', 'Бесплатно', 'Ответ по e-mail'],
     recognizeTitle: 'Узнаёте себя?',
     recognize: [
       'Просыпаетесь уставшим, хотя спали достаточно',
@@ -207,7 +207,7 @@ export const FATIGUE: Record<FatigueLang, FatigueLanding> = {
     steps: [
       {
         t: 'Вы заполняете анкету',
-        d: 'Онлайн, на русском языке, 10–15 минут. На большинство вопросов отвечают одним нажатием. Затем пишете мне в WhatsApp, что анкета готова.',
+        d: 'Онлайн, на русском языке, 10–15 минут. На большинство вопросов отвечают одним нажатием. После отправки больше ничего делать не нужно.',
       },
       {
         t: 'Я лично её изучаю',
@@ -215,7 +215,7 @@ export const FATIGUE: Record<FatigueLang, FatigueLanding> = {
       },
       {
         t: 'Вы получаете предварительное заключение',
-        d: 'В WhatsApp я пришлю возможные причины вашей усталости и список обследований, которые стоит пройти.',
+        d: 'По e-mail я пришлю возможные причины вашей усталости и список обследований, которые стоит пройти.',
       },
     ],
     coversTitle: 'Что выясняет анкета',
@@ -235,7 +235,7 @@ export const FATIGUE: Record<FatigueLang, FatigueLanding> = {
       'Возможные причины вашей усталости, по степени вероятности',
       'Что важно исключить в первую очередь',
       'Конкретный список анализов и других обследований',
-      'Всё письменно, в WhatsApp, понятным языком',
+      'Всё письменно, по e-mail, понятным языком',
     ],
     notTitle: 'Чем это не является',
     not:
@@ -277,7 +277,7 @@ export const FATIGUE: Record<FatigueLang, FatigueLanding> = {
       },
     ],
     finalTitle: 'Начните с того, чтобы понять причину своей усталости',
-    finalText: '53 вопроса, 10–15 минут. Предварительное заключение вы получите лично от врача в WhatsApp.',
+    finalText: '53 вопроса, 10–15 минут. Предварительное заключение вы получите лично от врача по e-mail.',
     privacyNote: 'Анкета откроется в новой вкладке (Jotform). Данные обрабатываются только с вашего согласия.',
   },
 };

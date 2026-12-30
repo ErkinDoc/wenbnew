@@ -1336,7 +1336,7 @@ export const TOPICS: Record<TopicId, Partial<Record<TopicLang, TopicContent>>> =
         },
         {
           q: 'Kde prebieha konzultácia a ako sa objednať?',
-          a: 'Osobne v Banke pri Piešťanoch (Bananská 40) po dohode, konzultácie a rozbor dokumentácie aj online. Prvým krokom je bezplatný 6D dotazník alebo správa cez WhatsApp na +421 940 270 511.',
+          a: 'Osobne v Banke pri Piešťanoch (Bananská 40) po dohode, konzultácie a rozbor dokumentácie aj online. Prvým krokom je bezplatný 6D dotazník alebo správa na erkinslovakia@gmail.com, prípadne telefonát na +421 940 270 511.',
         },
         {
           q: 'Koľko stojí návšteva a potrebujem odporúčanie?',

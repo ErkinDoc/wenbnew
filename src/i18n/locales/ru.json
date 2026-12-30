@@ -259,6 +259,7 @@
     "cta": "Напишите мне"
   },
   "footer": {
+    "whatsappOff": "WhatsApp временно недоступен, пишите на e-mail",
     "description": "Интегративная медицина и 6D-навигация для сложных хронических состояний.",
     "quickLinks": "Быстрые ссылки",
     "contact": "Контакты",
@@ -270,7 +271,7 @@
     "terms": "Условия использования",
     "language": "Язык",
     "copyright": "© 2026 Dr. Erkinbek Dzhamanbaev. Все права защищены.",
-    "reception": "Приём: Bananská 40, 921 01 Banka (рядом с Piešťany), по записи · тел./WhatsApp +421 940 270 511",
+    "reception": "Приём: Bananská 40, 921 01 Banka (рядом с Piešťany), по записи · тел. +421 940 270 511",
     "business": "Dr. Erkinbek Dzhamanbaev, индивидуальный предприниматель (živnostník) · IČO: 52216217 · DIČ: 3120550367 · Адрес: Bašovce 111, 922 01, Словакия",
     "license": "Medicine of Coherence · 6D-навигация",
     "disclaimerTitle": "Важно",
@@ -294,7 +295,7 @@
   },
   "whatsapp": {
     "defaultMessage": "Здравствуйте, доктор! Хочу записаться на консультацию.",
-    "ariaLabel": "Написать доктору Эркину в WhatsApp"
+    "ariaLabel": "Написать доктору Эркину на e-mail"
   },
   "seo": {
     "title": "Русскоязычный врач в Словакии и онлайн по ЕС | Др. Эркин",

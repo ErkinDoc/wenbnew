@@ -16,7 +16,7 @@ const CONTENT: Record<Lang, { title: string; back: string; updated: string; sect
     back: 'Späť na hlavnú stránku',
     updated: 'Posledná aktualizácia: december 2026',
     sections: [
-      { h: 'Prevádzkovateľ', p: ['Dr. Erkinbek Džamanbajev, fyzická osoba – podnikateľ (živnostník), IČO: 52216217, DIČ: 3120550367, miesto podnikania: Bašovce 111, 922 01, Slovensko. Kontakt: erkinslovakia@gmail.com, WhatsApp +421 940 270 511.'] },
+      { h: 'Prevádzkovateľ', p: ['Dr. Erkinbek Džamanbajev, fyzická osoba – podnikateľ (živnostník), IČO: 52216217, DIČ: 3120550367, miesto podnikania: Bašovce 111, 922 01, Slovensko. Kontakt: erkinslovakia@gmail.com, tel. +421 940 270 511.'] },
       { h: 'Aké údaje spracúvam', p: ['Údaje, ktoré mi sami poskytnete: meno, kontakt (e-mail, telefón), odpovede v 6D dotazníku vrátane údajov o zdravotnom stave, a obsah správ cez WhatsApp alebo e-mail.'] },
       { h: 'Účel a právny základ', p: ['Posúdenie vášho dotazníka, príprava predbežného záveru a konzultácie, komunikácia s vami. Údaje o zdraví spracúvam na základe vášho výslovného súhlasu (čl. 9 ods. 2 písm. a) GDPR), ktorý dávate zaškrtnutím súhlasu v dotazníku pred jeho odoslaním. Ostatné údaje na základe predzmluvných a zmluvných vzťahov (čl. 6 ods. 1 písm. b) GDPR).'] },
       { h: 'Kto má k údajom prístup', p: ['Iba ja. Ako technických sprostredkovateľov používam: Jotform (online dotazníky — uloženie odpovedí), Google (e-mail), WhatsApp (správy, šifrované end-to-end), Zoom (videokonzultácie) a Vercel (hosting webu, anonymná štatistika bez cookies). Údaje nepredávam ani neposkytujem na marketing.'] },
@@ -32,7 +32,7 @@ const CONTENT: Record<Lang, { title: string; back: string; updated: string; sect
     back: 'На главную',
     updated: 'Последнее обновление: декабрь 2026',
     sections: [
-      { h: 'Оператор данных', p: ['Др. Эркинбек Джаманбаев (Dr. Erkinbek Dzhamanbaev), индивидуальный предприниматель (živnostník), IČO: 52216217, DIČ: 3120550367, адрес: Bašovce 111, 922 01, Словакия. Контакт: erkinslovakia@gmail.com, WhatsApp +421 940 270 511.'] },
+      { h: 'Оператор данных', p: ['Др. Эркинбек Джаманбаев (Dr. Erkinbek Dzhamanbaev), индивидуальный предприниматель (živnostník), IČO: 52216217, DIČ: 3120550367, адрес: Bašovce 111, 922 01, Словакия. Контакт: erkinslovakia@gmail.com, tel. +421 940 270 511.'] },
       { h: 'Какие данные я обрабатываю', p: ['Только те, что вы сообщаете сами: имя, контакты (e-mail, телефон), ответы в 6D-анкете, включая сведения о здоровье, и переписку в WhatsApp или по e-mail.'] },
       { h: 'Цель и правовое основание', p: ['Изучение вашей анкеты, подготовка предварительного заключения и консультации, связь с вами. Данные о здоровье обрабатываются на основании вашего явного согласия (ст. 9 п. 2 «a» GDPR), которое вы даёте, отметив согласие в анкете перед её отправкой. Остальные данные — в рамках преддоговорных и договорных отношений (ст. 6 п. 1 «b» GDPR).'] },
       { h: 'Кто имеет доступ', p: ['Только я. Как технические обработчики используются: Jotform (онлайн-анкеты — хранение ответов), Google (e-mail), WhatsApp (сообщения, сквозное шифрование), Zoom (видеоконсультации) и Vercel (хостинг сайта, анонимная статистика без cookies). Данные не продаются и не передаются для рекламы.'] },
@@ -48,7 +48,7 @@ const CONTENT: Record<Lang, { title: string; back: string; updated: string; sect
     back: 'Back to home page',
     updated: 'Last updated: November 2026',
     sections: [
-      { h: 'Data controller', p: ['Dr. Erkinbek Dzhamanbaev, sole trader (živnostník), Business ID (IČO): 52216217, Tax ID (DIČ): 3120550367, business address: Bašovce 111, 922 01, Slovakia. Contact: erkinslovakia@gmail.com, WhatsApp +421 940 270 511.'] },
+      { h: 'Data controller', p: ['Dr. Erkinbek Dzhamanbaev, sole trader (živnostník), Business ID (IČO): 52216217, Tax ID (DIČ): 3120550367, business address: Bašovce 111, 922 01, Slovakia. Contact: erkinslovakia@gmail.com, tel. +421 940 270 511.'] },
       { h: 'What data I process', p: ['Only what you provide: name, contact details (email, phone), answers in the 6D questionnaire including health information, and messages sent via WhatsApp or email.'] },
       { h: 'Purpose and legal basis', p: ['Reviewing your questionnaire, preparing a preliminary conclusion and consultation, and communicating with you. Health data is processed on the basis of your explicit consent (Art. 9(2)(a) GDPR), given by ticking the consent box in the questionnaire before submitting it. Other data is processed for pre-contractual and contractual purposes (Art. 6(1)(b) GDPR).'] },
       { h: 'Who has access', p: ['Only me. Technical processors: Google (Google Forms and email — storing questionnaire answers), WhatsApp (messages, end-to-end encrypted), Zoom (video consultations) and Vercel (website hosting, anonymous cookieless statistics). Data is never sold or used for advertising.'] },

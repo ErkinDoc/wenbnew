@@ -7,15 +7,15 @@ const TEXT = {
   sk: {
     kicker: 'Chronická únava',
     title: 'Ste stále unavení a neviete prečo?',
-    text: 'Vyplňte bezplatný lekársky dotazník. Osobne ho preštudujem a cez WhatsApp vám pošlem možné príčiny vašej únavy a zoznam vyšetrení, ktoré majú zmysel.',
-    facts: ['53 krátkych otázok', '10 – 15 minút', 'Odpoveď cez WhatsApp'],
+    text: 'Vyplňte bezplatný lekársky dotazník. Osobne ho preštudujem a e-mailom vám pošlem možné príčiny vašej únavy a zoznam vyšetrení, ktoré majú zmysel.',
+    facts: ['53 krátkych otázok', '10 – 15 minút', 'Odpoveď e-mailom'],
     cta: 'Zistiť príčinu únavy',
   },
   ru: {
     kicker: 'Хроническая усталость',
     title: 'Постоянно устаёте и не понимаете почему?',
-    text: 'Заполните бесплатную врачебную анкету. Я лично изучу её и пришлю в WhatsApp возможные причины вашей усталости и список обследований, которые имеют смысл.',
-    facts: ['53 коротких вопроса', '10–15 минут', 'Ответ в WhatsApp'],
+    text: 'Заполните бесплатную врачебную анкету. Я лично изучу её и пришлю по e-mail возможные причины вашей усталости и список обследований, которые имеют смысл.',
+    facts: ['53 коротких вопроса', '10–15 минут', 'Ответ по e-mail'],
     cta: 'Узнать причину усталости',
   },
 } as const;

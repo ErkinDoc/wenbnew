@@ -16,13 +16,13 @@
   },
   "/chronicka-unava": {
     "published": "2026-11-08",
-    "modified": "2026-12-13",
-    "hash": "19b3884c6be12395"
+    "modified": "2026-12-30",
+    "hash": "b3a1fd1617c722e7"
   },
   "/ru/hronicheskaya-ustalost": {
     "published": "2026-11-08",
-    "modified": "2026-12-13",
-    "hash": "0259fcb2ee05fd4a"
+    "modified": "2026-12-30",
+    "hash": "b5bdc151d9386e69"
   },
   "/en/chronic-fatigue": {
     "published": "2026-11-08",
@@ -76,8 +76,8 @@
   },
   "/chiropraktik-piestany": {
     "published": "2026-11-21",
-    "modified": "2026-12-20",
-    "hash": "8320456343290791"
+    "modified": "2026-12-30",
+    "hash": "ece79860ce0097a2"
   },
   "/akupunktura-piestany": {
     "published": "2026-11-21",
@@ -91,18 +91,18 @@
   },
   "/": {
     "published": "2026-03-06",
-    "modified": "2026-12-13",
-    "hash": "4f3aa3e043e751f8"
+    "modified": "2026-12-30",
+    "hash": "ae6264254a7fd490"
   },
   "/ru": {
     "published": "2026-03-06",
-    "modified": "2026-12-13",
-    "hash": "3ab6fccfea896861"
+    "modified": "2026-12-30",
+    "hash": "6b56d60dce18dcf4"
   },
   "/en": {
     "published": "2026-03-06",
-    "modified": "2026-12-13",
-    "hash": "1491202d7247804c"
+    "modified": "2026-12-30",
+    "hash": "0071e162ffb4991f"
   },
   "/publications": {
     "published": "2026-03-06",
@@ -122,6 +122,6 @@
   "/kam-mizne-energia": {
     "published": "2026-12-09",
     "modified": "2026-12-30",
-    "hash": "af5902979da93e53"
+    "hash": "e3cfb1bc5d22f5e0"
   }
 }

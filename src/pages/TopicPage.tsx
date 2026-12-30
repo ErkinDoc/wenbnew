@@ -118,8 +118,8 @@ export function TopicPage({ id, lang }: { id: TopicId; lang: Lang }) {
         >
           {ui.ctaForm} <ArrowRight className="w-4 h-4" />
         </a>
-        <div className="w-full"><WhatsAppNotice /></div>
       </div>
+      <WhatsAppNotice className="mt-5 text-white" />
     </div>
   );
 

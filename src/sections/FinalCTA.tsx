@@ -55,9 +55,8 @@ export function FinalCTA({ onAssessmentClick }: { onAssessmentClick: () => void 
               {t('finalCta.ctaAssessment')}
               <ExternalLink className="w-5 h-5" />
             </motion.button>
-
-            <div className="w-full"><WhatsAppNotice /></div>
           </div>
+          <WhatsAppNotice className="max-w-[560px] mx-auto mt-6 text-white" />
 
           <p className="mt-8 text-blue-200 text-sm italic">
             {t('finalCta.guarantee') || 'Vaše zdravie je našou prioritou.'}
