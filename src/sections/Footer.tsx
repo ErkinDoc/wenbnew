@@ -133,14 +133,7 @@ export function Footer() {
                 </li>
                 <li className="flex items-start gap-3">
                   <MessageCircle className="w-4 h-4 text-[#68A07C] mt-0.5 flex-shrink-0" />
-                  <a
-                    href="https://wa.me/421940270511"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="text-[13px] text-white/70 hover:text-[#68A07C] transition-colors font-sans"
-                  >
-                    WhatsApp: +421 940 270 511
-                  </a>
+                  <span className="text-[13px] text-white/70 font-sans">WhatsApp: dočasne nedostupný, píšte na e-mail</span>
                 </li>
                 <li className="flex items-start gap-3">
                   <Mail className="w-4 h-4 text-[#68A07C] mt-0.5 flex-shrink-0" />

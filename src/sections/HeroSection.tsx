@@ -1,10 +1,10 @@
 import { motion } from 'framer-motion';
-import { Shield, Clock, Users, Globe, Award, MessageCircle, BatteryLow, ArrowRight } from 'lucide-react';
+import { Shield, Clock, Users, Globe, Award, BatteryLow, ArrowRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { isLang } from '@/i18n';
 import { topicPath } from '@/content/slugs';
 import { FATIGUE_HERO } from '@/content/fatigue';
-import { whatsappUrl } from '@/lib/contact';
+import { WhatsAppNotice } from '@/components/WhatsAppNotice';
 import { useTranslation } from 'react-i18next';
 
 // 1. Обязательный интерфейс для TypeScript, чтобы Vercel не ругался
@@ -16,7 +16,6 @@ export function HeroSection({ onAssessmentClick }: HeroSectionProps) {
   const { t, i18n } = useTranslation();
   const code = (i18n.language || 'sk').split('-')[0];
   const fatigue = code === 'sk' || code === 'ru' ? FATIGUE_HERO[code] : null;
-  const waLink = whatsappUrl(t('whatsapp.defaultMessage'));
   
   const trustBadges = [
     { icon: Shield, label: t('hero.badge1') },
@@ -112,17 +111,7 @@ export function HeroSection({ onAssessmentClick }: HeroSectionProps) {
                   {t('hero.ctaAssessment')}
                 </motion.button>
                 
-                <motion.a
-                  href={waLink}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="border-2 border-[#1A365D] text-[#1A365D] px-8 py-4 rounded-xl font-bold text-[14px] flex items-center justify-center gap-2 cursor-pointer hover:bg-[#1A365D] hover:text-white transition-all"
-                  whileHover={{ scale: 1.02 }}
-                  whileTap={{ scale: 0.98 }}
-                >
-                  <MessageCircle className="w-4 h-4" />
-                  {t('hero.ctaApply')}
-                </motion.a>
+                <div className="w-full"><WhatsAppNotice /></div>
               </div>
               <p className="text-[13px] text-[#718096] font-sans -mt-4">
                 {t('hero.ctaNote')}

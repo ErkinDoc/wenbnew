@@ -4,7 +4,7 @@ import { Helmet } from 'react-helmet-async';
 import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { Toaster } from 'sonner';
-import { AlertTriangle, ArrowRight, CheckCircle2, ChevronRight, MessageCircle, UserRound } from 'lucide-react';
+import { AlertTriangle, ArrowRight, CheckCircle2, ChevronRight, UserRound } from 'lucide-react';
 
 import { Navigation } from '../sections/Navigation';
 import { Footer } from '../sections/Footer';
@@ -12,7 +12,7 @@ import { WhatsAppButton } from '../components/WhatsAppButton';
 import { SITE_URL, homePath, type Lang } from '@/i18n';
 import { TOPICS, TOPIC_UI, TOPIC_SOURCES, LAST_REVIEWED } from '@/content/topics';
 import { topicPath, topicLangs, hasTopic, type TopicId } from '@/content/slugs';
-import { whatsappUrl } from '@/lib/contact';
+import { WhatsAppNotice } from '@/components/WhatsAppNotice';
 import { personNode, businessNode, ref, PERSON_ID, BUSINESS_ID, WEBSITE_ID } from '@/lib/schema';
 import PAGE_DATES from '@/content/page-dates.json';
 
@@ -118,14 +118,7 @@ export function TopicPage({ id, lang }: { id: TopicId; lang: Lang }) {
         >
           {ui.ctaForm} <ArrowRight className="w-4 h-4" />
         </a>
-        <a
-          href={whatsappUrl(t('whatsapp.defaultMessage'))}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-white/10 hover:bg-white/20 rounded-xl font-semibold text-[15px] transition-colors"
-        >
-          <MessageCircle className="w-4 h-4" /> {ui.ctaWa}
-        </a>
+        <div className="w-full"><WhatsAppNotice /></div>
       </div>
     </div>
   );
