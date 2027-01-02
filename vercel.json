@@ -4,7 +4,7 @@
   "redirects": [
     {
       "source": "/vizitka",
-      "destination": "https://form.jotform.com/263513846637061",
+      "destination": "https://form.jotform.com/263513846637061?zdroj=vizitka",
       "permanent": false
     },
     {
@@ -320,10 +320,6 @@
     {
       "source": "/en/about-doctor",
       "destination": "/en/about-doctor/index.html"
-    },
-    {
-      "source": "/((?!_vercel/).*)",
-      "destination": "/index.html"
     }
   ],
   "headers": [

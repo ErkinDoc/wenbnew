@@ -15,6 +15,11 @@ import { TOPICS, TOPIC_UI, TOPIC_SOURCES, LAST_REVIEWED } from '@/content/topics
 import { topicPath, topicLangs, hasTopic, type TopicId } from '@/content/slugs';
 import { WhatsAppNotice } from '@/components/WhatsAppNotice';
 import { personNode, businessNode, ref, PERSON_ID, BUSINESS_ID, WEBSITE_ID } from '@/lib/schema';
+import { isPainTopic, isThirdOpinion } from '@/content/routing';
+import { PAIN_CTA, COMPLAINT_CHOICE } from '@/content/complaints';
+import { PAIN_FORM_URL } from '@/content/pain';
+import { ComplaintChoice } from '@/components/ComplaintChoice';
+import { withFormSource } from '@/lib/leadSource';
 import PAGE_DATES from '@/content/page-dates.json';
 
 const OG_LOCALE: Record<Lang, string> = { sk: 'sk_SK', ru: 'ru_RU', en: 'en_GB' };
@@ -40,16 +45,25 @@ export function TopicPage({ id, lang }: { id: TopicId; lang: Lang }) {
   // A page published after the global review date was reviewed when it was written.
   const reviewed = maxDate(LAST_REVIEWED, dates.published);
   const image = `${SITE_URL}/og-${lang}.jpg`;
-  const formUrl = t('contact.form.url');
-  // Pain pages (SK/RU) lead to the free pain questionnaire in the middle of the article.
-  const painTopic = (id === 'back-pain' || id === 'pain-treatment') && (lang === 'sk' || lang === 'ru');
+  // Pain pages (SK/RU) lead only to the pain questionnaire; third opinion lets the visitor choose.
+  const painLang = lang !== 'en' && isPainTopic(id, lang) ? lang : null;
+  const choiceLang = lang !== 'en' && isThirdOpinion(id, lang) ? lang : null;
+  const formUrl = painLang ? PAIN_FORM_URL[painLang] : t('contact.form.url');
+  const ctaText = painLang
+    ? { title: PAIN_CTA[painLang].title, text: PAIN_CTA[painLang].text, price: PAIN_CTA[painLang].price, priceVisits: PAIN_CTA[painLang].priceVisits, button: PAIN_CTA[painLang].button }
+    : { title: ui.ctaTitle, text: ui.ctaText, price: '', priceVisits: '', button: ui.ctaForm };
+  const navLabel = painLang ? PAIN_CTA[painLang].nav : choiceLang ? COMPLAINT_CHOICE[choiceLang].nav : undefined;
 
   useEffect(() => {
     if (i18n.language !== lang) i18n.changeLanguage(lang).then(() => force((n) => n + 1));
   }, [lang, i18n]);
 
   const openForm = () => {
-    if (formUrl) window.open(formUrl, '_blank', 'noopener,noreferrer');
+    if (choiceLang) {
+      document.getElementById('vyber')?.scrollIntoView({ behavior: 'smooth' });
+      return;
+    }
+    if (formUrl) window.open(withFormSource(formUrl), '_blank', 'noopener,noreferrer');
   };
 
   // The page about the doctor describes a person, not a medical topic.
@@ -120,10 +134,12 @@ export function TopicPage({ id, lang }: { id: TopicId; lang: Lang }) {
     ],
   };
 
-  const cta = (
+  const cta = choiceLang ? <ComplaintChoice lang={choiceLang} /> : (
     <div className="my-12 rounded-2xl bg-[#1A365D] text-white p-6 sm:p-8">
-      <h2 className="text-[22px] sm:text-[26px] font-serif font-bold mb-2 !text-white">{ui.ctaTitle}</h2>
-      <p className="text-[15px] text-white/80 font-sans leading-relaxed mb-6">{ui.ctaText}</p>
+      <h2 className="text-[22px] sm:text-[26px] font-serif font-bold mb-2 !text-white">{ctaText.title}</h2>
+      <p className="text-[15px] text-white/80 font-sans leading-relaxed mb-6">{ctaText.text}</p>
+      {ctaText.price && <p className="text-[15px] text-white font-sans leading-relaxed -mt-3 mb-2">{ctaText.price}</p>}
+      {ctaText.priceVisits && <p className="text-[15px] text-white font-sans leading-relaxed mb-6">{ctaText.priceVisits}</p>}
       <div className="flex flex-col sm:flex-row gap-3">
         <a
           href={formUrl}
@@ -131,7 +147,7 @@ export function TopicPage({ id, lang }: { id: TopicId; lang: Lang }) {
           rel="noopener noreferrer"
           className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-[#4A7F5E] hover:bg-[#3F7354] rounded-xl font-semibold text-[15px] transition-colors"
         >
-          {ui.ctaForm} <ArrowRight className="w-4 h-4" />
+          {ctaText.button} <ArrowRight className="w-4 h-4" />
         </a>
       </div>
       <WhatsAppNotice className="mt-5 text-white" />
@@ -164,7 +180,7 @@ export function TopicPage({ id, lang }: { id: TopicId; lang: Lang }) {
         <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>
       </Helmet>
 
-      <Navigation onAssessmentClick={openForm} />
+      <Navigation onAssessmentClick={openForm} ctaLabel={navLabel} />
 
       <main className="pt-40 sm:pt-36 pb-16">
         <article className="max-w-3xl mx-auto px-4 sm:px-6">
@@ -211,7 +227,7 @@ export function TopicPage({ id, lang }: { id: TopicId; lang: Lang }) {
                   ))}
                 </ul>
               )}
-              {i === (isAbout ? 2 : 1) && (painTopic ? <PainTeaser inline /> : cta)}
+              {i === (isAbout ? 2 : 1) && (painLang ? <PainTeaser inline /> : choiceLang ? <ComplaintChoice lang={choiceLang} id="vyber" /> : cta)}
             </section>
           ))}
 
@@ -270,7 +286,7 @@ export function TopicPage({ id, lang }: { id: TopicId; lang: Lang }) {
           <nav className="mb-10">
             <h2 className="text-[20px] font-serif font-bold text-[#1A365D] mb-3">{ui.related}</h2>
             <ul className="flex flex-wrap gap-3">
-              {c.related.filter((r) => hasTopic(r, lang)).map((r) => (
+              {c.related.filter((r) => hasTopic(r, lang) && !(painLang && r === 'diagnostics')).map((r) => (
                 <li key={r}>
                   <Link
                     to={topicPath(r, lang)}

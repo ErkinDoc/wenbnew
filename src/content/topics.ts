@@ -1013,10 +1013,10 @@ export const TOPICS: Record<TopicId, Partial<Record<TopicLang, TopicContent>>> =
       short: 'Tretí názor lekára',
       title: 'Tretí názor lekára, keď liečba nepomáha | Dr. Džamanbajev',
       description:
-        'Liečba nepomáha ani po dvoch lekároch? Tretí názor: rozbor dokumentácie, bezplatný predbežný záver a písomný konečný záver za 50 €.',
+        'Liečba nepomáha ani po dvoch lekároch? Tretí názor: rozbor dokumentácie, bezplatný predbežný záver, potom konzultácia a písomný plán za 50 €.',
       h1: 'Tretí názor lekára: keď liečba nepomáha',
       lead:
-        'Tretí názor lekára je nezávislý rozbor vášho prípadu, keď ste už boli aspoň u dvoch lekárov a zlepšenie neprišlo alebo si odporúčania odporujú. Preštudujem celú dokumentáciu, pošlem bezplatný predbežný záver s odporúčaniami na doplňujúce vyšetrenia a po ich doplnení dostanete písomný konečný záver — mapu prípadu. Po slovensky, rusky alebo anglicky, 50 €.',
+        'Tretí názor lekára je nezávislý rozbor vášho prípadu, keď ste už boli aspoň u dvoch lekárov a zlepšenie neprišlo alebo si odporúčania odporujú. Preštudujem celú dokumentáciu a pošlem bezplatný predbežný záver. Ak budete chcieť pokračovať, nasleduje konzultácia a písomný plán, mapa prípadu, spolu za 50 €. Ďalšie vyšetrenia odporučím len vtedy, ak sú potrebné. Po slovensky, rusky alebo anglicky.',
       sections: [
         {
           h: 'Kedy má tretí názor zmysel',
@@ -1039,8 +1039,8 @@ export const TOPICS: Record<TopicId, Partial<Record<TopicLang, TopicContent>>> =
           h: 'Čo dostanete',
           list: [
             'Rozbor všetkých lekárskych správ, výsledkov a popisov snímok vrátane časovej osi ťažkostí a liečby',
-            'Bezplatný predbežný záver a odporúčania, aké vyšetrenia ešte doplniť',
-            'Po doplnení výsledkov do 72 hodín konečný záver, písomnú mapu prípadu: čo je potvrdené, čo si navzájom odporuje, čo ešte nebolo overené',
+            'Bezplatný predbežný záver do 48 hodín od vyplnenia dotazníka',
+            'Konzultáciu a písomný plán, mapu prípadu: čo je potvrdené, čo si navzájom odporuje, čo ešte nebolo overené',
             'Otázky, s ktorými ísť k ošetrujúcemu lekárovi, a možné ďalšie kroky',
           ],
         },
@@ -1062,10 +1062,10 @@ export const TOPICS: Record<TopicId, Partial<Record<TopicLang, TopicContent>>> =
         {
           h: 'Ako to prebieha',
           list: [
-            'Vyplníte bezplatný 6D dotazník a pripravíte správy, výsledky a zoznam liekov (fotky alebo PDF)',
-            'Do 48 hodín bezplatný predbežný záver a odporúčania, aké vyšetrenia doplniť',
-            'Pošlete mi výsledky, 50 € uhradíte vopred platobnou kartou cez Stripe alebo prevodom',
-            'Do 72 hodín písomný konečný záver — mapa prípadu',
+            'Vyplníte bezplatný dotazník podľa hlavnej ťažkosti (bolesť, únava, alebo nedostatok síl a viac diagnóz) a pripravíte správy, výsledky a zoznam liekov (fotky alebo PDF)',
+            'Do 48 hodín dostanete bezplatný predbežný záver',
+            'Ak budete chcieť pokračovať, nasleduje konzultácia a písomný plán, spolu za 50 €',
+            'Ďalšie vyšetrenia odporučím len vtedy, ak sú potrebné. Nie sú podmienkou konzultácie',
           ],
         },
       ],
@@ -1077,11 +1077,11 @@ export const TOPICS: Record<TopicId, Partial<Record<TopicLang, TopicContent>>> =
       faq: [
         {
           q: 'Čo robiť, keď liečba niekoľko mesiacov nepomáha?',
-          a: 'Zhromaždite všetky správy a výsledky a nechajte ich posúdiť lekára, ktorý sa na prípad pozrie ako na celok. Pri tretom názore preštudujem celú dokumentáciu, odporučím, čo ešte doplniť, a po doplnení výsledkov dostanete písomnú mapu: čo je potvrdené, čo si odporuje a čo ešte nebolo overené.',
+          a: 'Zhromaždite všetky správy a výsledky a nechajte ich posúdiť lekára, ktorý sa na prípad pozrie ako na celok. Pri treťom názore preštudujem celú dokumentáciu a po konzultácii dostanete písomnú mapu prípadu: čo je potvrdené, čo si odporuje a čo ešte nebolo overené.',
         },
         {
           q: 'Koľko stojí tretí názor lekára?',
-          a: 'Predbežný záver je bezplatný. 50 € stojí písomný konečný záver (mapa prípadu) po doplnení vyšetrení. Zdravotná poisťovňa to nehradí, odporúčanie nepotrebujete.',
+          a: 'Dotazník a predbežný záver sú zadarmo. Konzultácia a písomný plán stoja spolu 50 €. Je to jedna platba, nie dve. Ošetrenie pri prvej návšteve je zahrnuté v cene 50 €. Ďalšia návšteva stojí 50 €. Zdravotná poisťovňa to nehradí, odporúčanie nepotrebujete.',
         },
         {
           q: 'Ako zaplatím?',
@@ -1102,10 +1102,10 @@ export const TOPICS: Record<TopicId, Partial<Record<TopicLang, TopicContent>>> =
       short: 'Третье мнение врача',
       title: 'Третье мнение врача, когда лечение не помогает | Др. Джаманбаев',
       description:
-        'После двух врачей лечение не помогает? Третье мнение на русском: разбор документов, предварительное заключение бесплатно, окончательное — 50 €.',
+        'После двух врачей лечение не помогает? Третье мнение на русском: разбор документов, бесплатное предварительное заключение, консультация и план за 50 €.',
       h1: 'Третье мнение врача: когда лечение не помогает',
       lead:
-        'Третье мнение врача — это независимый разбор вашего случая, когда вы уже были минимум у двух врачей, а улучшения нет или рекомендации противоречат друг другу. Я изучаю все документы, присылаю бесплатное предварительное заключение с рекомендациями по дообследованию, а по его результатам — письменное окончательное заключение, карту случая. На русском, словацком или английском, 50 €.',
+        'Третье мнение врача — это независимый разбор вашего случая, когда вы уже были минимум у двух врачей, а улучшения нет или рекомендации противоречат друг другу. Я изучаю все документы и присылаю бесплатное предварительное заключение. Если захотите продолжить, следуют консультация и письменный план, карта случая, вместе за 50 €. Дополнительные обследования рекомендую только если они нужны. На русском, словацком или английском.',
       sections: [
         {
           h: 'Когда нужно третье мнение',
@@ -1128,8 +1128,8 @@ export const TOPICS: Record<TopicId, Partial<Record<TopicLang, TopicContent>>> =
           h: 'Что вы получаете',
           list: [
             'Разбор всех выписок, анализов и описаний снимков с хронологией жалоб и лечения',
-            'Бесплатное предварительное заключение и рекомендации, какие обследования ещё пройти',
-            'После получения результатов, в течение 72 часов, окончательное заключение — письменную карту случая: что установлено, что противоречит друг другу, что ещё не проверено',
+            'Бесплатное предварительное заключение в течение 48 часов после анкеты',
+            'Консультацию и письменный план, карту случая: что установлено, что противоречит друг другу, что ещё не проверено',
             'Вопросы, с которыми идти к лечащему врачу, и возможные следующие шаги',
           ],
         },
@@ -1151,10 +1151,10 @@ export const TOPICS: Record<TopicId, Partial<Record<TopicLang, TopicContent>>> =
         {
           h: 'Как это проходит',
           list: [
-            'Вы заполняете бесплатную 6D-анкету и готовите выписки, анализы и список препаратов (фото или PDF)',
-            'В течение 48 часов — бесплатное предварительное заключение и рекомендации по дообследованию',
-            'Вы присылаете результаты, 50 € оплачиваются заранее банковской картой через Stripe или переводом',
-            'В течение 72 часов — письменное окончательное заключение, карта случая',
+            'Вы заполняете бесплатную анкету по главной жалобе (боль, усталость или нет сил и много диагнозов) и готовите выписки, анализы и список препаратов (фото или PDF)',
+            'В течение 48 часов вы получаете бесплатное предварительное заключение',
+            'Если захотите продолжить, следуют консультация и письменный план, вместе за 50 €',
+            'Дополнительные обследования рекомендую только если они нужны. Для консультации они не обязательны',
           ],
         },
       ],
@@ -1166,11 +1166,11 @@ export const TOPICS: Record<TopicId, Partial<Record<TopicLang, TopicContent>>> =
       faq: [
         {
           q: 'Что делать, если лечение не помогает уже несколько месяцев?',
-          a: 'Соберите все выписки и результаты и покажите их врачу, который посмотрит на случай целиком. При третьем мнении я изучаю всю документацию, советую, что дообследовать, и по результатам даю письменную карту: что установлено, что противоречит друг другу и что ещё не проверено.',
+          a: 'Соберите все выписки и результаты и покажите их врачу, который посмотрит на случай целиком. При третьем мнении я изучаю всю документацию, и после консультации вы получаете письменную карту случая: что установлено, что противоречит друг другу и что ещё не проверено.',
         },
         {
           q: 'Сколько стоит третье мнение врача?',
-          a: 'Предварительное заключение бесплатно. 50 € стоит письменное окончательное заключение (карта случая) после дообследования. Страховка это не покрывает, направление не нужно.',
+          a: 'Анкета и предварительное заключение бесплатны. Консультация и письменный план стоят вместе 50 €. Это один платёж, а не два. Лечение на первом визите входит в эти 50 €. Повторный визит стоит 50 €. Страховка это не покрывает, направление не нужно.',
         },
         {
           q: 'Как оплатить?',
@@ -1489,7 +1489,7 @@ export const TOPICS: Record<TopicId, Partial<Record<TopicLang, TopicContent>>> =
         'Bolesť chrbtice, krku alebo kĺbov? Najprv vyšetrenie lekárom, potom manuálna terapia. Banka pri Piešťanoch, po dohode, 50 €.',
       h1: 'Chiropraktik a manuálna terapia v Piešťanoch',
       lead:
-        'Manuálna terapia u mňa nezačína manipuláciou. Začína vyšetrením. Až z neho vyplýva, či vám manipulácia, jemná mobilizácia, práca s mäkkými tkanivami alebo cvičenie pomôže, alebo či treba iný postup. Prijímam po dohode v Banke pri Piešťanoch (Bananská 40), návšteva stojí 50 €.',
+        'Manuálna terapia u mňa nezačína manipuláciou. Začína vyšetrením. Až z neho vyplýva, či vám manipulácia, jemná mobilizácia, práca s mäkkými tkanivami alebo cvičenie pomôže, alebo či treba iný postup. Prijímam po dohode v Banke pri Piešťanoch (Bananská 40). Vyšetrenie a písomný plán stoja spolu 50 €. Ošetrenie pri prvej návšteve je zahrnuté v cene 50 €. Ďalšia návšteva stojí 50 €.',
       condition: 'Back pain',
       sections: [
         {
@@ -1550,11 +1550,11 @@ export const TOPICS: Record<TopicId, Partial<Record<TopicLang, TopicContent>>> =
         },
         {
           q: 'Kde prebieha konzultácia a ako sa objednať?',
-          a: 'Osobne v Banke pri Piešťanoch (Bananská 40) po dohode, konzultácie a rozbor dokumentácie aj online. Prvým krokom je bezplatný 6D dotazník alebo správa na erkinslovakia@gmail.com, prípadne telefonát na +421 940 270 511.',
+          a: 'Osobne v Banke pri Piešťanoch (Bananská 40) po dohode, konzultácie a rozbor dokumentácie aj online. Prvým krokom je bezplatný dotazník bolesti alebo správa na erkinslovakia@gmail.com, prípadne telefonát na +421 940 270 511.',
         },
         {
           q: 'Koľko stojí návšteva a potrebujem odporúčanie?',
-          a: 'Návšteva stojí 50 €, platíte v hotovosti alebo bezhotovostne. Odporúčanie nepotrebujete, nepracujem so zdravotnými poisťovňami.',
+          a: 'Cena je spolu 50 €: vyšetrenie a písomný plán. Je to jedna platba, nie dve. Ošetrenie pri prvej návšteve je zahrnuté v cene 50 €. Ďalšia návšteva stojí 50 €. Osobne platíte v hotovosti alebo bezhotovostne, online vopred kartou cez Stripe alebo prevodom. Dotazník a predbežný záver sú zadarmo. Odporúčanie nepotrebujete, nepracujem so zdravotnými poisťovňami.',
         },
         {
           q: 'Prečo má manipuláciu robiť lekár?',
@@ -1576,7 +1576,7 @@ export const TOPICS: Record<TopicId, Partial<Record<TopicLang, TopicContent>>> =
         'Akupunktúra, suchá ihla a bankovanie pri bolesti svalov a chrbta. Najprv lekárske vyšetrenie, ošetrenie s vaším súhlasom. Banka pri Piešťanoch, 50 €.',
       h1: 'Akupunktúra a suchá ihlová technika v Piešťanoch',
       lead:
-        'Ihly používam ako jeden z nástrojov, nie ako náhradu vyšetrenia. Pred ošetrením vás vyšetrím, vysvetlím postup, riziká a alternatívy. Ošetrenie robím až s vaším súhlasom. Prijímam po dohode v Banke pri Piešťanoch (Bananská 40), návšteva stojí 50 €.',
+        'Ihly používam ako jeden z nástrojov, nie ako náhradu vyšetrenia. Pred ošetrením vás vyšetrím, vysvetlím postup, riziká a alternatívy. Ošetrenie robím až s vaším súhlasom. Prijímam po dohode v Banke pri Piešťanoch (Bananská 40). Vyšetrenie a písomný plán stoja spolu 50 €. Ošetrenie pri prvej návšteve je zahrnuté v cene 50 €. Ďalšia návšteva stojí 50 €.',
       sections: [
         {
           h: 'Čo ponúkam',
@@ -1624,7 +1624,7 @@ export const TOPICS: Record<TopicId, Partial<Record<TopicLang, TopicContent>>> =
         },
         {
           q: 'Koľko stojí návšteva a potrebujem odporúčanie?',
-          a: 'Návšteva stojí 50 €, platíte v hotovosti alebo bezhotovostne. Odporúčanie nepotrebujete, nepracujem so zdravotnými poisťovňami.',
+          a: 'Cena je spolu 50 €: vyšetrenie a písomný plán. Je to jedna platba, nie dve. Ošetrenie pri prvej návšteve je zahrnuté v cene 50 €. Ďalšia návšteva stojí 50 €. Osobne platíte v hotovosti alebo bezhotovostne, online vopred kartou cez Stripe alebo prevodom. Dotazník a predbežný záver sú zadarmo. Odporúčanie nepotrebujete, nepracujem so zdravotnými poisťovňami.',
         },
         {
           q: 'Nahrádza akupunktúra štandardnú liečbu?',
@@ -1642,7 +1642,7 @@ export const TOPICS: Record<TopicId, Partial<Record<TopicLang, TopicContent>>> =
         'Bolesť chrbta, kĺbov či svalov, ktorá neustupuje? Lekárske vyšetrenie, manuálna terapia a plán obnovy. Banka pri Piešťanoch aj online. Začnite dotazníkom.',
       h1: 'Liečba bolesti v Piešťanoch: najprv vyšetrenie, potom plán',
       lead:
-        'Bolesť, ktorá trvá mesiace, málokedy má jednu príčinu. Začínam funkčným vyšetrením a z neho vzniká individuálny plán, nie univerzálny balík. Osobne v Banke pri Piešťanoch (Bananská 40) za 50 €, konzultácie a rozbor dokumentácie aj online.',
+        'Bolesť, ktorá trvá mesiace, málokedy má jednu príčinu. Začínam funkčným vyšetrením a z neho vzniká individuálny plán, nie univerzálny balík. Osobne v Banke pri Piešťanoch (Bananská 40) alebo online. Konzultácia a písomný plán stoja spolu 50 €. Ošetrenie pri prvej návšteve je zahrnuté v cene 50 €. Ďalšia návšteva stojí 50 €.',
       condition: 'Chronic pain',
       sections: [
         {
@@ -1703,7 +1703,7 @@ export const TOPICS: Record<TopicId, Partial<Record<TopicLang, TopicContent>>> =
         },
         {
           q: 'Koľko stojí návšteva a potrebujem odporúčanie?',
-          a: 'Návšteva stojí 50 €, platíte v hotovosti alebo bezhotovostne. Odporúčanie nepotrebujete, nepracujem so zdravotnými poisťovňami.',
+          a: 'Cena je spolu 50 €: vyšetrenie a písomný plán. Je to jedna platba, nie dve. Ošetrenie pri prvej návšteve je zahrnuté v cene 50 €. Ďalšia návšteva stojí 50 €. Osobne platíte v hotovosti alebo bezhotovostne, online vopred kartou cez Stripe alebo prevodom. Dotazník a predbežný záver sú zadarmo. Odporúčanie nepotrebujete, nepracujem so zdravotnými poisťovňami.',
         },
         {
           q: 'Dá sa to riešiť online?',

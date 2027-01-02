@@ -1,6 +1,14 @@
 import { useTranslation } from 'react-i18next';
 import { ArrowRight, Clock, ListChecks, MessageCircle, UserCheck, Zap } from 'lucide-react';
+import { Link } from 'react-router-dom';
 import { PAIN_FORM_URL, PAIN_TEXT } from '@/content/pain';
+import { topicPath } from '@/content/slugs';
+
+// Local Slovak pages linked from the homepage.
+const LOCAL = [
+  { id: 'chiropractic', label: 'Chiropraktik Piešťany' },
+  { id: 'acupuncture', label: 'Akupunktúra Piešťany' },
+] as const;
 
 const ICONS = [ListChecks, Clock, MessageCircle];
 
@@ -59,7 +67,23 @@ export function PainTeaser({ inline = false }: { inline?: boolean }) {
 
   return (
     <section id="bolest" aria-labelledby="pain-teaser-title" className="w-full bg-white pt-6 pb-4 lg:pt-8">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">{card}</div>
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        {card}
+        {code === 'sk' && (
+          <div className="mt-6 flex flex-wrap items-center gap-3 font-sans">
+            <p className="text-[15px] text-[#4A5568]">Osobne v Banke pri Piešťanoch:</p>
+            {LOCAL.map((l) => (
+              <Link
+                key={l.id}
+                to={topicPath(l.id, 'sk')}
+                className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full border border-[#1A365D]/20 text-[14px] font-semibold text-[#1A365D] hover:bg-[#1A365D] hover:text-white transition-colors"
+              >
+                {l.label} <ArrowRight className="w-3.5 h-3.5" />
+              </Link>
+            ))}
+          </div>
+        )}
+      </div>
     </section>
   );
 }

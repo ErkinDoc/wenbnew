@@ -17,6 +17,7 @@ const routes = [
   { url: '/publications', lang: 'sk', file: 'publications/index.html' },
   { url: '/privacy', lang: 'sk', file: 'privacy/index.html' },
   ...topicRoutes,
+  { url: '/404', lang: 'sk', file: '404.html' },
 ];
 
 for (const r of routes) {
@@ -31,8 +32,8 @@ for (const r of routes) {
   }
   const target = path.join(dist, r.file);
   fs.mkdirSync(path.dirname(target), { recursive: true });
-  // Legal page: keep crawlable for links, but out of the index.
-  const finalOut = r.url === '/privacy'
+  // Legal page and 404: keep crawlable for links, but out of the index.
+  const finalOut = r.url === '/privacy' || r.url === '/404'
     ? out.replace(/<meta name="robots" content="[^"]*"\s*\/?>/, '<meta name="robots" content="noindex, follow" />')
     : out;
   fs.writeFileSync(target, finalOut);
