@@ -4,7 +4,7 @@
   "redirects": [
     {
       "source": "/vizitka",
-      "destination": "https://form.jotform.com/263513846637061?zdroj=vizitka",
+      "destination": "https://form.jotform.com/263513846637061?field270011218154039=vizitka",
       "permanent": false
     },
     {

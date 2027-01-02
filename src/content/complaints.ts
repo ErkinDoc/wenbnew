@@ -31,7 +31,7 @@ export const COMPLAINT_CHOICE = {
     title: 'Čo vás trápi najviac?',
     text: 'Vyberte hlavnú ťažkosť. Otvorí sa bezplatný dotazník, ktorý sa jej týka. Do 48 hodín vám osobne pošlem predbežný záver.',
     pain: { label: 'Bolesť', hint: 'chrbát, krk, kĺby, hlava' },
-    fatigue: { label: 'Únava', hint: 'dotazník „Prečo som unavený“' },
+    fatigue: { label: 'Únava', hint: 'dotazník „Prečo cítim únavu“' },
     sixD: { label: 'Nemám síl a mám viac diagnóz', hint: '6D dotazník' },
     price: 'Dotazník a predbežný záver sú zadarmo. Konzultácia a písomný záver s plánom stoja spolu 50 €. Je to jedna platba, nie dve.',
     priceVisits: PRICE_VISITS.sk,
