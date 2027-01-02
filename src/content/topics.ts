@@ -97,7 +97,7 @@ export const TOPIC_UI: Record<
     updated: 'Aktualizované',
     ctaTitle: 'Prvý krok: bezplatný 6D dotazník',
     ctaText:
-      'Vyplníte ho online. Do 48 hodín ho osobne preštudujem a pošlem vám bezplatný predbežný záver s odporúčaniami, aké vyšetrenia doplniť. Konečný záver po doplnení výsledkov stojí 50 € (vopred kartou cez Stripe alebo prevodom).',
+      'Vyplníte ho online. Do 48 hodín ho osobne preštudujem a pošlem vám bezplatný predbežný záver. Ak budete chcieť pokračovať, konzultácia a písomný plán stoja spolu 50 €. Je to jedna platba, nie dve.',
     ctaForm: 'Získať celostné zhodnotenie môjho stavu',
     ctaWa: 'Opýtať sa pred objednaním',
     faq: 'Časté otázky',
@@ -119,7 +119,7 @@ export const TOPIC_UI: Record<
     updated: 'Обновлено',
     ctaTitle: 'Первый шаг: бесплатная 6D-анкета',
     ctaText:
-      'Заполняется онлайн. В течение 48 часов я лично изучу её и пришлю бесплатное предварительное заключение с рекомендациями по дообследованию. Окончательное заключение по результатам обследований стоит 50 € (заранее картой через Stripe или переводом).',
+      'Заполняется онлайн. В течение 48 часов я лично изучу её и пришлю бесплатное предварительное заключение. Если захотите продолжить, консультация и письменный план стоят вместе 50 €. Это один платёж, а не два.',
     ctaForm: 'Получить целостную оценку моего состояния',
     ctaWa: 'Задать вопрос до записи',
     faq: 'Частые вопросы',
@@ -141,7 +141,7 @@ export const TOPIC_UI: Record<
     updated: 'Updated',
     ctaTitle: 'First step: the free 6D questionnaire',
     ctaText:
-      'You fill it in online. Within 48 hours I review it personally and send you a free preliminary conclusion with recommendations for further tests. The final conclusion, based on your results, costs €50 (paid in advance by card via Stripe or by bank transfer).',
+      'You fill it in online. Within 48 hours I review it personally and send you a free preliminary conclusion. If you want to continue, the consultation and the written plan cost €50 together. It is one payment, not two.',
     ctaForm: 'Get a holistic assessment of my health',
     ctaWa: 'Ask a question first',
     faq: 'Frequently asked questions',
@@ -1218,7 +1218,7 @@ export const TOPICS: Record<TopicId, Partial<Record<TopicLang, TopicContent>>> =
           list: [
             'A review of all your reports, test results and imaging reports, with a timeline of symptoms and treatment',
             'A free preliminary conclusion within 48 hours',
-            'Once your results are in, within 72 hours, the final conclusion as a written case map: what is established, what conflicts, what has not yet been checked',
+            'If you want to continue, a consultation and a written case map: what is established, what conflicts, what has not yet been checked',
             'Questions to take to your treating doctor and possible next steps',
           ],
         },
@@ -1243,7 +1243,7 @@ export const TOPICS: Record<TopicId, Partial<Record<TopicLang, TopicContent>>> =
             'You fill in the free 6D questionnaire and prepare your reports, results and medication list (photos or PDF)',
             'Within 48 hours, a free preliminary conclusion',
             'If you want to continue: consultation and written plan, €50 together, paid online in advance by card via Stripe or by bank transfer',
-            'Within 72 hours, a written final conclusion: the case map',
+            'After the consultation you receive the written plan, your case map',
           ],
         },
       ],
