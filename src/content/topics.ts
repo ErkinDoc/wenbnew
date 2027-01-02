@@ -183,7 +183,7 @@ export const TOPICS: Record<TopicId, Partial<Record<TopicLang, TopicContent>>> =
         {
           h: 'Kde som pracoval a učil sa',
           list: [
-            'Kirgizsko: Národný kardiologický inštitút, intenzívna starostlivosť a vnútorné lekárstvo (od roku 1989); KAMEK Medical Center, Biškek, liečba chronickej bolesti (2018–2019)',
+            'Kirgizsko: Národný kardiologický inštitút, intenzívna starostlivosť a vnútorné lekárstvo (1989–1992); KAMEK Medical Center, Biškek, liečba chronickej bolesti (2018–2019)',
             'Španielsko: rezidentúra vo vnútornom lekárstve, Barcelona (2003–2008)',
             'Južná Kórea: stáž v Jaseng Hospital v Soule, bolesť chrbtice, manuálna medicína a pohybová akupunktúra',
             'Ekvádor: Hospital Pablo Arturo Suárez, Quito, lekársky konzultant (2018)',
@@ -252,7 +252,7 @@ export const TOPICS: Record<TopicId, Partial<Record<TopicLang, TopicContent>>> =
         {
           h: 'Где я работал и учился',
           list: [
-            'Кыргызстан: Национальный институт кардиологии, интенсивная терапия и внутренние болезни (с 1989 года); KAMEK Medical Center, Бишкек, лечение хронической боли (2018–2019)',
+            'Кыргызстан: Национальный институт кардиологии, интенсивная терапия и внутренние болезни (1989–1992); KAMEK Medical Center, Бишкек, лечение хронической боли (2018–2019)',
             'Испания: резидентура по внутренним болезням, Барселона (2003–2008)',
             'Южная Корея: стажировка в Jaseng Hospital в Сеуле, боль в позвоночнике, мануальная медицина и двигательная акупунктура',
             'Эквадор: Hospital Pablo Arturo Suárez, Кито, медицинский консультант (2018)',
@@ -321,7 +321,7 @@ export const TOPICS: Record<TopicId, Partial<Record<TopicLang, TopicContent>>> =
         {
           h: 'Where I worked and trained',
           list: [
-            'Kyrgyzstan: National Institute of Cardiology, intensive care and internal medicine (from 1989); KAMEK Medical Center, Bishkek, chronic pain treatment (2018–2019)',
+            'Kyrgyzstan: National Institute of Cardiology, intensive care and internal medicine (1989–1992); KAMEK Medical Center, Bishkek, chronic pain treatment (2018–2019)',
             'Spain: residency in internal medicine, Barcelona (2003–2008)',
             'South Korea: training at Jaseng Hospital in Seoul in spinal pain, manual medicine and motion-style acupuncture',
             'Ecuador: Hospital Pablo Arturo Suárez, Quito, medical consultant (2018)',
