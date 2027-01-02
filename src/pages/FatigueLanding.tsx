@@ -32,6 +32,7 @@ import { SITE_URL, homePath } from '@/i18n';
 import { TOPIC_UI, TOPIC_SOURCES, LAST_REVIEWED } from '@/content/topics';
 import { topicPath, topicLangs } from '@/content/slugs';
 import { FATIGUE, FATIGUE_FORM_URL, type FatigueLang } from '@/content/fatigue';
+import { withFormSource } from '@/lib/leadSource';
 import { personNode, businessNode, ref, PERSON_ID, BUSINESS_ID, WEBSITE_ID } from '@/lib/schema';
 import PAGE_DATES from '@/content/page-dates.json';
 
@@ -66,7 +67,7 @@ export function FatigueLanding({ lang }: { lang: FatigueLang }) {
     if (i18n.language !== lang) i18n.changeLanguage(lang).then(() => force((n) => n + 1));
   }, [lang, i18n]);
 
-  const openForm = () => window.open(formUrl, '_blank', 'noopener,noreferrer');
+  const openForm = () => window.open(withFormSource(formUrl), '_blank', 'noopener,noreferrer');
 
   const jsonLd = {
     '@context': 'https://schema.org',
