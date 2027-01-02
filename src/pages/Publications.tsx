@@ -3,6 +3,8 @@ import { useTranslation } from 'react-i18next';
 import { Helmet } from 'react-helmet-async';
 import { Link } from 'react-router-dom';
 import { BookOpen, ExternalLink, Star, ArrowLeft, Award } from 'lucide-react';
+import { SITE_URL } from '@/i18n';
+import { personNode, businessNode, ref, PERSON_ID, WEBSITE_ID } from '@/lib/schema';
 
 interface Book {
   id: string;
@@ -84,7 +86,7 @@ export function Publications() {
       },
       url: 'https://ko-fi.com/s/7d6bde3113',
       language: 'EN',
-      priority: 'high'
+      priority: 'medium'
     },
     {
       id: '2',
@@ -206,6 +208,38 @@ export function Publications() {
 
   const t = content[lang] || content.en;
 
+  const jsonLd = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      personNode(),
+      businessNode(),
+      {
+        '@type': 'CollectionPage',
+        '@id': `${SITE_URL}/publications#webpage`,
+        url: `${SITE_URL}/publications`,
+        name: t.pageTitle,
+        description: t.metaDescription,
+        inLanguage: lang,
+        isPartOf: ref(WEBSITE_ID),
+        mainEntity: {
+          '@type': 'ItemList',
+          itemListElement: books.map((b, i) => ({
+            '@type': 'ListItem',
+            position: i + 1,
+            item: {
+              '@type': 'Book',
+              name: b.title,
+              description: b.description[lang],
+              inLanguage: b.language.toLowerCase(),
+              author: ref(PERSON_ID),
+              url: b.url.startsWith('/') ? `${SITE_URL}${b.url}` : b.url,
+            },
+          })),
+        },
+      },
+    ],
+  };
+
   return (
     <div className="min-h-screen bg-[#F7F9FC]">
       <Helmet>
@@ -225,6 +259,7 @@ export function Publications() {
         <meta name="twitter:title" content={t.pageTitle} />
         <meta name="twitter:description" content={t.metaDescription} />
         <meta name="twitter:image" content={`https://www.drerkin.eu/og-${lang}.jpg`} />
+        <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>
       </Helmet>
 
       {/* Header */}
@@ -250,6 +285,7 @@ export function Publications() {
         </div>
       </header>
 
+      <main>
       {/* Hero Section */}
       <section className="bg-gradient-to-b from-[#1A365D] to-[#2D4A6F] text-white py-20 lg:py-28">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
@@ -388,6 +424,8 @@ export function Publications() {
           </motion.div>
         </div>
       </section>
+
+      </main>
 
       {/* Footer */}
       <footer className="bg-[#1A365D] text-white py-8">

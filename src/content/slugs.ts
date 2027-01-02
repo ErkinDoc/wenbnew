@@ -10,6 +10,7 @@ export const TOPIC_IDS = [
   'chiropractic',
   'acupuncture',
   'pain-treatment',
+  'about',
 ] as const;
 export type TopicId = (typeof TOPIC_IDS)[number];
 
@@ -23,6 +24,7 @@ export const TOPIC_SLUGS: Record<TopicId, Partial<Record<TopicLang, string>>> = 
   chiropractic: { sk: 'chiropraktik-piestany' },
   acupuncture: { sk: 'akupunktura-piestany' },
   'pain-treatment': { sk: 'liecba-bolesti' },
+  about: { sk: 'o-lekarovi', ru: 'o-vrache', en: 'about-doctor' },
 };
 
 export const topicLangs = (id: TopicId): TopicLang[] =>

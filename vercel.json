@@ -305,6 +305,18 @@
       "destination": "/liecba-bolesti/index.html"
     },
     {
+      "source": "/o-lekarovi",
+      "destination": "/o-lekarovi/index.html"
+    },
+    {
+      "source": "/ru/o-vrache",
+      "destination": "/ru/o-vrache/index.html"
+    },
+    {
+      "source": "/en/about-doctor",
+      "destination": "/en/about-doctor/index.html"
+    },
+    {
       "source": "/((?!_vercel/).*)",
       "destination": "/index.html"
     }

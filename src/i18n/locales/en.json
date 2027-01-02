@@ -77,11 +77,15 @@
       },
       {
         "country": "Moscow · St. Petersburg",
-        "details": "Clinical practice and professional growth."
+        "details": "St. Petersburg: PhD, Military Medical Academy (1996). Moscow: Doctor of Medical Sciences diploma (2004)."
+      },
+      {
+        "country": "Barcelona (Spain)",
+        "details": "Residency in internal medicine (2003–2008); specialist title issued in Madrid (2008)."
       },
       {
         "country": "Seoul (Korea)",
-        "details": "International professional experience."
+        "details": "Jaseng Hospital: training in spinal pain, manual medicine and motion-style acupuncture."
       },
       {
         "country": "Quito (Ecuador)",
@@ -101,9 +105,11 @@
     "certificationsTitle": "Education",
     "certifications": [
       "Kyrgyz State Medical University — physician (1987)",
-      "Specializations: internal medicine (1989), anesthesiology and intensive care (1990)",
-      "PhD (Doctor of Medical Sciences) — Military Medical Academy, St. Petersburg (1995–1996)",
-      "MBA, healthcare management (2010–2015)",
+      "Internal medicine — clinical residency, Kyrgyzstan (1989); specialist title, Spain (2008)",
+      "Anesthesiology and intensive care — 6-month specialist training (1989)",
+      "PhD — Military Medical Academy, St. Petersburg (1996)",
+      "Doctor of Medical Sciences — diploma issued in Moscow (2004)",
+      "MBA — University of Groningen, Netherlands",
       "Ayurveda and panchakarma — India (2018–2019)"
     ],
     "label": "Professional path"
@@ -176,7 +182,7 @@
     "credentialsTitle": "Qualifications",
     "credentials": [
       "PhD, MBA",
-      "Medical specialization: internal medicine, anesthesiology and intensive care (1989–1990)",
+      "Internal medicine: residency in Kyrgyzstan (1989), specialist title in Spain (2008)",
       "Author of the 6D Navigation method (Medicine of Coherence)",
       "30+ years of clinical practice"
     ],
@@ -237,7 +243,7 @@
       },
       {
         "question": "Do you offer in-person consultations?",
-        "answer": "Yes, at the practice in Banka near Piešťany (Bananská 40, 921 01 Banka), by prior appointment."
+        "answer": "Yes, in Banka near Piešťany (Bananská 40, 921 01 Banka), by prior appointment."
       },
       {
         "question": "Does this replace my doctor?",
@@ -265,7 +271,7 @@
     "phone": "+421 940 270 511",
     "locationValue": "Bananská 40, 921 01 Banka (near Piešťany), Slovakia",
     "copyright": "© 2026 Dr. Erkinbek Dzhamanbaev. All rights reserved.",
-    "reception": "Reception: Bananská 40, 921 01 Banka (near Piešťany), by appointment · phone +421 940 270 511",
+    "reception": "In-person consultations: Bananská 40, 921 01 Banka (near Piešťany), by appointment · phone +421 940 270 511",
     "business": "Dr. Erkinbek Dzhamanbaev, sole trader (živnostník) · Business ID (IČO): 52216217 · Tax ID (DIČ): 3120550367 · Business address: Bašovce 111, 922 01, Slovakia",
     "license": "Medicine of Coherence · 6D Navigation",
     "disclaimerText": "Content on this site is for information only and does not replace an examination by your own physician. In an emergency call 112.",

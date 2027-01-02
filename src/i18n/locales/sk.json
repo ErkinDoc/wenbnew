@@ -77,11 +77,15 @@
       },
       {
         "country": "Moskva · Petrohrad",
-        "details": "Klinická prax a odborný rast."
+        "details": "Petrohrad: PhD, Vojenská lekárska akadémia (1996). Moskva: diplom doktora lekárskych vied (2004)."
+      },
+      {
+        "country": "Barcelona (Španielsko)",
+        "details": "Rezidentúra vo vnútornom lekárstve (2003–2008), titul špecialistu vydaný v Madride (2008)."
       },
       {
         "country": "Soul (Kórea)",
-        "details": "Medzinárodná profesijná skúsenosť."
+        "details": "Jaseng Hospital: stáž zameraná na bolesť chrbtice, manuálnu medicínu a pohybovú akupunktúru."
       },
       {
         "country": "Quito (Ekvádor)",
@@ -101,9 +105,11 @@
     "certificationsTitle": "Vzdelanie",
     "certifications": [
       "Kirgizská štátna lekárska univerzita — lekár (1987)",
-      "Špecializácie: interné lekárstvo (1989), anestéziológia a intenzívna medicína (1990)",
-      "PhD (doktor lekárskych vied) — Vojenská lekárska akadémia, Petrohrad (1995–1996)",
-      "MBA — zdravotnícky manažment (2010–2015)",
+      "Vnútorné lekárstvo — klinická ordinatúra, Kirgizsko (1989); titul špecialistu, Španielsko (2008)",
+      "Anestéziológia a resuscitácia — 6-mesačná odborná príprava (1989)",
+      "PhD — Vojenská lekárska akadémia, Petrohrad (1996)",
+      "Doktor lekárskych vied — diplom vydaný v Moskve (2004)",
+      "MBA — Univerzita v Groningene, Holandsko",
       "Ajurvéda a pančakarma — India (2018–2019)"
     ],
     "label": "Profesijná cesta"
@@ -176,7 +182,7 @@
     "credentialsTitle": "Kvalifikácia",
     "credentials": [
       "PhD, MBA",
-      "Lekárska špecializácia: interné lekárstvo, anestéziológia a intenzívna medicína (1989–1990)",
+      "Vnútorné lekárstvo: ordinatúra v Kirgizsku (1989), titul špecialistu v Španielsku (2008)",
       "Autor metódy 6D navigácie (Medicine of Coherence)",
       "30+ rokov klinickej praxe"
     ],
@@ -237,7 +243,7 @@
       },
       {
         "question": "Pracujete aj osobne?",
-        "answer": "Áno, osobné konzultácie sú možné v ambulancii v Banke pri Piešťanoch (Bananská 40, 921 01 Banka) po dohode."
+        "answer": "Áno, osobné konzultácie sú možné v Banke pri Piešťanoch (Bananská 40, 921 01 Banka) po dohode."
       },
       {
         "question": "Nahrádza to môjho lekára?",
@@ -271,7 +277,7 @@
     "terms": "Podmienky",
     "language": "Jazyk",
     "copyright": "© 2026 Dr. Erkinbek Džamanbajev. Všetky práva vyhradené.",
-    "reception": "Ambulancia: Bananská 40, 921 01 Banka (pri Piešťanoch), po dohode · tel. +421 940 270 511",
+    "reception": "Osobné konzultácie: Bananská 40, 921 01 Banka (pri Piešťanoch), po dohode · tel. +421 940 270 511",
     "business": "Dr. Erkinbek Džamanbajev, fyzická osoba – podnikateľ (živnostník) · IČO: 52216217 · DIČ: 3120550367 · Miesto podnikania: Bašovce 111, 922 01, Slovensko",
     "license": "Medicine of Coherence · 6D navigácia",
     "disclaimerTitle": "Upozornenie",

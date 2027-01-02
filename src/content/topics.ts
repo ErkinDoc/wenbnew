@@ -27,6 +27,7 @@ export const LAST_REVIEWED = '2026-11-08';
 
 /** Clinical guidelines behind each page (verified links). */
 export const TOPIC_SOURCES: Record<TopicId, { title: string; url: string }[]> = {
+  about: [],
   'back-pain': [
     { title: 'WHO (2023): Guideline for non-surgical management of chronic primary low back pain in adults', url: 'https://www.who.int/publications/i/item/9789240081789' },
     { title: 'NICE NG59: Low back pain and sciatica in over 16s', url: 'https://www.nice.org.uk/guidance/ng59' },
@@ -83,6 +84,7 @@ export const TOPIC_UI: Record<
     sources: string;
     nextReview: string;
     books: string;
+    about: string;
   }
 > = {
   sk: {
@@ -90,7 +92,7 @@ export const TOPIC_UI: Record<
     author: 'Autor a odborná revízia',
     authorName: 'Dr. Erkinbek Džamanbajev, PhD, MBA',
     authorBio:
-      'Lekár s 30+ rokmi klinickej praxe (Kirgizsko, Moskva, Petrohrad, Soul, Quito, Slovensko). Lekárske vzdelanie získal v Kirgizsku (1987), špecializácie v rokoch 1989–1990, PhD vo Vojenskej lekárskej akadémii v Petrohrade (1995–1996). Autor metódy 6D navigácie (Medicine of Coherence) a viac ako 20 kníh. Konzultuje po slovensky, rusky a anglicky.',
+      'Lekár s 30+ rokmi klinickej praxe (Kirgizsko, Rusko, Španielsko, Južná Kórea, Ekvádor, Slovensko). Lekárske vzdelanie získal v Kirgizsku (1987), titul špecialistu vo vnútornom lekárstve v Španielsku (2008), PhD v Petrohrade (1996) a diplom doktora lekárskych vied v Moskve (2004). Autor metódy 6D navigácie (Medicine of Coherence) a viac ako 20 kníh. Konzultuje po slovensky, rusky a anglicky.',
     reviewed: 'Posledná revízia',
     updated: 'Aktualizované',
     ctaTitle: 'Prvý krok: bezplatný 6D dotazník',
@@ -105,13 +107,14 @@ export const TOPIC_UI: Record<
     sources: 'Zdroje a odborné odporúčania',
     nextReview: 'Ďalšia revízia: 11/2027',
     books: 'Knihy a publikácie autora',
+    about: 'Vzdelanie a prax autora',
   },
   ru: {
     home: 'Главная',
     author: 'Автор и медицинская редакция',
     authorName: 'Др. Эркинбек Джаманбаев, PhD, MBA',
     authorBio:
-      'Врач с 30+ годами клинической практики (Кыргызстан, Москва, Санкт-Петербург, Сеул, Кито, Словакия). Медицинское образование получил в Кыргызстане (1987), специализации — в 1989–1990 годах, PhD — в Военно-медицинской академии в Санкт-Петербурге (1995–1996). Автор метода 6D-навигации (Medicine of Coherence) и более 20 книг. Консультирует на русском, словацком и английском.',
+      'Врач с 30+ годами клинической практики (Кыргызстан, Россия, Испания, Южная Корея, Эквадор, Словакия). Медицинское образование получил в Кыргызстане (1987), звание специалиста по внутренним болезням — в Испании (2008), PhD — в Санкт-Петербурге (1996), диплом доктора медицинских наук — в Москве (2004). Автор метода 6D-навигации (Medicine of Coherence) и более 20 книг. Консультирует на русском, словацком и английском.',
     reviewed: 'Последняя редакция',
     updated: 'Обновлено',
     ctaTitle: 'Первый шаг: бесплатная 6D-анкета',
@@ -126,13 +129,14 @@ export const TOPIC_UI: Record<
     sources: 'Источники и клинические рекомендации',
     nextReview: 'Следующая редакция: 11/2027',
     books: 'Книги и публикации автора',
+    about: 'Образование и опыт автора',
   },
   en: {
     home: 'Home',
     author: 'Author and medical review',
     authorName: 'Dr. Erkinbek Dzhamanbaev, PhD, MBA',
     authorBio:
-      'Physician with 30+ years of clinical practice (Kyrgyzstan, Moscow, St. Petersburg, Seoul, Quito, Slovakia). Medical degree from Kyrgyzstan (1987), specializations in internal medicine and anesthesiology/intensive care (1989–1990), PhD from the Military Medical Academy in St. Petersburg (1995–1996). Author of the 6D Navigation method (Medicine of Coherence) and more than 20 books. Consults in English, Russian and Slovak.',
+      'Physician with 30+ years of clinical practice (Kyrgyzstan, Russia, Spain, South Korea, Ecuador, Slovakia). Medical degree from Kyrgyzstan (1987), specialist title in internal medicine from Spain (2008), PhD from St. Petersburg (1996), Doctor of Medical Sciences diploma from Moscow (2004). Author of the 6D Navigation method (Medicine of Coherence) and more than 20 books. Consults in English, Russian and Slovak.',
     reviewed: 'Last reviewed',
     updated: 'Updated',
     ctaTitle: 'First step: the free 6D questionnaire',
@@ -147,11 +151,221 @@ export const TOPIC_UI: Record<
     sources: 'Sources and clinical guidelines',
     nextReview: 'Next review: 11/2027',
     books: 'Books and publications by the author',
+    about: 'Author’s education and experience',
   },
 };
 
 export const TOPICS: Record<TopicId, Partial<Record<TopicLang, TopicContent>>> = {
   // ───────────────────────────── BACK PAIN ─────────────────────────────
+  about: {
+    sk: {
+      short: 'O lekárovi: vzdelanie a prax',
+      title: 'Dr. Erkin Džamanbajev: vzdelanie a prax lekára',
+      description:
+        'Lekár s 30+ rokmi praxe v šiestich krajinách. Vzdelanie, tituly, pracoviská a spôsob práce na jednej stránke. Banka pri Piešťanoch a online.',
+      h1: 'Dr. Erkinbek Džamanbajev: vzdelanie, prax a spôsob práce',
+      lead:
+        'Som lekár s viac ako 30-ročnou klinickou praxou. Začínal som v intenzívnej starostlivosti v kardiologickom ústave, potom pokračovalo vnútorné lekárstvo, rehabilitácia a liečba chronickej bolesti. Tu nájdete, kde som študoval, kde som pracoval a ako postupujem.',
+      sections: [
+        {
+          h: 'Vzdelanie a tituly',
+          list: [
+            'Lekár: Kirgizská štátna lekárska univerzita (1987)',
+            'Vnútorné lekárstvo: klinická ordinatúra, Kirgizský ústav kardiológie (1987–1989)',
+            'Anestéziológia a resuscitácia: 6-mesačná odborná príprava (1989)',
+            'PhD: Vojenská lekárska akadémia, Petrohrad, téma šokové stavy (1996)',
+            'Doktor lekárskych vied: diplom vydaný v Moskve (2004)',
+            'Titul špecialistu vo vnútornom lekárstve: vydaný v Madride, Španielsko (2008)',
+            'MBA: Univerzita v Groningene, Holandsko',
+            'Ajurvéda a pančakarma: 6-mesačný diplomový program, Kérala, India (2019)',
+          ],
+        },
+        {
+          h: 'Kde som pracoval a učil sa',
+          list: [
+            'Kirgizsko: Národný kardiologický inštitút, intenzívna starostlivosť a vnútorné lekárstvo (od roku 1989); KAMEK Medical Center, Biškek, liečba chronickej bolesti (2018–2019)',
+            'Španielsko: rezidentúra vo vnútornom lekárstve, Barcelona (2003–2008)',
+            'Južná Kórea: stáž v Jaseng Hospital v Soule, bolesť chrbtice, manuálna medicína a pohybová akupunktúra',
+            'Ekvádor: Hospital Pablo Arturo Suárez, Quito, lekársky konzultant (2018)',
+            'Slovensko: ADELI Medical Center, Piešťany, medicínsky riaditeľ (2020–2021); Klinika REFIT, Bratislava, rehabilitácia a liečba bolesti (2022–2023)',
+          ],
+        },
+        {
+          h: 'Ako pracujem',
+          list: [
+            'Najprv čítam dotazník, správy a výsledky. Až potom hovorím o možných príčinách.',
+            'Hľadám súvislosti medzi bolesťou, spánkom, stresom, liekmi a metabolizmom.',
+            'Výstup je písomný: čo je potvrdené, čo si odporuje a čo ešte treba vyšetriť.',
+            'Ak patríte k inému špecialistovi, poviem to priamo.',
+            'Liečbu od ošetrujúceho lekára nemením bez dohody s ním a výsledok nesľubujem.',
+          ],
+        },
+        {
+          h: 'Doklady',
+          p: ['Údaje na tejto stránke vychádzajú z môjho životopisu, diplomov a osvedčení. Kópie dokladov poskytnem na požiadanie.'],
+        },
+      ],
+      redFlagsTitle: '',
+      redFlags: [],
+      faq: [
+        {
+          q: 'Prečo sa vaše meno píše rôzne?',
+          a: 'Ide o prepis z cyriliky. Dr. Erkin Dzhamanbaev, Dr. Erkinbek Dzhamanbaev, Dr. Erkinbek Džamanbajev a Др. Эркинбек Джаманбаев sú tá istá osoba.',
+        },
+        {
+          q: 'V akých jazykoch konzultujete?',
+          a: 'Po slovensky, rusky a anglicky. Správy a výsledky môžete poslať aj v češtine.',
+        },
+        {
+          q: 'Kde vás nájdem?',
+          a: 'Osobne po dohode na adrese Bananská 40, 921 01 Banka pri Piešťanoch. Online kdekoľvek v EÚ.',
+        },
+        {
+          q: 'Nahrádzate môjho ošetrujúceho lekára?',
+          a: 'Nie. Dávam nezávislý pohľad na celok. Vaši lekári zostávajú a moje odporúčania im môžete ukázať.',
+        },
+      ],
+      related: ['third-opinion', 'diagnostics', 'back-pain'],
+    },
+    ru: {
+      short: 'О враче: образование и опыт',
+      title: 'Др. Эркин Джаманбаев: образование и опыт врача',
+      description:
+        'Врач с 30+ годами практики в шести странах. Образование, звания, места работы и подход на одной странице. Приём рядом с Пьештянами и онлайн.',
+      h1: 'Др. Эркинбек Джаманбаев: образование, опыт и подход',
+      lead:
+        'Я врач с более чем 30-летней клинической практикой. Начинал в интенсивной терапии в институте кардиологии, затем были внутренние болезни, реабилитация и лечение хронической боли. Здесь собрано, где я учился, где работал и как веду пациента.',
+      sections: [
+        {
+          h: 'Образование и звания',
+          list: [
+            'Врач: Кыргызский государственный медицинский университет (1987)',
+            'Внутренние болезни: клиническая ординатура, Кыргызский институт кардиологии (1987–1989)',
+            'Анестезиология и реаниматология: 6-месячная специализация (1989)',
+            'PhD: Военно-медицинская академия, Санкт-Петербург, тема — шоковые состояния (1996)',
+            'Доктор медицинских наук: диплом выдан в Москве (2004)',
+            'Звание специалиста по внутренним болезням: выдано в Мадриде, Испания (2008)',
+            'MBA: Университет Гронингена, Нидерланды',
+            'Аюрведа и панчакарма: 6-месячная дипломная программа, Керала, Индия (2019)',
+          ],
+        },
+        {
+          h: 'Где я работал и учился',
+          list: [
+            'Кыргызстан: Национальный институт кардиологии, интенсивная терапия и внутренние болезни (с 1989 года); KAMEK Medical Center, Бишкек, лечение хронической боли (2018–2019)',
+            'Испания: резидентура по внутренним болезням, Барселона (2003–2008)',
+            'Южная Корея: стажировка в Jaseng Hospital в Сеуле, боль в позвоночнике, мануальная медицина и двигательная акупунктура',
+            'Эквадор: Hospital Pablo Arturo Suárez, Кито, медицинский консультант (2018)',
+            'Словакия: ADELI Medical Center, Пьештяни, медицинский директор (2020–2021); клиника REFIT, Братислава, реабилитация и лечение боли (2022–2023)',
+          ],
+        },
+        {
+          h: 'Как я работаю',
+          list: [
+            'Сначала читаю анкету, выписки и результаты. Только потом говорю о возможных причинах.',
+            'Ищу связи между болью, сном, стрессом, лекарствами и обменом веществ.',
+            'Итог всегда письменный: что подтверждено, что противоречит друг другу и что ещё нужно проверить.',
+            'Если вам нужен другой специалист, скажу об этом прямо.',
+            'Не меняю лечение вашего врача без согласования с ним и не обещаю результат.',
+          ],
+        },
+        {
+          h: 'Документы',
+          p: ['Сведения на этой странице взяты из моего резюме, дипломов и свидетельств. Копии документов предоставлю по запросу.'],
+        },
+      ],
+      redFlagsTitle: '',
+      redFlags: [],
+      faq: [
+        {
+          q: 'Почему ваше имя пишут по-разному?',
+          a: 'Это варианты передачи с кириллицы. Dr. Erkin Dzhamanbaev, Dr. Erkinbek Dzhamanbaev, Dr. Erkinbek Džamanbajev и Др. Эркинбек Джаманбаев — один и тот же человек.',
+        },
+        {
+          q: 'На каких языках вы консультируете?',
+          a: 'На русском, словацком и английском. Документы можно присылать и на чешском.',
+        },
+        {
+          q: 'Где вы принимаете?',
+          a: 'Очно по договорённости: Bananská 40, 921 01 Banka, рядом с Пьештянами. Онлайн — в любой стране ЕС.',
+        },
+        {
+          q: 'Вы заменяете моего лечащего врача?',
+          a: 'Нет. Я даю независимый взгляд на картину в целом. Ваши врачи остаются, и мои рекомендации можно им показать.',
+        },
+      ],
+      related: ['third-opinion', 'diagnostics', 'back-pain'],
+    },
+    en: {
+      short: 'About the doctor',
+      title: 'Dr. Erkin Dzhamanbaev: Education and Experience',
+      description:
+        'Physician with 30+ years of practice in six countries: education, titles, workplaces and way of working on one page. Near Piešťany and online.',
+      h1: 'Dr. Erkinbek Dzhamanbaev: education, experience and approach',
+      lead:
+        'I am a physician with more than 30 years of clinical practice. I started in intensive care at a cardiology institute, then moved through internal medicine, rehabilitation and chronic pain treatment. This page shows where I studied, where I worked and how I approach a case.',
+      sections: [
+        {
+          h: 'Education and titles',
+          list: [
+            'Physician: Kyrgyz State Medical University (1987)',
+            'Internal medicine: clinical residency, Kyrgyz Institute of Cardiology (1987–1989)',
+            'Anesthesiology and intensive care: 6-month specialist training (1989)',
+            'PhD: Military Medical Academy, St. Petersburg, on shock states (1996)',
+            'Doctor of Medical Sciences: diploma issued in Moscow (2004)',
+            'Specialist title in internal medicine: issued in Madrid, Spain (2008)',
+            'MBA: University of Groningen, Netherlands',
+            'Ayurveda and panchakarma: 6-month diploma program, Kerala, India (2019)',
+          ],
+        },
+        {
+          h: 'Where I worked and trained',
+          list: [
+            'Kyrgyzstan: National Institute of Cardiology, intensive care and internal medicine (from 1989); KAMEK Medical Center, Bishkek, chronic pain treatment (2018–2019)',
+            'Spain: residency in internal medicine, Barcelona (2003–2008)',
+            'South Korea: training at Jaseng Hospital in Seoul in spinal pain, manual medicine and motion-style acupuncture',
+            'Ecuador: Hospital Pablo Arturo Suárez, Quito, medical consultant (2018)',
+            'Slovakia: ADELI Medical Center, Piešťany, medical director (2020–2021); REFIT Clinic, Bratislava, rehabilitation and pain treatment (2022–2023)',
+          ],
+        },
+        {
+          h: 'How I work',
+          list: [
+            'I read the questionnaire, reports and results first. Only then do I talk about possible causes.',
+            'I look for links between pain, sleep, stress, medication and metabolism.',
+            'The outcome is written: what is confirmed, what conflicts and what still needs checking.',
+            'If you need a different specialist, I say so directly.',
+            'I do not change your doctor’s treatment without their agreement, and I do not promise results.',
+          ],
+        },
+        {
+          h: 'Documents',
+          p: ['The details on this page come from my CV, diplomas and certificates. Copies are available on request.'],
+        },
+      ],
+      redFlagsTitle: '',
+      redFlags: [],
+      faq: [
+        {
+          q: 'Why is your name spelled differently?',
+          a: 'These are transliterations from Cyrillic. Dr. Erkin Dzhamanbaev, Dr. Erkinbek Dzhamanbaev, Dr. Erkinbek Džamanbajev and Др. Эркинбек Джаманбаев are the same person.',
+        },
+        {
+          q: 'Which languages do you consult in?',
+          a: 'English, Slovak and Russian. You can also send records in Czech.',
+        },
+        {
+          q: 'Where do you see patients?',
+          a: 'In person by appointment at Bananská 40, 921 01 Banka, near Piešťany. Online anywhere in the EU.',
+        },
+        {
+          q: 'Do you replace my treating doctor?',
+          a: 'No. I give an independent view of the whole picture. Your doctors stay, and you can show them my recommendations.',
+        },
+      ],
+      related: ['third-opinion', 'diagnostics', 'back-pain'],
+    },
+  },
   'back-pain': {
     sk: {
       short: 'Bolesť chrbta a krku',

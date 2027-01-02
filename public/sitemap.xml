@@ -204,4 +204,31 @@
     <lastmod>2026-12-09</lastmod>
     <priority>0.5</priority>
   </url>
+  <url>
+    <loc>https://www.drerkin.eu/o-lekarovi</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://www.drerkin.eu/o-lekarovi"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.drerkin.eu/ru/o-vrache"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.drerkin.eu/en/about-doctor"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.drerkin.eu/o-lekarovi"/>
+  </url>
+  <url>
+    <loc>https://www.drerkin.eu/ru/o-vrache</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://www.drerkin.eu/o-lekarovi"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.drerkin.eu/ru/o-vrache"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.drerkin.eu/en/about-doctor"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.drerkin.eu/o-lekarovi"/>
+  </url>
+  <url>
+    <loc>https://www.drerkin.eu/en/about-doctor</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://www.drerkin.eu/o-lekarovi"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.drerkin.eu/ru/o-vrache"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.drerkin.eu/en/about-doctor"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.drerkin.eu/o-lekarovi"/>
+  </url>
 </urlset>

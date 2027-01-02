@@ -1,113 +1,128 @@
 {
   "/bolest-chrbta": {
     "published": "2026-11-08",
-    "modified": "2026-12-13",
-    "hash": "ce9033cd36318d56"
+    "modified": "2027-01-02",
+    "hash": "4fc4c098e21c63bf"
   },
   "/ru/bol-v-spine": {
     "published": "2026-11-08",
-    "modified": "2026-12-13",
-    "hash": "449e41af7a186fe2"
+    "modified": "2027-01-02",
+    "hash": "9c6be394f88be96a"
   },
   "/en/chronic-back-pain": {
     "published": "2026-11-08",
-    "modified": "2026-12-13",
-    "hash": "1f8af95805cd7b8c"
+    "modified": "2027-01-02",
+    "hash": "a6de873d6304d256"
   },
   "/chronicka-unava": {
     "published": "2026-11-08",
-    "modified": "2026-12-30",
-    "hash": "b3a1fd1617c722e7"
+    "modified": "2027-01-02",
+    "hash": "cbf57e7f6dfe714c"
   },
   "/ru/hronicheskaya-ustalost": {
     "published": "2026-11-08",
-    "modified": "2026-12-30",
-    "hash": "b5bdc151d9386e69"
+    "modified": "2027-01-02",
+    "hash": "1753b0ac4e2b031e"
   },
   "/en/chronic-fatigue": {
     "published": "2026-11-08",
-    "modified": "2026-12-13",
-    "hash": "d093238560572f19"
+    "modified": "2027-01-02",
+    "hash": "172e59f467feb466"
   },
   "/druhy-nazor-lekara": {
     "published": "2026-11-08",
-    "modified": "2026-12-13",
-    "hash": "72bf88abb9070e7d"
+    "modified": "2027-01-02",
+    "hash": "0502a7b2a91ca0de"
   },
   "/ru/vtoroe-mnenie-vracha": {
     "published": "2026-11-08",
-    "modified": "2026-12-13",
-    "hash": "ba3f509ec7793dcc"
+    "modified": "2027-01-02",
+    "hash": "5f5bc09058ff717b"
   },
   "/en/second-medical-opinion": {
     "published": "2026-11-08",
-    "modified": "2026-12-13",
-    "hash": "98907999a5a523a6"
+    "modified": "2027-01-02",
+    "hash": "b8dc2cc7158db1d7"
   },
   "/treti-nazor-lekara": {
     "published": "2026-12-09",
-    "modified": "2026-12-13",
-    "hash": "4b3c89393e1a04e1"
+    "modified": "2027-01-02",
+    "hash": "84e0d3c8d72a9631"
   },
   "/ru/trete-mnenie-vracha": {
     "published": "2026-12-09",
-    "modified": "2026-12-13",
-    "hash": "1d3da07ab8274371"
+    "modified": "2027-01-02",
+    "hash": "4ddc94ceb17f368f"
   },
   "/en/third-medical-opinion": {
     "published": "2026-12-09",
-    "modified": "2026-12-13",
-    "hash": "dce4d7f229724077"
+    "modified": "2027-01-02",
+    "hash": "02bbdb6bfc115345"
   },
   "/diagnostika": {
     "published": "2026-11-08",
-    "modified": "2026-12-13",
-    "hash": "9309938951780567"
+    "modified": "2027-01-02",
+    "hash": "02743a50a8d7c99f"
   },
   "/ru/diagnostika": {
     "published": "2026-11-08",
-    "modified": "2026-12-13",
-    "hash": "df1de273ff9bf9cf"
+    "modified": "2027-01-02",
+    "hash": "96a127b4ee287044"
   },
   "/en/diagnostics": {
     "published": "2026-11-08",
-    "modified": "2026-12-13",
-    "hash": "1d44238fdd164888"
+    "modified": "2027-01-02",
+    "hash": "f8074fef2d1c42b5"
   },
   "/chiropraktik-piestany": {
     "published": "2026-11-21",
-    "modified": "2026-12-30",
-    "hash": "ece79860ce0097a2"
+    "modified": "2027-01-02",
+    "hash": "bc969885ad1f9a34"
   },
   "/akupunktura-piestany": {
     "published": "2026-11-21",
-    "modified": "2026-12-20",
-    "hash": "1b85fc32b5847deb"
+    "modified": "2027-01-02",
+    "hash": "0c0b0a04eb0196e0"
   },
   "/liecba-bolesti": {
     "published": "2026-11-21",
-    "modified": "2026-12-20",
-    "hash": "69c666593c1edd84"
+    "modified": "2027-01-02",
+    "hash": "c110ad4879883ec6"
+  },
+  "/o-lekarovi": {
+    "published": "2027-01-02",
+    "modified": "2027-01-02",
+    "hash": "7438589af350b1f6"
+  },
+  "/ru/o-vrache": {
+    "published": "2027-01-02",
+    "modified": "2027-01-02",
+    "hash": "9c3f4cc21629d909"
+  },
+  "/en/about-doctor": {
+    "published": "2027-01-02",
+    "modified": "2027-01-02",
+    "hash": "badd6fb2f599b3d5"
   },
   "/": {
     "published": "2026-03-06",
-    "modified": "2026-12-30",
-    "hash": "ae6264254a7fd490"
+    "modified": "2027-01-02",
+    "hash": "b46480f452b13cdc"
   },
   "/ru": {
     "published": "2026-03-06",
-    "modified": "2026-12-30",
-    "hash": "6b56d60dce18dcf4"
+    "modified": "2027-01-02",
+    "hash": "e6f64289a58d053b"
   },
   "/en": {
     "published": "2026-03-06",
-    "modified": "2026-12-30",
-    "hash": "0071e162ffb4991f"
+    "modified": "2027-01-02",
+    "hash": "42b314d06a2adee3"
   },
   "/publications": {
     "published": "2026-03-06",
-    "modified": "2026-12-30",
-    "hash": "606cbca489564f4d"
+    "modified": "2027-01-02",
+    "hash": "eee43da67071b8e7"
   },
   "/kniha": {
     "published": "2026-10-21",

@@ -51,12 +51,26 @@ export function TopicPage({ id, lang }: { id: TopicId; lang: Lang }) {
     if (formUrl) window.open(formUrl, '_blank', 'noopener,noreferrer');
   };
 
+  // The page about the doctor describes a person, not a medical topic.
+  const isAbout = id === 'about';
+
   const jsonLd = {
     '@context': 'https://schema.org',
     '@graph': [
       personNode(),
       businessNode(),
-      {
+      isAbout ? {
+        '@type': 'ProfilePage',
+        '@id': `${url}#webpage`,
+        url,
+        name: c.title,
+        description: c.description,
+        inLanguage: lang,
+        dateCreated: dates.published,
+        dateModified: dates.modified,
+        isPartOf: ref(WEBSITE_ID),
+        mainEntity: ref(PERSON_ID),
+      } : {
         '@type': 'MedicalWebPage',
         '@id': `${url}#webpage`,
         url,
@@ -71,7 +85,7 @@ export function TopicPage({ id, lang }: { id: TopicId; lang: Lang }) {
         mainEntity: ref(`${url}#article`),
         ...(c.condition ? { about: { '@type': 'MedicalCondition', name: c.condition } } : {}),
       },
-      {
+      ...(isAbout ? [] : [{
         '@type': 'Article',
         '@id': `${url}#article`,
         headline: c.h1,
@@ -84,7 +98,7 @@ export function TopicPage({ id, lang }: { id: TopicId; lang: Lang }) {
         publisher: ref(BUSINESS_ID),
         mainEntityOfPage: ref(`${url}#webpage`),
         citation: TOPIC_SOURCES[id].map((src) => ({ '@type': 'CreativeWork', name: src.title, url: src.url })),
-      },
+      }]),
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
@@ -188,18 +202,18 @@ export function TopicPage({ id, lang }: { id: TopicId; lang: Lang }) {
                   ))}
                 </ul>
               )}
-              {i === 1 && (painTopic ? <PainTeaser inline /> : cta)}
+              {i === (isAbout ? 2 : 1) && (painTopic ? <PainTeaser inline /> : cta)}
             </section>
           ))}
 
-          <aside className="mb-12 rounded-2xl border border-amber-300 bg-amber-50 p-6">
+          {c.redFlags.length > 0 && <aside className="mb-12 rounded-2xl border border-amber-300 bg-amber-50 p-6">
             <h2 className="flex items-center gap-2 text-[20px] font-serif font-bold text-amber-900 mb-3">
               <AlertTriangle className="w-5 h-5" /> {c.redFlagsTitle}
             </h2>
             <ul className="list-disc pl-5 space-y-1.5 text-[15px] text-amber-900 font-sans">
               {c.redFlags.map((r) => <li key={r}>{r}</li>)}
             </ul>
-          </aside>
+          </aside>}
 
           <section className="mb-12">
             <h2 className="text-[24px] sm:text-[28px] font-serif font-bold text-[#1A365D] mb-4">{ui.faq}</h2>
@@ -216,7 +230,7 @@ export function TopicPage({ id, lang }: { id: TopicId; lang: Lang }) {
             </div>
           </section>
 
-          {id !== 'diagnostics' && cta}
+          {id !== 'diagnostics' && !isAbout && cta}
 
           <section className="mb-12 flex gap-4 rounded-2xl bg-[#F7F9FC] border border-[#E2E8F0] p-6">
             <img
@@ -236,6 +250,11 @@ export function TopicPage({ id, lang }: { id: TopicId; lang: Lang }) {
               <Link to="/publications" className="inline-flex items-center gap-1 mt-2 text-[14px] font-medium text-[#3F7354] hover:text-[#1A365D] font-sans underline underline-offset-2">
                 {ui.books} <ArrowRight className="w-3.5 h-3.5" />
               </Link>
+              {!isAbout && (
+                <Link to={topicPath('about', lang)} className="inline-flex items-center gap-1 mt-2 ml-4 text-[14px] font-medium text-[#3F7354] hover:text-[#1A365D] font-sans underline underline-offset-2">
+                  {ui.about} <ArrowRight className="w-3.5 h-3.5" />
+                </Link>
+              )}
             </div>
           </section>
 
@@ -255,7 +274,7 @@ export function TopicPage({ id, lang }: { id: TopicId; lang: Lang }) {
             </ul>
           </nav>
 
-          <section className="mb-8">
+          {TOPIC_SOURCES[id].length > 0 && <section className="mb-8">
             <h2 className="text-[18px] font-serif font-bold text-[#1A365D] mb-2">{ui.sources}</h2>
             <ul className="list-disc pl-5 space-y-1 text-[14px] text-[#4A5568] font-sans">
               {TOPIC_SOURCES[id].map((src) => (
@@ -267,7 +286,7 @@ export function TopicPage({ id, lang }: { id: TopicId; lang: Lang }) {
             <p className="mt-3 text-[13px] text-[#5A6577] font-sans">
               {ui.reviewed}: {fmtDate(reviewed, lang)} · {ui.nextReview}
             </p>
-          </section>
+          </section>}
 
           <p className="text-[13px] text-[#5A6577] font-sans leading-relaxed">{t('footer.disclaimerText')}</p>
         </article>
