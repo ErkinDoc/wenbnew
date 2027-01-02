@@ -1,6 +1,15 @@
-// Texts of the questionnaire blocks on pain pages and on the third-opinion page (SK / RU).
+import { PAIN_FORM_URL } from './pain';
+import { FATIGUE_FORM_URL } from './fatigue';
+
+// Texts of the questionnaire blocks on pain pages and on the homepage and the second / third opinion pages (SK / RU).
 // Price rule: one amount, 50 €, covers the consultation, the written plan
 // and the treatment at the first visit; every further visit costs 50 €.
+/** Further-visit price without the in-person treatment note (homepage, second opinion). */
+export const PRICE_NEXT_VISIT = {
+  sk: 'Ďalšia návšteva stojí 50 €.',
+  ru: 'Повторный визит стоит 50 €.',
+} as const;
+
 const PRICE_VISITS = {
   sk: 'Ošetrenie pri prvej návšteve je zahrnuté v cene 50 €. Ďalšia návšteva stojí 50 €.',
   ru: 'Лечение на первом визите входит в эти 50 €. Повторный визит стоит 50 €.',
@@ -47,3 +56,26 @@ export const COMPLAINT_CHOICE = {
     priceVisits: PRICE_VISITS.ru,
   },
 } as const;
+
+/** English pain page: no English pain questionnaire yet, so the first step is a message or a call. */
+export const PAIN_CONTACT_EN = {
+  title: 'First step: write or call',
+  text: 'Tell me in two sentences where it hurts and how long it has lasted. I will reply personally and tell you which records to prepare.',
+  price: 'If you decide to continue, the consultation and written plan cost €50 together. It is one payment, not two.',
+  priceVisits: 'Each further visit costs €50.',
+} as const;
+
+const SIX_D_FORM_URL = {
+  sk: 'https://form.jotform.com/263442095744057',
+  ru: 'https://form.jotform.com/263441604215045',
+} as const;
+
+/** The three questionnaires a visitor can choose from, by main complaint. */
+export const complaintOptions = (lang: 'sk' | 'ru') => {
+  const c = COMPLAINT_CHOICE[lang];
+  return [
+    { ...c.pain, href: PAIN_FORM_URL[lang] },
+    { ...c.fatigue, href: FATIGUE_FORM_URL[lang] },
+    { ...c.sixD, href: SIX_D_FORM_URL[lang] },
+  ];
+};

@@ -5,6 +5,7 @@ import { isLang } from '@/i18n';
 import { topicPath } from '@/content/slugs';
 import { FATIGUE_HERO } from '@/content/fatigue';
 import { PAIN_FORM_URL } from '@/content/pain';
+import { complaintOptions } from '@/content/complaints';
 import { WhatsAppNotice } from '@/components/WhatsAppNotice';
 import { useTranslation } from 'react-i18next';
 
@@ -19,7 +20,7 @@ export function HeroSection({ onAssessmentClick }: HeroSectionProps) {
   const fatigue = code === 'sk' || code === 'ru' ? FATIGUE_HERO[code] : null;
   
   // Slovak first screen leads with back/joint pain and the pain questionnaire.
-  // Russian and English keep the 6D questionnaire as the main action.
+  // Russian offers the choice by main complaint; English keeps its only (6D) questionnaire.
   const painFirst = code === 'sk';
   const steps = painFirst ? (t('hero.steps', { returnObjects: true }) as { t: string; d: string }[]) : [];
 
@@ -138,7 +139,17 @@ export function HeroSection({ onAssessmentClick }: HeroSectionProps) {
                 ))}
               </div>
               
-              {!painFirst && (
+              {code === 'ru' && (
+              <div className="grid gap-3 sm:grid-cols-3 max-w-[640px]">
+                {complaintOptions('ru').map((o) => (
+                  <a key={o.label} href={o.href} target="_blank" rel="noopener noreferrer" className="flex flex-col justify-between gap-1 rounded-xl bg-[#4A7F5E] hover:bg-[#3F7354] text-white px-5 py-4 shadow-lg transition-colors">
+                    <span className="font-bold text-[15px] leading-snug">{o.label}</span>
+                    <span className="text-[13px] text-white/85">{o.hint}</span>
+                  </a>
+                ))}
+              </div>
+              )}
+              {code === 'en' && (
               <div className="flex flex-col sm:flex-row gap-4">
                 <motion.button
                   onClick={onAssessmentClick}

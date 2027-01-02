@@ -1,19 +1,11 @@
 import { ArrowRight } from 'lucide-react';
-import { useTranslation } from 'react-i18next';
-import { COMPLAINT_CHOICE } from '@/content/complaints';
-import { PAIN_FORM_URL } from '@/content/pain';
-import { FATIGUE_FORM_URL } from '@/content/fatigue';
+import { COMPLAINT_CHOICE, PRICE_NEXT_VISIT, complaintOptions } from '@/content/complaints';
 import { WhatsAppNotice } from '@/components/WhatsAppNotice';
 
-/** Third opinion: the main complaint decides which free questionnaire opens (SK / RU). */
-export function ComplaintChoice({ lang, id }: { lang: 'sk' | 'ru'; id?: string }) {
-  const { t } = useTranslation();
+/** The main complaint decides which free questionnaire opens (SK / RU). */
+export function ComplaintChoice({ lang, id, treatmentNote = false }: { lang: 'sk' | 'ru'; id?: string; treatmentNote?: boolean }) {
   const c = COMPLAINT_CHOICE[lang];
-  const options = [
-    { ...c.pain, href: PAIN_FORM_URL[lang] },
-    { ...c.fatigue, href: FATIGUE_FORM_URL[lang] },
-    { ...c.sixD, href: t('contact.form.url') },
-  ];
+  const options = complaintOptions(lang);
   return (
     <div id={id} className="my-12 scroll-mt-40 rounded-2xl bg-[#1A365D] text-white p-6 sm:p-8">
       <h2 className="text-[22px] sm:text-[26px] font-serif font-bold mb-2 !text-white">{c.title}</h2>
@@ -35,7 +27,7 @@ export function ComplaintChoice({ lang, id }: { lang: 'sk' | 'ru'; id?: string }
         ))}
       </div>
       <p className="mt-5 text-[15px] text-white font-sans leading-relaxed">{c.price}</p>
-      <p className="mt-2 text-[15px] text-white font-sans leading-relaxed">{c.priceVisits}</p>
+      <p className="mt-2 text-[15px] text-white font-sans leading-relaxed">{treatmentNote ? c.priceVisits : PRICE_NEXT_VISIT[lang]}</p>
       <WhatsAppNotice className="mt-5 text-white" />
     </div>
   );

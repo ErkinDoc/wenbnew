@@ -34,12 +34,12 @@
         "d": "e-mailom, tiež bezplatne"
       },
       {
-        "t": "Podrobný záver za 50 €",
-        "d": "po vyšetreniach, len ak oň máte záujem"
+        "t": "Konzultácia a plán za 50 €",
+        "d": "osobne alebo online, len ak máte záujem"
       }
     ],
     "alt6dText": "Trápi vás skôr únava alebo viac diagnóz naraz?",
-    "alt6dLink": "Vyplňte 6D dotazník"
+    "alt6dLink": "Vyberte si dotazník"
   },
   "method6d": {
     "title": "6D navigačný systém",
@@ -166,30 +166,32 @@
     "learnMore": "Zistiť viac",
     "items": [
       {
-        "title": "Bezplatný 6D dotazník",
-        "description": "Prvý krok. Vyplníte online dotazník, ja ho osobne preštudujem a dostanete predbežný záver.",
+        "title": "Bezplatný dotazník",
+        "description": "Prvý krok. Vyberiete dotazník podľa hlavnej ťažkosti: bolesť, únava, alebo nedostatok síl a viac diagnóz. Osobne ho prečítam a do 48 hodín dostanete predbežný záver.",
         "features": [
           "Bez poplatku a záväzkov",
-          "Odporúčania na doplňujúce vyšetrenia",
+          "Predbežný záver je tiež zadarmo",
           "Nie je to diagnóza ani urgentná pomoc"
         ],
-        "cta": "Získať celostné zhodnotenie môjho stavu"
+        "cta": "Vybrať bezplatný dotazník"
       },
       {
-        "title": "Konečný záver — 50 €",
-        "description": "Pošlete mi výsledky odporúčaných vyšetrení. Preštudujem ich spolu s dotazníkom a dostanete písomný konečný záver.",
+        "title": "Konzultácia a písomný plán — 50 €",
+        "description": "Osobne v Banke pri Piešťanoch alebo online. Prejdeme vaše ťažkosti, správy a výsledky a dostanete písomný plán.",
         "features": [
-          "Osobná mapa zdravia",
-          "Konkrétny akčný plán"
-        ]
+          "Jedna platba, nie dve",
+          "Ďalšie vyšetrenia len vtedy, ak sú potrebné"
+        ],
+        "cta": "Začať bezplatným dotazníkom"
       },
       {
-        "title": "Sprevádzanie",
-        "description": "Pravidelné sedenia počas procesu obnovy.",
+        "title": "Ďalšia návšteva — 50 €",
+        "description": "Pozrieme sa, čo sa zmenilo, a podľa toho upravíme plán.",
         "features": [
-          "Sledovanie pokroku",
-          "Úprava plánu podľa výsledkov"
-        ]
+          "Kontrola zmien",
+          "Úprava plánu"
+        ],
+        "cta": "Začať bezplatným dotazníkom"
       }
     ]
   },
@@ -219,7 +221,7 @@
       },
       {
         "number": "0 €",
-        "label": "úvodný 6D dotazník"
+        "label": "prvý dotazník"
       }
     ]
   },
@@ -228,7 +230,7 @@
     "items": [
       {
         "question": "Prečo sa cítim vyčerpaný, aj keď spím?",
-        "answer": "Príčin môže byť viac — od nedostatku železa či poruchy štítnej žľazy cez kvalitu spánku až po dlhodobý stres. 6D dotazník pomáha zmapovať, kde hľadať."
+        "answer": "Príčin môže byť viac — od nedostatku železa či poruchy štítnej žľazy cez kvalitu spánku až po dlhodobý stres. Dotazník o únave pomáha zmapovať, kde hľadať."
       },
       {
         "question": "Mám viacero diagnóz od rôznych lekárov. Prečo sa necítim lepšie?",
@@ -236,19 +238,19 @@
       },
       {
         "question": "Je prvý krok platený?",
-        "answer": "Nie. 6D dotazník je bezplatný. Na jeho základe dostanete predbežný záver a odporúčania, aké vyšetrenia doplniť."
+        "answer": "Nie. Dotazník aj predbežný záver sú zadarmo."
       },
       {
         "question": "Ako sa objednám a ako zaplatím?",
-        "answer": "Vyplníte bezplatný dotazník. Do 48 hodín vám pošlem predbežný záver a odporúčania na doplňujúce vyšetrenia. Keď budete mať výsledky, pošlete mi ich. 50 € za konečný záver uhradíte vopred kartou cez Stripe alebo prevodom na účet — odkaz na platbu alebo údaje vám pošlem."
+        "answer": "Vyplníte bezplatný dotazník a do 48 hodín dostanete predbežný záver. Ak budete chcieť pokračovať, dohodneme si konzultáciu. Konzultácia a písomný plán stoja spolu 50 €. Osobne platíte na mieste, online vopred kartou cez Stripe alebo prevodom."
       },
       {
         "question": "Ako rýchlo odpoviete na dotazník?",
         "answer": "Do 48 hodín. Každý dotazník čítam osobne."
       },
       {
-        "question": "Ako dostanem konečný záver?",
-        "answer": "Písomne. Pošlete mi výsledky odporúčaných vyšetrení, preštudujem ich spolu s dotazníkom a pošlem vám konečný záver."
+        "question": "Ako dostanem plán?",
+        "answer": "Písomne, po konzultácii. Ďalšie vyšetrenia odporučím len vtedy, ak sú potrebné. Nie sú podmienkou konzultácie."
       },
       {
         "question": "Čo je 6D navigačný systém?",
@@ -302,19 +304,6 @@
     "programs": "Špecializované programy",
     "book": "Knihy",
     "publications": "Publikácie"
-  },
-  "finalCta": {
-    "title": "Pripravení nájsť príčinu?",
-    "subtitle": "Začnite bezplatným 6D dotazníkom",
-    "benefits": [
-      "1. Bezplatný 6D dotazník online",
-      "2. Do 48 hodín vám osobne pošlem predbežný záver a odporúčania na doplňujúce vyšetrenia",
-      "3. Absolvujete vyšetrenia a pošlete mi výsledky",
-      "4. Písomný konečný záver — 50 €, vopred kartou cez Stripe alebo prevodom"
-    ],
-    "ctaAssessment": "Získať celostné zhodnotenie môjho stavu",
-    "ctaApply": "Opýtať sa pred objednaním",
-    "guarantee": "Odpovedám osobne — bez call centra a sekretárky."
   },
   "whatsapp": {
     "defaultMessage": "Dobrý deň, pán doktor, mám záujem o konzultáciu.",

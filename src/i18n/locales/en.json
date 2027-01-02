@@ -21,7 +21,7 @@
     "badge2": "30+ years",
     "badge3": "EN · SK · RU",
     "badge4": "6 countries",
-    "ctaNote": "The questionnaire and preliminary conclusion are free · I reply personally within 48 hours · final conclusion after tests: €50 · in English, Russian and Slovak",
+    "ctaNote": "The questionnaire and preliminary conclusion are free · I reply personally within 48 hours · consultation and written plan: €50 together · in English, Russian and Slovak",
     "yearsLabel": "years of practice"
   },
   "method6d": {
@@ -147,19 +147,19 @@
         "cta": "Get a holistic assessment of my health"
       },
       {
-        "title": "Final conclusion — €50",
-        "description": "You send me the results of the recommended tests. I review them together with your questionnaire and give you a written final conclusion.",
+        "title": "Consultation and written plan — €50",
+        "description": "Online, or in person near Piešťany. We go through your complaints, reports and results, and you receive a written plan.",
         "features": [
-          "Personal health map",
-          "Concrete action plan"
+          "One payment, not two",
+          "Further tests only if they are needed"
         ]
       },
       {
-        "title": "Follow-up support",
-        "description": "Regular sessions throughout your recovery.",
+        "title": "Further visit — €50",
+        "description": "We look at what has changed and adjust the plan.",
         "features": [
-          "Progress monitoring",
-          "Plan adjusted to results"
+          "Review of changes",
+          "Plan adjusted"
         ]
       }
     ],
@@ -219,19 +219,19 @@
       },
       {
         "question": "Is the first step paid?",
-        "answer": "No. The 6D questionnaire is free. Based on it you receive a preliminary conclusion and recommendations on which tests to do."
+        "answer": "No. The questionnaire and the preliminary conclusion are free."
       },
       {
         "question": "How do I book and pay?",
-        "answer": "Fill in the free questionnaire. Within 48 hours I send you a preliminary conclusion and recommendations for further tests. When the results are ready, you send them to me. The €50 for the final conclusion is paid in advance by card via Stripe or by bank transfer — I send you the payment link or bank details."
+        "answer": "Fill in the free questionnaire and you receive a preliminary conclusion within 48 hours. If you want to continue, we arrange a consultation. The consultation and written plan cost €50 together. Online you pay in advance by card via Stripe or by bank transfer, in person on site."
       },
       {
         "question": "How quickly do you reply to the questionnaire?",
         "answer": "Within 48 hours. I read every questionnaire personally."
       },
       {
-        "question": "How do I receive the final conclusion?",
-        "answer": "In writing. You send me the results of the recommended tests, I review them together with your questionnaire and send you the final conclusion."
+        "question": "How do I receive the plan?",
+        "answer": "In writing, after the consultation. I recommend further tests only if they are needed. They are not a condition for the consultation."
       },
       {
         "question": "What is 6D Navigation?",
@@ -239,7 +239,7 @@
       },
       {
         "question": "How much does it cost?",
-        "answer": "The questionnaire and preliminary conclusion are free. The final conclusion, based on your test results, costs €50."
+        "answer": "The questionnaire and preliminary conclusion are free. The consultation and written plan cost €50 together. It is one payment, not two. Each further visit costs €50."
       },
       {
         "question": "Do you offer in-person consultations?",
@@ -290,9 +290,9 @@
     "subtitle": "Start with the free 6D questionnaire",
     "benefits": [
       "1. Free online 6D questionnaire",
-      "2. Within 48 hours I personally send a preliminary conclusion and recommendations for further tests",
-      "3. You do the tests and send me the results",
-      "4. Written final conclusion — €50, paid in advance by card via Stripe or bank transfer"
+      "2. Within 48 hours I personally send a free preliminary conclusion",
+      "3. If you want to continue: consultation and written plan, €50 together",
+      "4. Further tests only if they are needed"
     ],
     "ctaAssessment": "Get a holistic assessment of my health",
     "ctaApply": "Ask a question first",

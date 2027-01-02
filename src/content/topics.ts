@@ -97,7 +97,7 @@ export const TOPIC_UI: Record<
     updated: 'Aktualizované',
     ctaTitle: 'Prvý krok: bezplatný 6D dotazník',
     ctaText:
-      'Vyplníte ho online. Do 48 hodín ho osobne preštudujem a pošlem vám bezplatný predbežný záver s odporúčaniami, aké vyšetrenia doplniť. Konečný záver po doplnení výsledkov stojí 50 € (vopred kartou cez Stripe alebo prevodom).',
+      'Vyplníte ho online. Do 48 hodín ho osobne preštudujem a pošlem vám bezplatný predbežný záver. Ak budete chcieť pokračovať, konzultácia a písomný plán stoja spolu 50 €.',
     ctaForm: 'Získať celostné zhodnotenie môjho stavu',
     ctaWa: 'Opýtať sa pred objednaním',
     faq: 'Časté otázky',
@@ -119,7 +119,7 @@ export const TOPIC_UI: Record<
     updated: 'Обновлено',
     ctaTitle: 'Первый шаг: бесплатная 6D-анкета',
     ctaText:
-      'Заполняется онлайн. В течение 48 часов я лично изучу её и пришлю бесплатное предварительное заключение с рекомендациями по дообследованию. Окончательное заключение по результатам обследований стоит 50 € (заранее картой через Stripe или переводом).',
+      'Заполняется онлайн. В течение 48 часов я лично изучу её и пришлю бесплатное предварительное заключение. Если захотите продолжить, консультация и письменный план стоят вместе 50 €.',
     ctaForm: 'Получить целостную оценку моего состояния',
     ctaWa: 'Задать вопрос до записи',
     faq: 'Частые вопросы',
@@ -141,7 +141,7 @@ export const TOPIC_UI: Record<
     updated: 'Updated',
     ctaTitle: 'First step: the free 6D questionnaire',
     ctaText:
-      'You fill it in online. Within 48 hours I review it personally and send you a free preliminary conclusion with recommendations for further tests. The final conclusion, based on your results, costs €50 (paid in advance by card via Stripe or by bank transfer).',
+      'You fill it in online. Within 48 hours I review it personally and send you a free preliminary conclusion. If you want to continue, the consultation and written plan cost €50 together.',
     ctaForm: 'Get a holistic assessment of my health',
     ctaWa: 'Ask a question first',
     faq: 'Frequently asked questions',
@@ -813,10 +813,10 @@ export const TOPICS: Record<TopicId, Partial<Record<TopicLang, TopicContent>>> =
         {
           h: 'Ako to prebieha',
           list: [
-            'Vyplníte bezplatný 6D dotazník a pripravíte dostupné správy a výsledky',
-            'Do 48 hodín dostanete bezplatný predbežný záver a odporúčania, aké vyšetrenia doplniť',
-            'Pošlete mi výsledky vyšetrení a dostanete písomný konečný záver (50 €)',
-            'Osobná mapa zdravia a konkrétny plán: čo vyplýva z doterajších nálezov, čo chýba a aké sú možnosti',
+            'Vyplníte bezplatný dotazník podľa hlavnej ťažkosti (bolesť, únava, alebo nedostatok síl a viac diagnóz) a pripravíte dostupné správy a výsledky',
+            'Do 48 hodín dostanete bezplatný predbežný záver',
+            'Ak budete chcieť pokračovať, nasleduje konzultácia a písomný plán, spolu za 50 €',
+            'V pláne nájdete, čo vyplýva z doterajších nálezov, čo chýba a aké sú možnosti. Ďalšie vyšetrenia odporučím len vtedy, ak sú potrebné',
           ],
         },
         {
@@ -844,8 +844,8 @@ export const TOPICS: Record<TopicId, Partial<Record<TopicLang, TopicContent>>> =
           a: 'Nie. Ide o súkromnú konzultáciu, ktorú zdravotná poisťovňa nehradí.',
         },
         {
-          q: 'Ako zaplatím?',
-          a: '50 € vopred — platobnou kartou cez Stripe alebo prevodom na účet. Odkaz na platbu alebo údaje pošlem po potvrdení termínu.',
+          q: 'Koľko to stojí a ako zaplatím?',
+          a: 'Dotazník a predbežný záver sú zadarmo. Konzultácia a písomný plán stoja spolu 50 €. Je to jedna platba, nie dve. Ďalšia návšteva stojí 50 €. Osobne platíte na mieste, online vopred kartou cez Stripe alebo prevodom.',
         },
         {
           q: 'Môžem poslať správy v inom jazyku?',
@@ -893,10 +893,10 @@ export const TOPICS: Record<TopicId, Partial<Record<TopicLang, TopicContent>>> =
         {
           h: 'Как это проходит',
           list: [
-            'Вы заполняете бесплатную 6D-анкету и готовите имеющиеся выписки и анализы',
-            'В течение 48 часов вы получаете бесплатное предварительное заключение и рекомендации по дообследованию',
-            'Вы присылаете результаты обследований и получаете письменное окончательное заключение (50 €)',
-            'Персональная карта здоровья и конкретный план: что следует из имеющихся данных, чего не хватает и какие есть варианты',
+            'Вы заполняете бесплатную анкету по главной жалобе (боль, усталость или нет сил и много диагнозов) и готовите имеющиеся выписки и анализы',
+            'В течение 48 часов вы получаете бесплатное предварительное заключение',
+            'Если захотите продолжить, следуют консультация и письменный план, вместе за 50 €',
+            'В плане вы найдёте, что следует из имеющихся данных, чего не хватает и какие есть варианты. Дополнительные обследования рекомендую только если они нужны',
           ],
         },
         {
@@ -924,8 +924,8 @@ export const TOPICS: Record<TopicId, Partial<Record<TopicLang, TopicContent>>> =
           a: 'Нет. Это частная консультация, страховка её не покрывает.',
         },
         {
-          q: 'Как оплатить?',
-          a: '50 € заранее — банковской картой через Stripe или переводом на счёт. Ссылку на оплату или реквизиты пришлю после подтверждения времени.',
+          q: 'Сколько это стоит и как оплатить?',
+          a: 'Анкета и предварительное заключение бесплатны. Консультация и письменный план стоят вместе 50 €. Это один платёж, а не два. Повторный визит стоит 50 €. Онлайн оплата заранее картой через Stripe или переводом, очно — на месте.',
         },
         {
           q: 'Документы на словацком, чешском или английском — это проблема?',
@@ -965,9 +965,9 @@ export const TOPICS: Record<TopicId, Partial<Record<TopicLang, TopicContent>>> =
           h: 'How it works',
           list: [
             'You fill in the free 6D questionnaire and prepare your reports and results',
-            'Within 48 hours you receive a free preliminary conclusion and recommendations for further tests',
-            'You send me the test results and receive a written final conclusion (€50)',
-            'A personal health map and a concrete plan: what follows from existing findings, what is missing, and what the options are',
+            'Within 48 hours you receive a free preliminary conclusion',
+            'If you want to continue, a consultation and a written plan follow, €50 together',
+            'The plan shows what follows from existing findings, what is missing and what the options are. I recommend further tests only if they are needed',
           ],
         },
         {
@@ -1191,10 +1191,10 @@ export const TOPICS: Record<TopicId, Partial<Record<TopicLang, TopicContent>>> =
       short: 'Third medical opinion',
       title: 'Third Medical Opinion: Treatment Not Working? | Dr. Dzhamanbaev',
       description:
-        'Seen two or more doctors and still not better? Third opinion: record review, a free preliminary conclusion, and a written final conclusion for €50.',
+        'Seen two or more doctors and still not better? Third opinion: record review, a free preliminary conclusion, then a consultation and written plan for €50.',
       h1: 'Third medical opinion: when treatment is not working',
       lead:
-        'A third medical opinion is an independent review of your case when you have already seen at least two doctors and there is no improvement, or their recommendations conflict. I review all your records, send a free preliminary conclusion with recommendations for further tests, and once you have the results you get a written final conclusion — a case map. In English, Russian or Slovak, €50.',
+        'A third medical opinion is an independent review of your case when you have already seen at least two doctors and there is no improvement, or their recommendations conflict. I review all your records and send a free preliminary conclusion. If you want to continue, a consultation and a written plan, the case map, follow for €50 together. I recommend further tests only if they are needed. In English, Russian or Slovak.',
       sections: [
         {
           h: 'When a third opinion makes sense',
@@ -1217,8 +1217,8 @@ export const TOPICS: Record<TopicId, Partial<Record<TopicLang, TopicContent>>> =
           h: 'What you get',
           list: [
             'A review of all your reports, test results and imaging reports, with a timeline of symptoms and treatment',
-            'A free preliminary conclusion and recommendations on which tests to add',
-            'Once your results are in, within 72 hours, the final conclusion as a written case map: what is established, what conflicts, what has not yet been checked',
+            'A free preliminary conclusion within 48 hours of the questionnaire',
+            'A consultation and a written plan, the case map: what is established, what conflicts, what has not yet been checked',
             'Questions to take to your treating doctor and possible next steps',
           ],
         },
@@ -1241,9 +1241,9 @@ export const TOPICS: Record<TopicId, Partial<Record<TopicLang, TopicContent>>> =
           h: 'How it works',
           list: [
             'You fill in the free 6D questionnaire and prepare your reports, results and medication list (photos or PDF)',
-            'Within 48 hours, a free preliminary conclusion and recommendations for further tests',
-            'You send me the results; the €50 is paid in advance by card via Stripe or by bank transfer',
-            'Within 72 hours, a written final conclusion: the case map',
+            'Within 48 hours you receive a free preliminary conclusion',
+            'If you want to continue, a consultation and a written plan follow, €50 together',
+            'I recommend further tests only if they are needed. They are not a condition for the consultation',
           ],
         },
       ],
@@ -1259,7 +1259,7 @@ export const TOPICS: Record<TopicId, Partial<Record<TopicLang, TopicContent>>> =
         },
         {
           q: 'How much does a third medical opinion cost?',
-          a: 'The preliminary conclusion is free. €50 is for the written final conclusion (case map) after further tests. It is not covered by health insurance and no referral is needed.',
+          a: 'The questionnaire and preliminary conclusion are free. The consultation and written plan cost €50 together. It is one payment, not two. Each further visit costs €50. It is not covered by health insurance and no referral is needed.',
         },
         {
           q: 'How do I pay?',
@@ -1284,7 +1284,7 @@ export const TOPICS: Record<TopicId, Partial<Record<TopicLang, TopicContent>>> =
       short: '6D klinické zhodnotenie',
       title: '6D klinické zhodnotenie zdravia | Dr. Džamanbajev',
       description:
-        'Ako prebieha 6D klinické zhodnotenie: bezplatný dotazník a predbežný záver, po vyšetreniach konečný záver za 50 €, mapa zdravia a plán. Online v EÚ.',
+        'Ako prebieha 6D klinické zhodnotenie: bezplatný dotazník a predbežný záver, potom konzultácia a písomný plán za 50 €. Online v EÚ.',
       h1: '6D klinické zhodnotenie zdravia',
       lead:
         '6D je môj spôsob klinického uvažovania: systematicky prejdem šesť oblastí, v ktorých sa chronické ťažkosti najčastejšie udržiavajú, a spojím ich do jedného plánu. Nenahrádza štandardnú diagnostiku — nadväzuje na ňu.',
@@ -1304,8 +1304,8 @@ export const TOPICS: Record<TopicId, Partial<Record<TopicLang, TopicContent>>> =
           h: 'Ako to prebieha',
           list: [
             'Bezplatný 6D dotazník online — osobne ho preštudujem',
-            'Bezplatný predbežný záver a odporúčania na doplňujúce vyšetrenia',
-            'Pošlete výsledky a dostanete písomný konečný záver — 50 €',
+            'Bezplatný predbežný záver do 48 hodín',
+            'Ak budete chcieť pokračovať, konzultácia a písomný plán, spolu za 50 €',
             'Osobná mapa zdravia a konkrétny akčný plán',
             'Podľa potreby sprevádzanie — rozsah a cenu dohodneme vopred',
           ],
@@ -1333,7 +1333,7 @@ export const TOPICS: Record<TopicId, Partial<Record<TopicLang, TopicContent>>> =
       faq: [
         {
           q: 'Koľko to stojí?',
-          a: 'Dotazník aj predbežný záver sú bezplatné. Konečný záver po doplnení vyšetrení stojí 50 €. Cenu sprevádzania dohodneme vopred podľa rozsahu.',
+          a: 'Dotazník a predbežný záver sú zadarmo. Konzultácia a písomný plán stoja spolu 50 €. Je to jedna platba, nie dve. Ďalšia návšteva stojí 50 €.',
         },
         {
           q: 'Hradí to zdravotná poisťovňa?',
@@ -1350,7 +1350,7 @@ export const TOPICS: Record<TopicId, Partial<Record<TopicLang, TopicContent>>> =
       short: '6D-оценка',
       title: '6D-оценка: комплексный взгляд | Др. Джаманбаев',
       description:
-        'Как проходит 6D-оценка: бесплатная анкета и предварительное заключение, после обследований окончательное за 50 €, карта здоровья и план.',
+        'Как проходит 6D-оценка: бесплатная анкета и предварительное заключение, затем консультация и письменный план за 50 €.',
       h1: '6D-оценка — комплексная клиническая оценка здоровья',
       lead:
         '6D — это мой способ клинического мышления: я системно прохожу шесть областей, в которых хронические проблемы чаще всего поддерживаются, и свожу их в один план. Она не заменяет стандартную диагностику — она продолжает её.',
@@ -1370,8 +1370,8 @@ export const TOPICS: Record<TopicId, Partial<Record<TopicLang, TopicContent>>> =
           h: 'Как это проходит',
           list: [
             'Бесплатная 6D-анкета онлайн — я лично её изучаю',
-            'Бесплатное предварительное заключение и рекомендации по дообследованию',
-            'Вы присылаете результаты и получаете письменное окончательное заключение — 50 €',
+            'Бесплатное предварительное заключение в течение 48 часов',
+            'Если захотите продолжить, консультация и письменный план, вместе за 50 €',
             'Персональная карта здоровья и конкретный план действий',
             'При необходимости — сопровождение; объём и стоимость согласуем заранее',
           ],
@@ -1399,7 +1399,7 @@ export const TOPICS: Record<TopicId, Partial<Record<TopicLang, TopicContent>>> =
       faq: [
         {
           q: 'Сколько это стоит?',
-          a: 'Анкета и предварительное заключение бесплатны. Окончательное заключение по результатам обследований стоит 50 €. Стоимость сопровождения согласуем заранее в зависимости от объёма.',
+          a: 'Анкета и предварительное заключение бесплатны. Консультация и письменный план стоят вместе 50 €. Это один платёж, а не два. Повторный визит стоит 50 €.',
         },
         {
           q: 'Покрывает ли это страховка?',
@@ -1416,7 +1416,7 @@ export const TOPICS: Record<TopicId, Partial<Record<TopicLang, TopicContent>>> =
       short: '6D clinical assessment',
       title: '6D Clinical Assessment | Dr. Dzhamanbaev',
       description:
-        'How the 6D clinical assessment works: free questionnaire and preliminary conclusion, a final conclusion for €50 after tests, a health map and plan.',
+        'How the 6D clinical assessment works: free questionnaire and preliminary conclusion, then a consultation and written plan for €50.',
       h1: '6D clinical assessment — a comprehensive health review',
       lead:
         '6D is my way of clinical reasoning: I systematically go through six areas where chronic problems are most often maintained and bring them into one plan. It does not replace standard diagnostics — it builds on them.',
@@ -1436,8 +1436,8 @@ export const TOPICS: Record<TopicId, Partial<Record<TopicLang, TopicContent>>> =
           h: 'How it works',
           list: [
             'Free online 6D questionnaire — I review it personally',
-            'A free preliminary conclusion with recommendations for further tests',
-            'You send the results and receive a written final conclusion — €50',
+            'A free preliminary conclusion within 48 hours',
+            'If you want to continue, a consultation and written plan, €50 together',
             'A personal health map and a concrete action plan',
             'Follow-up support if needed — scope and price agreed in advance',
           ],
@@ -1465,7 +1465,7 @@ export const TOPICS: Record<TopicId, Partial<Record<TopicLang, TopicContent>>> =
       faq: [
         {
           q: 'How much does it cost?',
-          a: 'The questionnaire and preliminary conclusion are free. The final conclusion, based on your test results, costs €50. The price of follow-up support is agreed in advance depending on scope.',
+          a: 'The questionnaire and preliminary conclusion are free. The consultation and written plan cost €50 together. It is one payment, not two. Each further visit costs €50.',
         },
         {
           q: 'Is it covered by health insurance?',

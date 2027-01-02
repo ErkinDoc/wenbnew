@@ -15,6 +15,8 @@ import { SuccessStories } from '../sections/SuccessStories';
 import { TrustAuthority } from '../sections/TrustAuthority';
 import { FAQ } from '../sections/FAQ';
 import { FinalCTA } from '../sections/FinalCTA';
+import { ComplaintChoice } from '../components/ComplaintChoice';
+import { COMPLAINT_CHOICE } from '@/content/complaints';
 import { Footer } from '../sections/Footer';
 
 import { WhatsAppButton } from '../components/WhatsAppButton';
@@ -23,11 +25,7 @@ import { SeoHead } from '../components/SeoHead';
 import { withFormSource } from '@/lib/leadSource';
 import { isLang, homePath, type Lang } from '@/i18n';
 
-const TOAST: Record<Lang, { title: string; desc: string }> = {
-  ru: { title: 'Открываем 6D-анкету', desc: 'Анкета откроется в новой вкладке.' },
-  en: { title: 'Opening the 6D questionnaire', desc: 'It opens in a new tab.' },
-  sk: { title: 'Otvárame 6D dotazník', desc: 'Dotazník sa otvorí v novej karte.' },
-};
+const TOAST = { title: 'Opening the 6D questionnaire', desc: 'It opens in a new tab.' };
 
 export function Home({ lang }: { lang: Lang }) {
   const { i18n, t } = useTranslation();
@@ -50,19 +48,25 @@ export function Home({ lang }: { lang: Lang }) {
     }
   }, [location.search, location.hash, lang, navigate]);
 
+  const choiceLang = lang === 'en' ? null : lang;
+
+  // SK / RU: the first step is the choice of a questionnaire by the main complaint.
   const handleAssessmentClick = () => {
+    if (choiceLang) {
+      document.getElementById('vyber')?.scrollIntoView({ behavior: 'smooth' });
+      return;
+    }
     const formLink = t('contact.form.url');
     if (!formLink) return;
     window.open(withFormSource(formLink), '_blank', 'noopener,noreferrer');
-    const msg = TOAST[lang];
-    toast.success(msg.title, { description: msg.desc, duration: 3000 });
+    toast.success(TOAST.title, { description: TOAST.desc, duration: 3000 });
   };
 
   return (
     <div className="min-h-screen bg-white overflow-x-clip">
       <SeoHead lang={lang} />
       <LanguageSuggestion lang={lang} />
-      <Navigation onAssessmentClick={handleAssessmentClick} />
+      <Navigation onAssessmentClick={handleAssessmentClick} ctaLabel={choiceLang ? COMPLAINT_CHOICE[choiceLang].nav : undefined} />
 
       <main>
         <HeroSection onAssessmentClick={handleAssessmentClick} />
@@ -75,7 +79,13 @@ export function Home({ lang }: { lang: Lang }) {
         <SuccessStories />
         <TrustAuthority />
         <FAQ />
-        <FinalCTA onAssessmentClick={handleAssessmentClick} />
+        {choiceLang ? (
+          <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pb-8">
+            <ComplaintChoice lang={choiceLang} id="vyber" />
+          </div>
+        ) : (
+          <FinalCTA onAssessmentClick={handleAssessmentClick} />
+        )}
       </main>
 
       <Footer />
