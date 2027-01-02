@@ -13,15 +13,15 @@
     "credentials": "PhD, MBA",
     "specialty": "Physician · comprehensive diagnostics · back, joints, chronic fatigue",
     "headline": "When every diagnosis is right — and you still don’t feel well",
-    "subheadline": "Back and joint pain, fatigue, several diagnoses from different specialists. I look at how they connect and give you an independent medical opinion. The first step is a free online 6D questionnaire.",
-    "ctaAssessment": "Get a holistic assessment of my health",
-    "ctaAssessmentShort": "Free health assessment",
+    "subheadline": "Back and joint pain, fatigue, several diagnoses from different specialists. I look at how they connect and give you an independent medical opinion. The first step is free and depends on your main complaint.",
+    "ctaAssessment": "Choose where to start",
+    "ctaAssessmentShort": "Choose where to start",
     "ctaApply": "Ask a question first",
     "badge1": "Online across the EU",
     "badge2": "30+ years",
     "badge3": "EN · SK · RU",
     "badge4": "6 countries",
-    "ctaNote": "The questionnaire and preliminary conclusion are free · I reply personally within 48 hours · final conclusion after tests: €50 · in English, Russian and Slovak",
+    "ctaNote": "The first step is free · I reply personally within 48 hours · consultation and written plan: €50 · in English, Russian and Slovak",
     "yearsLabel": "years of practice"
   },
   "method6d": {
@@ -137,21 +137,22 @@
     "cta": "Book Now",
     "items": [
       {
-        "title": "Free 6D questionnaire",
-        "description": "The first step. You fill in an online questionnaire, I review it personally and you receive a preliminary conclusion.",
+        "title": "Free first step",
+        "description": "You choose by your main complaint. For pain, write to me by e-mail. For exhaustion or several diagnoses, fill in the 6D questionnaire. I read everything personally and reply within 48 hours.",
         "features": [
           "Free, no obligation",
-          "Recommendations for further tests",
+          "I reply personally",
           "Not a diagnosis and not urgent care"
         ],
-        "cta": "Get a holistic assessment of my health"
+        "cta": "Choose where to start"
       },
       {
-        "title": "Final conclusion — €50",
-        "description": "You send me the results of the recommended tests. I review them together with your questionnaire and give you a written final conclusion.",
+        "title": "Consultation and written plan — €50",
+        "description": "Online or in person in Banka near Piešťany. We go through your answers and medical reports, and you receive a written conclusion with a plan.",
         "features": [
-          "Personal health map",
-          "Concrete action plan"
+          "One payment, not two",
+          "Treatment at the first in-person visit is included",
+          "Each further visit costs €50"
         ]
       },
       {
@@ -201,7 +202,7 @@
       },
       {
         "number": "€0",
-        "label": "initial 6D questionnaire"
+        "label": "first step"
       }
     ],
     "gdpr": "Your health data is confidential and processed under GDPR"
@@ -219,19 +220,19 @@
       },
       {
         "question": "Is the first step paid?",
-        "answer": "No. The 6D questionnaire is free. Based on it you receive a preliminary conclusion and recommendations on which tests to do."
+        "answer": "No. The first step is free. For pain, write to me by e-mail. For exhaustion or several diagnoses, fill in the free 6D questionnaire. You receive a preliminary conclusion."
       },
       {
         "question": "How do I book and pay?",
-        "answer": "Fill in the free questionnaire. Within 48 hours I send you a preliminary conclusion and recommendations for further tests. When the results are ready, you send them to me. The €50 for the final conclusion is paid in advance by card via Stripe or by bank transfer — I send you the payment link or bank details."
+        "answer": "Write to me about your pain or fill in the free questionnaire, and within 48 hours I send you a preliminary conclusion. If you want to continue, we agree on a time online or in person. The price is €50. Online you pay in advance by card via Stripe or by bank transfer, in person by cash or cashless."
       },
       {
         "question": "How quickly do you reply to the questionnaire?",
         "answer": "Within 48 hours. I read every questionnaire personally."
       },
       {
-        "question": "How do I receive the final conclusion?",
-        "answer": "In writing. You send me the results of the recommended tests, I review them together with your questionnaire and send you the final conclusion."
+        "question": "How do I receive the written conclusion?",
+        "answer": "By e-mail after the consultation, together with a plan of next steps. I recommend further tests only when they are needed."
       },
       {
         "question": "What is 6D Navigation?",
@@ -239,7 +240,7 @@
       },
       {
         "question": "How much does it cost?",
-        "answer": "The questionnaire and preliminary conclusion are free. The final conclusion, based on your test results, costs €50."
+        "answer": "The first step and the preliminary conclusion are free. The consultation and the written conclusion with a plan cost €50 together. It is one payment, not two. Treatment at the first in-person visit is included. Each further visit costs €50."
       },
       {
         "question": "Do you offer in-person consultations?",
@@ -287,14 +288,14 @@
   },
   "finalCta": {
     "title": "Ready to find the cause?",
-    "subtitle": "Start with the free 6D questionnaire",
+    "subtitle": "Start with the free first step",
     "benefits": [
-      "1. Free online 6D questionnaire",
-      "2. Within 48 hours I personally send a preliminary conclusion and recommendations for further tests",
-      "3. You do the tests and send me the results",
-      "4. Written final conclusion — €50, paid in advance by card via Stripe or bank transfer"
+      "1. You choose by your main complaint",
+      "2. Within 48 hours I personally send a free preliminary conclusion",
+      "3. If you want to continue: consultation and written plan, €50 together",
+      "4. Treatment at the first in-person visit is included in this price"
     ],
-    "ctaAssessment": "Get a holistic assessment of my health",
+    "ctaAssessment": "Choose where to start",
     "ctaApply": "Ask a question first",
     "guarantee": "I reply personally — no call centre, no assistants."
   },

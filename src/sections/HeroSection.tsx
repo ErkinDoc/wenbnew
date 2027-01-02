@@ -19,7 +19,7 @@ export function HeroSection({ onAssessmentClick }: HeroSectionProps) {
   const fatigue = code === 'sk' || code === 'ru' ? FATIGUE_HERO[code] : null;
   
   // Slovak first screen leads with back/joint pain and the pain questionnaire.
-  // Russian and English keep the 6D questionnaire as the main action.
+  // Russian and English lead to the choice of the first step by main complaint.
   const painFirst = code === 'sk';
   const steps = painFirst ? (t('hero.steps', { returnObjects: true }) as { t: string; d: string }[]) : [];
 

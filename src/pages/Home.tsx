@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { useLocation, useNavigate } from 'react-router-dom';
-import { Toaster, toast } from 'sonner';
+import { Toaster } from 'sonner';
 
 import { Navigation } from '../sections/Navigation';
 import { HeroSection } from '../sections/HeroSection';
@@ -20,17 +20,12 @@ import { Footer } from '../sections/Footer';
 import { WhatsAppButton } from '../components/WhatsAppButton';
 import { LanguageSuggestion } from '../components/LanguageSuggestion';
 import { SeoHead } from '../components/SeoHead';
-import { withFormSource } from '@/lib/leadSource';
+import { ComplaintChoice } from '@/components/ComplaintChoice';
+import { CHOICE_ID, scrollToChoice } from '@/lib/choice';
 import { isLang, homePath, type Lang } from '@/i18n';
 
-const TOAST: Record<Lang, { title: string; desc: string }> = {
-  ru: { title: 'Открываем 6D-анкету', desc: 'Анкета откроется в новой вкладке.' },
-  en: { title: 'Opening the 6D questionnaire', desc: 'It opens in a new tab.' },
-  sk: { title: 'Otvárame 6D dotazník', desc: 'Dotazník sa otvorí v novej karte.' },
-};
-
 export function Home({ lang }: { lang: Lang }) {
-  const { i18n, t } = useTranslation();
+  const { i18n } = useTranslation();
   const location = useLocation();
   const navigate = useNavigate();
   const [, force] = useState(0);
@@ -50,32 +45,27 @@ export function Home({ lang }: { lang: Lang }) {
     }
   }, [location.search, location.hash, lang, navigate]);
 
-  const handleAssessmentClick = () => {
-    const formLink = t('contact.form.url');
-    if (!formLink) return;
-    window.open(withFormSource(formLink), '_blank', 'noopener,noreferrer');
-    const msg = TOAST[lang];
-    toast.success(msg.title, { description: msg.desc, duration: 3000 });
-  };
-
   return (
     <div className="min-h-screen bg-white overflow-x-clip">
       <SeoHead lang={lang} />
       <LanguageSuggestion lang={lang} />
-      <Navigation onAssessmentClick={handleAssessmentClick} />
+      <Navigation onAssessmentClick={scrollToChoice} />
 
       <main>
-        <HeroSection onAssessmentClick={handleAssessmentClick} />
-        <FatigueTeaser />
+        <HeroSection onAssessmentClick={scrollToChoice} />
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <ComplaintChoice lang={lang} id={CHOICE_ID} notice={false} />
+        </div>
         <PainTeaser />
+        <FatigueTeaser />
         <Conditions />
-        <Services onAssessmentClick={handleAssessmentClick} />
+        <Services onAssessmentClick={scrollToChoice} />
         <Method6D />
         <GlobalExperience />
         <SuccessStories />
         <TrustAuthority />
         <FAQ />
-        <FinalCTA onAssessmentClick={handleAssessmentClick} />
+        <FinalCTA onAssessmentClick={scrollToChoice} />
       </main>
 
       <Footer />

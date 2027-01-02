@@ -10,7 +10,7 @@ const PILL =
   'flex-auto sm:flex-none inline-flex items-center justify-center gap-1.5 min-w-0 rounded-full px-2 sm:px-3 py-2 text-[12px] sm:text-[14px] font-sans font-semibold leading-none whitespace-nowrap shadow-sm transition-colors';
 
 /**
- * Always-visible buttons (SK and RU only): 6D diagnostics, pain, fatigue, weight.
+ * Always-visible buttons (SK and RU only): pain, fatigue, 6D diagnostics, weight.
  * Pain pages do not show the 6D button.
  * On phones they share one row (widths follow the labels), so the header height does not change.
  * Sits in the fixed header, so it shows on every page, on phone and desktop.
@@ -27,20 +27,11 @@ export function QuickActions() {
 
   return (
     <div className="mt-3 flex gap-1.5 sm:justify-center sm:gap-3" role="navigation" aria-label="quick actions">
-      {!isPainPath(pathname) && <a
-        href={sixDUrl}
-        target="_blank"
-        rel="noopener noreferrer"
-        className={`${PILL} bg-[#1A365D] text-white hover:bg-[#2C5282]`}
-      >
-        <Activity className="hidden sm:block w-4 h-4 shrink-0" aria-hidden />
-        {labels.sixD}
-      </a>}
       <a
         href={PAIN_FORM_URL[code]}
         target="_blank"
         rel="noopener noreferrer"
-        className={`${PILL} bg-[#EBF4FF] text-[#1A365D] ring-1 ring-[#1A365D]/30 hover:bg-[#1A365D] hover:text-white`}
+        className={`${PILL} bg-[#1A365D] text-white hover:bg-[#2C5282]`}
       >
         <Zap className="hidden sm:block w-4 h-4 shrink-0" aria-hidden />
         {labels.pain}
@@ -56,6 +47,15 @@ export function QuickActions() {
         <BatteryLow className="hidden sm:block w-4 h-4 shrink-0" aria-hidden />
         {labels.fatigue}
       </a>
+      {!isPainPath(pathname) && <a
+        href={sixDUrl}
+        target="_blank"
+        rel="noopener noreferrer"
+        className={`${PILL} bg-[#EBF4FF] text-[#1A365D] ring-1 ring-[#1A365D]/30 hover:bg-[#1A365D] hover:text-white`}
+      >
+        <Activity className="hidden sm:block w-4 h-4 shrink-0" aria-hidden />
+        {labels.sixD}
+      </a>}
       <a
         href={WEIGHT_FORM_URL[code]}
         target="_blank"

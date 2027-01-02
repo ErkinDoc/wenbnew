@@ -15,11 +15,12 @@ import { TOPICS, TOPIC_UI, TOPIC_SOURCES, LAST_REVIEWED } from '@/content/topics
 import { topicPath, topicLangs, hasTopic, type TopicId } from '@/content/slugs';
 import { WhatsAppNotice } from '@/components/WhatsAppNotice';
 import { personNode, businessNode, ref, PERSON_ID, BUSINESS_ID, WEBSITE_ID } from '@/lib/schema';
-import { isPainTopic, isThirdOpinion } from '@/content/routing';
-import { PAIN_CTA, COMPLAINT_CHOICE } from '@/content/complaints';
+import { isPainTopic, isOpinionTopic } from '@/content/routing';
+import { PAIN_CTA, COMPLAINT_CHOICE, PAIN_MAIL_EN } from '@/content/complaints';
 import { PAIN_FORM_URL } from '@/content/pain';
 import { ComplaintChoice } from '@/components/ComplaintChoice';
 import { withFormSource } from '@/lib/leadSource';
+import { CHOICE_ID, scrollToChoice } from '@/lib/choice';
 import PAGE_DATES from '@/content/page-dates.json';
 
 const OG_LOCALE: Record<Lang, string> = { sk: 'sk_SK', ru: 'ru_RU', en: 'en_GB' };
@@ -45,10 +46,10 @@ export function TopicPage({ id, lang }: { id: TopicId; lang: Lang }) {
   // A page published after the global review date was reviewed when it was written.
   const reviewed = maxDate(LAST_REVIEWED, dates.published);
   const image = `${SITE_URL}/og-${lang}.jpg`;
-  // Pain pages (SK/RU) lead only to the pain questionnaire; third opinion lets the visitor choose.
-  const painLang = lang !== 'en' && isPainTopic(id, lang) ? lang : null;
-  const choiceLang = lang !== 'en' && isThirdOpinion(id, lang) ? lang : null;
-  const formUrl = painLang ? PAIN_FORM_URL[painLang] : t('contact.form.url');
+  // Pain pages lead only to the pain first step (English: e-mail); second and third opinion let the visitor choose.
+  const painLang = isPainTopic(id) ? lang : null;
+  const choiceLang = isOpinionTopic(id) ? lang : null;
+  const formUrl = painLang ? (painLang === 'en' ? PAIN_MAIL_EN : PAIN_FORM_URL[painLang]) : t('contact.form.url');
   const ctaText = painLang
     ? { title: PAIN_CTA[painLang].title, text: PAIN_CTA[painLang].text, price: PAIN_CTA[painLang].price, priceVisits: PAIN_CTA[painLang].priceVisits, button: PAIN_CTA[painLang].button }
     : { title: ui.ctaTitle, text: ui.ctaText, price: '', priceVisits: '', button: ui.ctaForm };
@@ -60,7 +61,11 @@ export function TopicPage({ id, lang }: { id: TopicId; lang: Lang }) {
 
   const openForm = () => {
     if (choiceLang) {
-      document.getElementById('vyber')?.scrollIntoView({ behavior: 'smooth' });
+      scrollToChoice();
+      return;
+    }
+    if (formUrl.startsWith('mailto:')) {
+      window.location.assign(formUrl);
       return;
     }
     if (formUrl) window.open(withFormSource(formUrl), '_blank', 'noopener,noreferrer');
@@ -143,8 +148,7 @@ export function TopicPage({ id, lang }: { id: TopicId; lang: Lang }) {
       <div className="flex flex-col sm:flex-row gap-3">
         <a
           href={formUrl}
-          target="_blank"
-          rel="noopener noreferrer"
+          {...(formUrl.startsWith('mailto:') ? {} : { target: '_blank', rel: 'noopener noreferrer' })}
           className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-[#4A7F5E] hover:bg-[#3F7354] rounded-xl font-semibold text-[15px] transition-colors"
         >
           {ctaText.button} <ArrowRight className="w-4 h-4" />
@@ -227,7 +231,7 @@ export function TopicPage({ id, lang }: { id: TopicId; lang: Lang }) {
                   ))}
                 </ul>
               )}
-              {i === (isAbout ? 2 : 1) && (painLang ? <PainTeaser inline /> : choiceLang ? <ComplaintChoice lang={choiceLang} id="vyber" /> : cta)}
+              {i === (isAbout ? 2 : 1) && (painLang && painLang !== 'en' ? <PainTeaser inline /> : choiceLang ? <ComplaintChoice lang={choiceLang} id={CHOICE_ID} /> : cta)}
             </section>
           ))}
 
