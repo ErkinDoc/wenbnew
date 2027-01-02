@@ -1,9 +1,14 @@
 // Lead attribution without cookies: remembers utm_source for the visit (sessionStorage)
 // and, at click time (no hydration impact), tells the form or message which page it came from.
-// Jotform: ?zdroj=<page · source> fills the hidden field "zdroj" of the questionnaire.
-// Until that field exists in a form, Jotform ignores the parameter.
+// Jotform: the link parameter fills the hidden field "zdroj" of the questionnaire. Jotform matches
+// it by the field's unique name, which differs per form; a name that a form lacks is ignored.
 const KEY = 'lead_src';
-export const FORM_SOURCE_PARAM = 'zdroj';
+const FORM_SOURCE_FIELD: Record<string, string> = {
+  '263513846637061': 'field270011218154039', // pain SK
+  '263514535101043': 'field270010998970059', // pain RU
+  '263442095744057': 'field270010876515049', // 6D SK
+  '263441604215045': 'field270010899207052', // 6D RU
+};
 
 function sourceTag(): string {
   let src = '';
@@ -17,7 +22,7 @@ export function withFormSource(href: string): string {
   try {
     const url = new URL(href);
     if (url.hostname !== 'form.jotform.com') return href;
-    url.searchParams.set(FORM_SOURCE_PARAM, sourceTag());
+    url.searchParams.set(FORM_SOURCE_FIELD[url.pathname.slice(1)] ?? 'zdroj', sourceTag());
     return url.toString();
   } catch {
     return href;
