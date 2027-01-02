@@ -20,6 +20,7 @@ import { Footer } from '../sections/Footer';
 import { WhatsAppButton } from '../components/WhatsAppButton';
 import { LanguageSuggestion } from '../components/LanguageSuggestion';
 import { SeoHead } from '../components/SeoHead';
+import { withFormSource } from '@/lib/leadSource';
 import { isLang, homePath, type Lang } from '@/i18n';
 
 const TOAST: Record<Lang, { title: string; desc: string }> = {
@@ -52,7 +53,7 @@ export function Home({ lang }: { lang: Lang }) {
   const handleAssessmentClick = () => {
     const formLink = t('contact.form.url');
     if (!formLink) return;
-    window.open(formLink, '_blank', 'noopener,noreferrer');
+    window.open(withFormSource(formLink), '_blank', 'noopener,noreferrer');
     const msg = TOAST[lang];
     toast.success(msg.title, { description: msg.desc, duration: 3000 });
   };
