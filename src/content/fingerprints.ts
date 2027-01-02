@@ -3,8 +3,8 @@
 import { TOPICS, TOPIC_SOURCES, TOPIC_UI } from './topics';
 import { TOPIC_IDS, topicLangs, topicPath } from './slugs';
 import { ABOUT_PHOTOS } from './aboutPhotos';
-import { PAIN_CTA, COMPLAINT_CHOICE } from './complaints';
-import { isPainTopic, isThirdOpinion } from './routing';
+import { PAIN_CTA, PAIN_CONTACT_EN, COMPLAINT_CHOICE } from './complaints';
+import { isPainTopic, isComplaintChoice } from './routing';
 import { FATIGUE, FATIGUE_FORM_URL, FATIGUE_LANGS } from './fatigue';
 
 export function topicPageSources(): Record<string, unknown> {
@@ -13,7 +13,8 @@ export function topicPageSources(): Record<string, unknown> {
     for (const lang of topicLangs(id)) {
       out[topicPath(id, lang)] = { content: TOPICS[id][lang], sources: TOPIC_SOURCES[id], ui: TOPIC_UI[lang], ...(id === 'about' ? { photos: ABOUT_PHOTOS } : {}),
         ...(lang !== 'en' && isPainTopic(id, lang) ? { cta: PAIN_CTA[lang] } : {}),
-        ...(lang !== 'en' && isThirdOpinion(id, lang) ? { cta: COMPLAINT_CHOICE[lang] } : {}) };
+        ...(id === 'back-pain' && lang === 'en' ? { cta: PAIN_CONTACT_EN } : {}),
+        ...(lang !== 'en' && isComplaintChoice(id, lang) ? { cta: COMPLAINT_CHOICE[lang] } : {}) };
     }
   }
   // SK and RU fatigue pages are the questionnaire landing (src/pages/FatigueLanding.tsx).
