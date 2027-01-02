@@ -1240,7 +1240,7 @@ export const TOPICS: Record<TopicId, Partial<Record<TopicLang, TopicContent>>> =
         {
           h: 'How it works',
           list: [
-            'You fill in the free 6D questionnaire and prepare your reports, results and medication list (photos or PDF)',
+            'You take the free first step by your main complaint (pain: e-mail, several diagnoses: 6D questionnaire) and prepare your reports, results and medication list (photos or PDF)',
             'Within 48 hours, a free preliminary conclusion',
             'If you want to continue: consultation and written plan, €50 together, paid online in advance by card via Stripe or by bank transfer',
             'After the consultation you receive the written plan, your case map',
