@@ -4,6 +4,7 @@ import { Link } from 'react-router-dom';
 import { isLang } from '@/i18n';
 import { topicPath } from '@/content/slugs';
 import { FATIGUE_HERO } from '@/content/fatigue';
+import { PAIN_FORM_URL } from '@/content/pain';
 import { WhatsAppNotice } from '@/components/WhatsAppNotice';
 import { useTranslation } from 'react-i18next';
 
@@ -17,6 +18,11 @@ export function HeroSection({ onAssessmentClick }: HeroSectionProps) {
   const code = (i18n.language || 'sk').split('-')[0];
   const fatigue = code === 'sk' || code === 'ru' ? FATIGUE_HERO[code] : null;
   
+  // Slovak first screen leads with back/joint pain and the pain questionnaire.
+  // Russian and English keep the 6D questionnaire as the main action.
+  const painFirst = code === 'sk';
+  const steps = painFirst ? (t('hero.steps', { returnObjects: true }) as { t: string; d: string }[]) : [];
+
   const trustBadges = [
     { icon: Shield, label: t('hero.badge1') },
     { icon: Clock, label: t('hero.badge2') },
@@ -43,7 +49,7 @@ export function HeroSection({ onAssessmentClick }: HeroSectionProps) {
               transition={{ duration: 0.6, ease: 'easeOut' }}
             >
               <div>
-                {fatigue && isLang(code) && (
+                {fatigue && !painFirst && isLang(code) && (
                   <Link
                     to={topicPath('fatigue', code)}
                     className="group inline-flex items-center gap-2 mb-4 mr-2 pl-2 pr-4 py-1.5 rounded-full bg-[#4A7F5E] text-white text-[13px] font-sans font-semibold shadow-md hover:bg-[#3F7354] transition-colors"
@@ -86,6 +92,37 @@ export function HeroSection({ onAssessmentClick }: HeroSectionProps) {
                 </p>
               </div>
               
+              {painFirst ? (
+                <div className="space-y-6">
+                  <a
+                    href={PAIN_FORM_URL.sk}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="bg-[#4A7F5E] text-white px-8 py-4 rounded-xl font-bold text-[15px] inline-flex items-center justify-center gap-2 shadow-lg hover:bg-[#3F7354] transition-colors"
+                  >
+                    {t('hero.ctaPain')}
+                    <ArrowRight className="w-4 h-4" />
+                  </a>
+                  <ol className="grid gap-3 sm:grid-cols-3 max-w-[640px]">
+                    {steps.map((step, i) => (
+                      <li key={step.t} className="flex sm:block gap-3 rounded-xl border border-[#E2E8F0] bg-white/80 p-3">
+                        <span className="inline-flex items-center justify-center w-7 h-7 shrink-0 rounded-full bg-[#1A365D] text-white text-[13px] font-sans font-bold sm:mb-2">{i + 1}</span>
+                        <span className="block">
+                          <span className="block text-[14px] font-sans font-semibold text-[#1A365D] leading-snug">{step.t}</span>
+                          <span className="block text-[13px] font-sans text-[#4A5568] leading-snug mt-0.5">{step.d}</span>
+                        </span>
+                      </li>
+                    ))}
+                  </ol>
+                  <p className="text-[14px] text-[#4A5568] font-sans">
+                    {t('hero.alt6dText')}{' '}
+                    <button type="button" onClick={onAssessmentClick} className="font-semibold text-[#3F7354] underline underline-offset-2 hover:text-[#1A365D] cursor-pointer">
+                      {t('hero.alt6dLink')}
+                    </button>
+                  </p>
+                </div>
+              ) : null}
+
               <div className="flex flex-wrap gap-4 lg:gap-6">
                 {trustBadges.map((badge, index) => (
                   <motion.div
@@ -101,6 +138,7 @@ export function HeroSection({ onAssessmentClick }: HeroSectionProps) {
                 ))}
               </div>
               
+              {!painFirst && (
               <div className="flex flex-col sm:flex-row gap-4">
                 <motion.button
                   onClick={onAssessmentClick}
@@ -111,6 +149,7 @@ export function HeroSection({ onAssessmentClick }: HeroSectionProps) {
                   {t('hero.ctaAssessment')}
                 </motion.button>
               </div>
+              )}
               <WhatsAppNotice className="max-w-[560px] text-[#1A365D]" />
               <p className="text-[13px] text-[#718096] font-sans -mt-4">
                 {t('hero.ctaNote')}

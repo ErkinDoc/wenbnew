@@ -12,8 +12,8 @@
     "title": "Dr. Erkinbek Džamanbajev",
     "credentials": "PhD, MBA",
     "specialty": "Lekár · komplexná diagnostika · chrbát, kĺby, chronická únava",
-    "headline": "Keď každá diagnóza sedí, ale vám stále nie je dobre",
-    "subheadline": "Bolesť chrbta a kĺbov, únava, viacero diagnóz od rôznych špecialistov. Pozriem sa, ako spolu súvisia, a dám vám nezávislý názor lekára. Prvý krok je bezplatný 6D dotazník online.",
+    "headline": "Bolí vás chrbát alebo kĺby už dlhšie a liečba nestačí?",
+    "subheadline": "Vyplňte bezplatný dotazník bolesti. Vaše odpovede si osobne prečítam a napíšem vám možné príčiny a vyšetrenia, ktoré majú zmysel.",
     "ctaAssessment": "Získať celostné zhodnotenie môjho stavu",
     "ctaAssessmentShort": "Bezplatné zhodnotenie stavu",
     "ctaApply": "Opýtať sa pred objednaním",
@@ -21,8 +21,25 @@
     "badge2": "30+ rokov praxe",
     "badge3": "SK · RU · EN",
     "badge4": "6 krajín praxe",
-    "ctaNote": "Dotazník aj predbežný záver sú bezplatné · odpovedám osobne do 48 hodín · konečný záver po vyšetreniach: 50 € · po slovensky, rusky a anglicky",
-    "yearsLabel": "rokov praxe"
+    "ctaNote": "Banka pri Piešťanoch aj online · po slovensky, rusky a anglicky",
+    "yearsLabel": "rokov praxe",
+    "ctaPain": "Vyplniť bezplatný dotazník bolesti",
+    "steps": [
+      {
+        "t": "Bezplatný dotazník",
+        "d": "12 – 15 minút, online"
+      },
+      {
+        "t": "Moja odpoveď do 48 hodín",
+        "d": "e-mailom, tiež bezplatne"
+      },
+      {
+        "t": "Podrobný záver za 50 €",
+        "d": "po vyšetreniach, len ak oň máte záujem"
+      }
+    ],
+    "alt6dText": "Trápi vás skôr únava alebo viac diagnóz naraz?",
+    "alt6dLink": "Vyplňte 6D dotazník"
   },
   "method6d": {
     "title": "6D navigačný systém",

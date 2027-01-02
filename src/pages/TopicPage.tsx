@@ -1,3 +1,4 @@
+import { ABOUT_PHOTOS } from '@/content/aboutPhotos';
 import { useEffect, useState } from 'react';
 import { PainTeaser } from '@/sections/PainTeaser';
 import { Helmet } from 'react-helmet-async';
@@ -185,6 +186,14 @@ export function TopicPage({ id, lang }: { id: TopicId; lang: Lang }) {
               <> · {ui.updated}: <time dateTime={dates.modified}>{fmtDate(dates.modified, lang)}</time></>
             )}
           </p>
+
+          {isAbout && (
+            <div className="grid grid-cols-3 gap-2 sm:gap-4 mb-10">
+              {ABOUT_PHOTOS.map((ph) => (
+                <img key={ph.src} src={ph.src} alt={ph.alt[lang]} width={640} height={640} className="w-full aspect-square object-cover rounded-xl border border-[#E2E8F0]" />
+              ))}
+            </div>
+          )}
 
           {c.sections.map((s, i) => (
             <section key={s.h} className="mb-10">
